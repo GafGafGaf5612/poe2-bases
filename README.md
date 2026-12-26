@@ -6,17 +6,17 @@
 
 | Файл | Баз | Что внутри |
 |---|---:|---|
-| [`bases/bases-80.json`](bases/bases-80.json) | 55 | Базы с `DropLevel >= 80` (26 Runeforged, 2 Runemastered) |
-| [`bases/bases-all.json`](bases/bases-all.json) | 1684 | Все надеваемые базы без фильтра `DropLevel` (467 Runeforged, 223 Runemastered) |
-| [`bases/bases-endgame-flasks.json`](bases/bases-endgame-flasks.json) | 87 | 55 endgame-баз (80+) + 32 Life/Mana/Utility Flask |
+| [`bases/bases-80.json`](bases/bases-80.json) | 61 | Базы с `DropLevel >= 80` (29 Runeforged, 2 Runemastered; включая новые классы щитов) |
+| [`bases/bases-all.json`](bases/bases-all.json) | 1852 | Все надеваемые базы без фильтра `DropLevel` (523 Runeforged, 244 Runemastered; включая TrapTool и щиты TowerShield/Targe/CrestShield) |
+| [`bases/bases-endgame-flasks.json`](bases/bases-endgame-flasks.json) | 93 | 61 endgame-база (80+) + 32 Life/Mana/Utility Flask |
 | [`bases/bases-flasks-charms.json`](bases/bases-flasks-charms.json) | 32 | 9 Life + 10 Mana (включая `Anemic Flask`) + 13 Utility Flask |
 
 ## Таблица цен
 
 - Простая HTML-таблица с сортировкой по колонкам и фильтрами по ilvl, классу, поиску и стоимости базы (min / p4 / медиана, диапазон, выбор валюты: chaos / divine / exalted): **https://gafgafgaf5612.github.io/poe2-bases/**
 - Исходник таблицы: [`index.html`](index.html); компактные данные: [`prices/latest.json`](prices/latest.json).
-- По умолчанию включён фильтр «≥ 10 лотов» (толстый рынок); снимите галочку, чтобы увидеть все строки, включая тонкие рынки и базы без лотов.
-- Данные цен: скан trade2 `Conquerors of Wraeclast`, лига/курс из `prices/latest.json`; ilvl 79–83 по одиночным уровням. В таблице 56 баз (55 endgame + `Greatsword`); DropLevel как фильтр не используется — только item level.
+- В таблице 509 баз: все базы, которыми пользуются ≥100 персонажей в poe.ninja (все классы, уровень 90–100), сверенные с клиентским `bases-all`; ilvl 79–83. Цены — скан trade2 только по chaos-лотам; валюту отображения можно переключить (chaos/divine/exalted, пересчёт по курсу из отчёта).
+- По умолчанию включён фильтр «≥ 10 лотов»; снимите галочку, чтобы увидеть все строки, включая тонкие рынки и базы без лотов.
 
 ## Источник и снимок
 
