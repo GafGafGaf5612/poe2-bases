@@ -1,7 +1,7 @@
 {
   "metadata": {
     "game": "poe2",
-    "generatedAt": "2026-12-26T10:12:40.525Z",
+    "generatedAt": "2026-12-26T15:10:26.533Z",
     "source": "live-client",
     "clientRoot": "D:\\SteamLibrary\\steamapps\\common\\Path of Exile 2",
     "indexSha256": "54e351e41af084d7a425dd2566285ece5ff8f0ceed04c5207e1c4e489e69e59f",
@@ -10,11 +10,11 @@
     "counts": {
       "source": {
         "rowsAtOrAboveLevel": 5536,
-        "equipment": 1775,
-        "dntExcluded": 25,
-        "nonEquipmentExcluded": 3761,
-        "bases": 1684,
-        "duplicateNames": 36,
+        "equipment": 1950,
+        "dntExcluded": 26,
+        "nonEquipmentExcluded": 3586,
+        "bases": 1852,
+        "duplicateNames": 38,
         "duplicateDropLevels": 12
       },
       "bases": 32,

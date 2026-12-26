@@ -1,7 +1,7 @@
 {
   "metadata": {
     "game": "poe2",
-    "generatedAt": "2026-12-26T10:12:40.140Z",
+    "generatedAt": "2026-12-26T15:10:16.308Z",
     "source": "live-client",
     "clientRoot": "D:\\SteamLibrary\\steamapps\\common\\Path of Exile 2",
     "indexSha256": "54e351e41af084d7a425dd2566285ece5ff8f0ceed04c5207e1c4e489e69e59f",
@@ -9,11 +9,11 @@
     "includeDnt": false,
     "counts": {
       "rowsAtOrAboveLevel": 5536,
-      "equipment": 1775,
-      "dntExcluded": 25,
-      "nonEquipmentExcluded": 3761,
-      "bases": 1684,
-      "duplicateNames": 36,
+      "equipment": 1950,
+      "dntExcluded": 26,
+      "nonEquipmentExcluded": 3586,
+      "bases": 1852,
+      "duplicateNames": 38,
       "duplicateDropLevels": 12
     },
     "tables": {
@@ -356,6 +356,25 @@
       "dnt": false
     },
     {
+      "name": "Aged Tower Shield",
+      "dropLevel": 45,
+      "dropLevels": [
+        45
+      ],
+      "minDropLevel": 45,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr2Cruel"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Akoyan Club",
       "dropLevel": 78,
       "dropLevels": [
@@ -504,6 +523,44 @@
       ],
       "metadataIds": [
         "Metadata/Items/Rings/FourRing6"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Amphora Trap",
+      "dropLevel": 72,
+      "dropLevels": [
+        72
+      ],
+      "minDropLevel": 72,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Ancestor Tower Shield",
+      "dropLevel": 50,
+      "dropLevels": [
+        50
+      ],
+      "minDropLevel": 50,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr10"
       ],
       "dnt": false
     },
@@ -1040,6 +1097,25 @@
       "dnt": false
     },
     {
+      "name": "Arsonist's Trap",
+      "dropLevel": 75,
+      "dropLevels": [
+        75
+      ],
+      "minDropLevel": 75,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap5Endgame"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Artillery Bow",
       "dropLevel": 45,
       "dropLevels": [
@@ -1175,6 +1251,25 @@
       "dnt": false
     },
     {
+      "name": "Aureate Targe",
+      "dropLevel": 57,
+      "dropLevels": [
+        57
+      ],
+      "minDropLevel": 57,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex10"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Austere Garb",
       "dropLevel": 80,
       "dropLevels": [
@@ -1228,6 +1323,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyInt2Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Avian Targe",
+      "dropLevel": 62,
+      "dropLevels": [
+        62
+      ],
+      "minDropLevel": 62,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex6Cruel"
       ],
       "dnt": false
     },
@@ -1479,6 +1593,44 @@
       "dnt": false
     },
     {
+      "name": "Baroque Targe",
+      "dropLevel": 70,
+      "dropLevels": [
+        70
+      ],
+      "minDropLevel": 70,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex4Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Barricade Tower Shield",
+      "dropLevel": 16,
+      "dropLevels": [
+        16
+      ],
+      "minDropLevel": 16,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr4"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Barrier Quarterstaff",
       "dropLevel": 37,
       "dropLevels": [
@@ -1494,6 +1646,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Basket Trap",
+      "dropLevel": 1,
+      "dropLevels": [
+        1
+      ],
+      "minDropLevel": 1,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1"
       ],
       "dnt": false
     },
@@ -1707,6 +1878,25 @@
       "dnt": false
     },
     {
+      "name": "Blacksteel Crest Shield",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt7Endgame"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Blacksteel Gauntlets",
       "dropLevel": 80,
       "dropLevels": [
@@ -1741,6 +1931,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsStrDex4Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Blacksteel Tower Shield",
+      "dropLevel": 61,
+      "dropLevels": [
+        61
+      ],
+      "minDropLevel": 61,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr13"
       ],
       "dnt": false
     },
@@ -1802,6 +2011,25 @@
       "dnt": false
     },
     {
+      "name": "Bladed Trap",
+      "dropLevel": 26,
+      "dropLevels": [
+        26
+      ],
+      "minDropLevel": 26,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Bladeguard Buckler",
       "dropLevel": 61,
       "dropLevels": [
@@ -1817,6 +2045,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Shields/FourShieldDex8Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Blazon Crest Shield",
+      "dropLevel": 1,
+      "dropLevels": [
+        1
+      ],
+      "minDropLevel": 1,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt1"
       ],
       "dnt": false
     },
@@ -2144,6 +2391,25 @@
       "dnt": false
     },
     {
+      "name": "Braced Tower Shield",
+      "dropLevel": 12,
+      "dropLevels": [
+        12
+      ],
+      "minDropLevel": 12,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr3"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Braided Cuffs",
       "dropLevel": 45,
       "dropLevels": [
@@ -2178,6 +2444,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Brazier Trap",
+      "dropLevel": 21,
+      "dropLevels": [
+        21
+      ],
+      "minDropLevel": 21,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap5"
       ],
       "dnt": false
     },
@@ -2372,6 +2657,25 @@
       "dnt": false
     },
     {
+      "name": "Bulwark Tower Shield",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr6Cruel"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Burnished Gauntlets",
       "dropLevel": 54,
       "dropLevels": [
@@ -2501,6 +2805,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsStr5Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Carved Targe",
+      "dropLevel": 51,
+      "dropLevels": [
+        51
+      ],
+      "minDropLevel": 51,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex8"
       ],
       "dnt": false
     },
@@ -2885,6 +3208,25 @@
       "dnt": false
     },
     {
+      "name": "Chiseled Targe",
+      "dropLevel": 33,
+      "dropLevels": [
+        33
+      ],
+      "minDropLevel": 33,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex5"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Chronal Sceptre",
       "dropLevel": 58,
       "dropLevels": [
@@ -2961,6 +3303,25 @@
       "dnt": false
     },
     {
+      "name": "Clamping Trap",
+      "dropLevel": 11,
+      "dropLevels": [
+        11
+      ],
+      "minDropLevel": 11,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Clandestine Jacket",
       "dropLevel": 54,
       "dropLevels": [
@@ -2995,6 +3356,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre8"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Clay Trap",
+      "dropLevel": 5,
+      "dropLevels": [
+        5
+      ],
+      "minDropLevel": 5,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2"
       ],
       "dnt": false
     },
@@ -3071,6 +3451,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Clockwork Trap",
+      "dropLevel": 57,
+      "dropLevels": [
+        57
+      ],
+      "minDropLevel": 57,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12"
       ],
       "dnt": false
     },
@@ -3261,6 +3660,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman13"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Conduit Trap",
+      "dropLevel": 38,
+      "dropLevels": [
+        38
+      ],
+      "minDropLevel": 38,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap8"
       ],
       "dnt": false
     },
@@ -3664,6 +4082,25 @@
       "dnt": false
     },
     {
+      "name": "Crescent Targe",
+      "dropLevel": 26,
+      "dropLevels": [
+        26
+      ],
+      "minDropLevel": 26,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex4"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Crimson Amulet",
       "dropLevel": 1,
       "dropLevels": [
@@ -3755,6 +4192,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Crucible Tower Shield",
+      "dropLevel": 45,
+      "dropLevels": [
+        45
+      ],
+      "minDropLevel": 45,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr9"
       ],
       "dnt": false
     },
@@ -4002,6 +4458,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Cultist Tower Shield",
+      "dropLevel": 51,
+      "dropLevels": [
+        51
+      ],
+      "minDropLevel": 51,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr5Cruel"
       ],
       "dnt": false
     },
@@ -4268,6 +4743,82 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Helmets/FourHelmetDex5Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Defiant Tower Shield",
+      "dropLevel": 58,
+      "dropLevels": [
+        58
+      ],
+      "minDropLevel": 58,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr12"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Deified Crest Shield",
+      "dropLevel": 61,
+      "dropLevels": [
+        61
+      ],
+      "minDropLevel": 61,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt11"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Dekharan Crest Shield",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt4Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Descry Crest Shield",
+      "dropLevel": 51,
+      "dropLevels": [
+        51
+      ],
+      "minDropLevel": 51,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt3Cruel"
       ],
       "dnt": false
     },
@@ -4937,6 +5488,25 @@
       "dnt": false
     },
     {
+      "name": "Effigial Tower Shield",
+      "dropLevel": 21,
+      "dropLevels": [
+        21
+      ],
+      "minDropLevel": 21,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr5"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Elaborate Sandals",
       "dropLevel": 61,
       "dropLevels": [
@@ -5184,6 +5754,25 @@
       "dnt": false
     },
     {
+      "name": "Emblem Crest Shield",
+      "dropLevel": 16,
+      "dropLevels": [
+        16
+      ],
+      "minDropLevel": 16,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt3"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Embossed Boots",
       "dropLevel": 16,
       "dropLevels": [
@@ -5279,6 +5868,25 @@
       "dnt": false
     },
     {
+      "name": "Empyreal Crest Shield",
+      "dropLevel": 57,
+      "dropLevels": [
+        57
+      ],
+      "minDropLevel": 57,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt10"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Energy Blade",
       "dropLevel": 1,
       "dropLevels": [
@@ -5316,6 +5924,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Gloves/FourGlovesDex8"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Engraved Crest Shield",
+      "dropLevel": 48,
+      "dropLevels": [
+        48
+      ],
+      "minDropLevel": 48,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel"
       ],
       "dnt": false
     },
@@ -5871,6 +6498,25 @@
       "dnt": false
     },
     {
+      "name": "Feathered Targe",
+      "dropLevel": 37,
+      "dropLevels": [
+        37
+      ],
+      "minDropLevel": 37,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex6"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Feathered Tiara",
       "dropLevel": 33,
       "dropLevels": [
@@ -6384,6 +7030,25 @@
       "dnt": false
     },
     {
+      "name": "Fortress Tower Shield",
+      "dropLevel": 70,
+      "dropLevels": [
+        70
+      ],
+      "minDropLevel": 70,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr6Endgame"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Frayed Shoes",
       "dropLevel": 5,
       "dropLevels": [
@@ -6513,6 +7178,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStr2"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Fur-lined Targe",
+      "dropLevel": 48,
+      "dropLevels": [
+        48
+      ],
+      "minDropLevel": 48,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel"
       ],
       "dnt": false
     },
@@ -6840,6 +7524,25 @@
       "dnt": false
     },
     {
+      "name": "Glacial Fortress",
+      "dropLevel": 70,
+      "dropLevels": [
+        70
+      ],
+      "minDropLevel": 70,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrUnique1"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Gladiator Armour",
       "dropLevel": 58,
       "dropLevels": [
@@ -6969,6 +7672,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStr13"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Glowering Crest Shield",
+      "dropLevel": 62,
+      "dropLevels": [
+        62
+      ],
+      "minDropLevel": 62,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel"
       ],
       "dnt": false
     },
@@ -7147,6 +7869,25 @@
       "dnt": false
     },
     {
+      "name": "Golden Flame",
+      "dropLevel": 15,
+      "dropLevels": [
+        15
+      ],
+      "minDropLevel": 15,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/ShieldDemigods"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Golden Greaves",
       "dropLevel": 1,
       "dropLevels": [
@@ -7261,6 +8002,44 @@
       "dnt": false
     },
     {
+      "name": "Golden Shield",
+      "dropLevel": 1,
+      "dropLevels": [
+        1
+      ],
+      "minDropLevel": 1,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldDemigod"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Golden Targe",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex10Endgame"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Golden Visage",
       "dropLevel": 12,
       "dropLevels": [
@@ -7316,6 +8095,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Goldworked Tower Shield",
+      "dropLevel": 61,
+      "dropLevels": [
+        61
+      ],
+      "minDropLevel": 61,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr8Cruel"
       ],
       "dnt": false
     },
@@ -7525,6 +8323,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Grand Targe",
+      "dropLevel": 61,
+      "dropLevels": [
+        61
+      ],
+      "minDropLevel": 61,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex11"
       ],
       "dnt": false
     },
@@ -8004,6 +8821,25 @@
       "dnt": false
     },
     {
+      "name": "Hardwood Targe",
+      "dropLevel": 1,
+      "dropLevels": [
+        1
+      ],
+      "minDropLevel": 1,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex1"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Hatungo Garb",
       "dropLevel": 59,
       "dropLevels": [
@@ -8194,6 +9030,25 @@
       "dnt": false
     },
     {
+      "name": "Heavy Trap",
+      "dropLevel": 77,
+      "dropLevels": [
+        77
+      ],
+      "minDropLevel": 77,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap10Endgame"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Hefty Quarterstaff",
       "dropLevel": 45,
       "dropLevels": [
@@ -8247,6 +9102,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear13"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Heraldric Tower Shield",
+      "dropLevel": 33,
+      "dropLevels": [
+        33
+      ],
+      "minDropLevel": 33,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr7"
       ],
       "dnt": false
     },
@@ -8456,6 +9330,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Hook Trap",
+      "dropLevel": 76,
+      "dropLevels": [
+        76
+      ],
+      "minDropLevel": 76,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame"
       ],
       "dnt": false
     },
@@ -8764,6 +9657,25 @@
       "dnt": false
     },
     {
+      "name": "Intricate Crest Shield",
+      "dropLevel": 65,
+      "dropLevels": [
+        65
+      ],
+      "minDropLevel": 65,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Intricate Crossbow",
       "dropLevel": 73,
       "dropLevels": [
@@ -9030,6 +9942,25 @@
       "dnt": false
     },
     {
+      "name": "Ironwood Targe",
+      "dropLevel": 45,
+      "dropLevels": [
+        45
+      ],
+      "minDropLevel": 45,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex1Cruel"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Itinerant Jacket",
       "dropLevel": 54,
       "dropLevels": [
@@ -9163,6 +10094,25 @@
       "dnt": false
     },
     {
+      "name": "Jaw Trap",
+      "dropLevel": 67,
+      "dropLevels": [
+        67
+      ],
+      "minDropLevel": 67,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Jewelled Gloves",
       "dropLevel": 26,
       "dropLevels": [
@@ -9197,6 +10147,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Shields/FourShieldDex7Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Jingling Crest Shield",
+      "dropLevel": 28,
+      "dropLevels": [
+        28
+      ],
+      "minDropLevel": 28,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt4"
       ],
       "dnt": false
     },
@@ -9695,6 +10664,25 @@
       "dnt": false
     },
     {
+      "name": "Lead Trap",
+      "dropLevel": 48,
+      "dropLevels": [
+        48
+      ],
+      "minDropLevel": 48,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap10"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Leaden Greathammer",
       "dropLevel": 33,
       "dropLevels": [
@@ -9824,6 +10812,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Flasks/FourFlaskMana1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Lethal Trap",
+      "dropLevel": 74,
+      "dropLevels": [
+        74
+      ],
+      "minDropLevel": 74,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame"
       ],
       "dnt": false
     },
@@ -10360,6 +11367,25 @@
       "dnt": false
     },
     {
+      "name": "Mammoth Targe",
+      "dropLevel": 65,
+      "dropLevels": [
+        65
+      ],
+      "minDropLevel": 65,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Mantled Mail",
       "dropLevel": 54,
       "dropLevels": [
@@ -10550,6 +11576,63 @@
       "dnt": false
     },
     {
+      "name": "Masterwork Trap",
+      "dropLevel": 78,
+      "dropLevels": [
+        78
+      ],
+      "minDropLevel": 78,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Mechanised Trap",
+      "dropLevel": 79,
+      "dropLevels": [
+        79
+      ],
+      "minDropLevel": 79,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Medallion Trap",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap11"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Medium Life Flask",
       "dropLevel": 4,
       "dropLevels": [
@@ -10607,6 +11690,25 @@
       "dnt": false
     },
     {
+      "name": "Mercenary Targe",
+      "dropLevel": 51,
+      "dropLevels": [
+        51
+      ],
+      "minDropLevel": 51,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex3Cruel"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Messer",
       "dropLevel": 77,
       "dropLevels": [
@@ -10622,6 +11724,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword9Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Metalworked Tower Shield",
+      "dropLevel": 48,
+      "dropLevels": [
+        48
+      ],
+      "minDropLevel": 48,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr3Cruel"
       ],
       "dnt": false
     },
@@ -10855,6 +11976,25 @@
       "dnt": false
     },
     {
+      "name": "Mosaic Targe",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex9"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Moulded Mitts",
       "dropLevel": 33,
       "dropLevels": [
@@ -10984,6 +12124,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsStrDex2Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Noble Tower Shield",
+      "dropLevel": 59,
+      "dropLevels": [
+        59
+      ],
+      "minDropLevel": 59,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr7Cruel"
       ],
       "dnt": false
     },
@@ -11155,6 +12314,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Omen Crest Shield",
+      "dropLevel": 36,
+      "dropLevels": [
+        36
+      ],
+      "minDropLevel": 36,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt6"
       ],
       "dnt": false
     },
@@ -11522,6 +12700,25 @@
       "dnt": false
     },
     {
+      "name": "Painted Crest Shield",
+      "dropLevel": 45,
+      "dropLevels": [
+        45
+      ],
+      "minDropLevel": 45,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt1Cruel"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Painted Crossbow",
       "dropLevel": 51,
       "dropLevels": [
@@ -11537,6 +12734,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Painted Tower Shield",
+      "dropLevel": 6,
+      "dropLevels": [
+        6
+      ],
+      "minDropLevel": 6,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr2"
       ],
       "dnt": false
     },
@@ -11731,6 +12947,25 @@
       "dnt": false
     },
     {
+      "name": "Pelage Targe",
+      "dropLevel": 8,
+      "dropLevels": [
+        8
+      ],
+      "minDropLevel": 8,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex2"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Pelt Leggings",
       "dropLevel": 33,
       "dropLevels": [
@@ -11860,6 +13095,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Phalanx Tower Shield",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr11"
       ],
       "dnt": false
     },
@@ -12244,6 +13498,25 @@
       "dnt": false
     },
     {
+      "name": "Polished Targe",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex4Cruel"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Portent Amulet",
       "dropLevel": 42,
       "dropLevels": [
@@ -12472,6 +13745,25 @@
       "dnt": false
     },
     {
+      "name": "Quartered Crest Shield",
+      "dropLevel": 59,
+      "dropLevels": [
+        59
+      ],
+      "minDropLevel": 59,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Quickslip Shoes",
       "dropLevel": 75,
       "dropLevels": [
@@ -12582,6 +13874,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Rampart Tower Shield",
+      "dropLevel": 28,
+      "dropLevels": [
+        28
+      ],
+      "minDropLevel": 28,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr6"
       ],
       "dnt": false
     },
@@ -12848,6 +14159,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Rings/FourRingBreach2"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Refined Trap",
+      "dropLevel": 61,
+      "dropLevels": [
+        61
+      ],
+      "minDropLevel": 61,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13"
       ],
       "dnt": false
     },
@@ -13384,6 +14714,25 @@
       "dnt": false
     },
     {
+      "name": "Royal Tower Shield",
+      "dropLevel": 65,
+      "dropLevels": [
+        65
+      ],
+      "minDropLevel": 65,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr3Endgame"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Ruby",
       "dropLevel": 20,
       "dropLevels": [
@@ -13684,6 +15033,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyInt8Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Ancestor Tower Shield",
+      "dropLevel": 50,
+      "dropLevels": [
+        50
+      ],
+      "minDropLevel": 50,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr10Verisium"
       ],
       "dnt": false
     },
@@ -13993,6 +15361,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Aureate Targe",
+      "dropLevel": 57,
+      "dropLevels": [
+        57
+      ],
+      "minDropLevel": 57,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex10Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Austere Garb",
       "dropLevel": 80,
       "dropLevels": [
@@ -14027,6 +15414,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Helmets/FourHelmetDexInt5CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Avian Targe",
+      "dropLevel": 62,
+      "dropLevels": [
+        62
+      ],
+      "minDropLevel": 62,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex6CruelVerisium"
       ],
       "dnt": false
     },
@@ -14084,6 +15490,44 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Gloves/FourGlovesInt4CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Baroque Targe",
+      "dropLevel": 70,
+      "dropLevels": [
+        70
+      ],
+      "minDropLevel": 70,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex4EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Barricade Tower Shield",
+      "dropLevel": 16,
+      "dropLevels": [
+        16
+      ],
+      "minDropLevel": 16,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr4Verisium"
       ],
       "dnt": false
     },
@@ -14164,6 +15608,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Blacksteel Crest Shield",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt7EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Blacksteel Gauntlets",
       "dropLevel": 80,
       "dropLevels": [
@@ -14202,6 +15665,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Blacksteel Tower Shield",
+      "dropLevel": 61,
+      "dropLevels": [
+        61
+      ],
+      "minDropLevel": 61,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr13Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Bladed Shoes",
       "dropLevel": 61,
       "dropLevels": [
@@ -14236,6 +15718,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Shields/FourShieldDex8CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Blazon Crest Shield",
+      "dropLevel": 1,
+      "dropLevels": [
+        1
+      ],
+      "minDropLevel": 1,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt1Verisium"
       ],
       "dnt": false
     },
@@ -14411,6 +15912,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Braced Tower Shield",
+      "dropLevel": 12,
+      "dropLevels": [
+        12
+      ],
+      "minDropLevel": 12,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr3Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Brigand Mask",
       "dropLevel": 65,
       "dropLevels": [
@@ -14506,6 +16026,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Bulwark Tower Shield",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr6CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Burnished Gauntlets",
       "dropLevel": 54,
       "dropLevels": [
@@ -14559,6 +16098,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsStr5CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Carved Targe",
+      "dropLevel": 51,
+      "dropLevels": [
+        51
+      ],
+      "minDropLevel": 51,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex8Verisium"
       ],
       "dnt": false
     },
@@ -14730,6 +16288,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStr10Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Chiseled Targe",
+      "dropLevel": 33,
+      "dropLevels": [
+        33
+      ],
+      "minDropLevel": 33,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex5Verisium"
       ],
       "dnt": false
     },
@@ -15095,6 +16672,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Crescent Targe",
+      "dropLevel": 26,
+      "dropLevels": [
+        26
+      ],
+      "minDropLevel": 26,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex4Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Crone Knife",
       "dropLevel": 48,
       "dropLevels": [
@@ -15110,6 +16706,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerVerisium2"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Crucible Tower Shield",
+      "dropLevel": 45,
+      "dropLevels": [
+        45
+      ],
+      "minDropLevel": 45,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr9Verisium"
       ],
       "dnt": false
     },
@@ -15437,6 +17052,63 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Defiant Tower Shield",
+      "dropLevel": 58,
+      "dropLevels": [
+        58
+      ],
+      "minDropLevel": 58,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr12Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Deified Crest Shield",
+      "dropLevel": 61,
+      "dropLevels": [
+        61
+      ],
+      "minDropLevel": 61,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt11Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Dekharan Crest Shield",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt4CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Desert Buckler",
       "dropLevel": 80,
       "dropLevels": [
@@ -15703,6 +17375,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Effigial Tower Shield",
+      "dropLevel": 21,
+      "dropLevels": [
+        21
+      ],
+      "minDropLevel": 21,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr5Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Elaborate Sandals",
       "dropLevel": 61,
       "dropLevels": [
@@ -15874,6 +17565,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Emblem Crest Shield",
+      "dropLevel": 16,
+      "dropLevels": [
+        16
+      ],
+      "minDropLevel": 16,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt3Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Embossed Boots",
       "dropLevel": 16,
       "dropLevels": [
@@ -15927,6 +17637,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Gloves/FourGlovesInt7Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Empyreal Crest Shield",
+      "dropLevel": 57,
+      "dropLevels": [
+        57
+      ],
+      "minDropLevel": 57,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt10Verisium"
       ],
       "dnt": false
     },
@@ -16197,6 +17926,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Feathered Targe",
+      "dropLevel": 37,
+      "dropLevels": [
+        37
+      ],
+      "minDropLevel": 37,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex6Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Feathered Tiara",
       "dropLevel": 33,
       "dropLevels": [
@@ -16459,6 +18207,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsStrDex3EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Fortress Tower Shield",
+      "dropLevel": 70,
+      "dropLevels": [
+        70
+      ],
+      "minDropLevel": 70,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr6EndgameVerisium"
       ],
       "dnt": false
     },
@@ -16752,6 +18519,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Glowering Crest Shield",
+      "dropLevel": 62,
+      "dropLevels": [
+        62
+      ],
+      "minDropLevel": 62,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt6CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Gold Circlet",
       "dropLevel": 40,
       "dropLevels": [
@@ -16824,6 +18610,44 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Golden Targe",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex10EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Goldworked Tower Shield",
+      "dropLevel": 61,
+      "dropLevels": [
+        61
+      ],
+      "minDropLevel": 61,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr8CruelVerisium"
       ],
       "dnt": false
     },
@@ -16938,6 +18762,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt1Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Grand Targe",
+      "dropLevel": 61,
+      "dropLevels": [
+        61
+      ],
+      "minDropLevel": 61,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex11Verisium"
       ],
       "dnt": false
     },
@@ -17173,6 +19016,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Hardwood Targe",
+      "dropLevel": 1,
+      "dropLevels": [
+        1
+      ],
+      "minDropLevel": 1,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex1Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Hatungo Garb",
       "dropLevel": 59,
       "dropLevels": [
@@ -17283,6 +19145,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStr7CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Heraldric Tower Shield",
+      "dropLevel": 33,
+      "dropLevels": [
+        33
+      ],
+      "minDropLevel": 33,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr7Verisium"
       ],
       "dnt": false
     },
@@ -17515,6 +19396,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Intricate Crest Shield",
+      "dropLevel": 65,
+      "dropLevels": [
+        65
+      ],
+      "minDropLevel": 65,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Intricate Gloves",
       "dropLevel": 33,
       "dropLevels": [
@@ -17720,6 +19620,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Shields/FourShieldDex7CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Jingling Crest Shield",
+      "dropLevel": 28,
+      "dropLevels": [
+        28
+      ],
+      "minDropLevel": 28,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt4Verisium"
       ],
       "dnt": false
     },
@@ -18335,6 +20254,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Mammoth Targe",
+      "dropLevel": 65,
+      "dropLevels": [
+        65
+      ],
+      "minDropLevel": 65,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex2EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Mantled Mail",
       "dropLevel": 54,
       "dropLevels": [
@@ -18525,6 +20463,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Mosaic Targe",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex9Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Moulded Mitts",
       "dropLevel": 33,
       "dropLevels": [
@@ -18639,6 +20596,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Noble Tower Shield",
+      "dropLevel": 59,
+      "dropLevels": [
+        59
+      ],
+      "minDropLevel": 59,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr7CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Oak Greathammer",
       "dropLevel": 38,
       "dropLevels": [
@@ -18673,6 +20649,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Omen Crest Shield",
+      "dropLevel": 36,
+      "dropLevels": [
+        36
+      ],
+      "minDropLevel": 36,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt6Verisium"
       ],
       "dnt": false
     },
@@ -18850,6 +20845,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Painted Tower Shield",
+      "dropLevel": 6,
+      "dropLevels": [
+        6
+      ],
+      "minDropLevel": 6,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr2Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Paragon Greathelm",
       "dropLevel": 75,
       "dropLevels": [
@@ -18945,6 +20959,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Pelage Targe",
+      "dropLevel": 8,
+      "dropLevels": [
+        8
+      ],
+      "minDropLevel": 8,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex2Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Pelt Leggings",
       "dropLevel": 33,
       "dropLevels": [
@@ -18979,6 +21012,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Phalanx Tower Shield",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr11Verisium"
       ],
       "dnt": false
     },
@@ -19173,6 +21225,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Polished Targe",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex4CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Primal Markings",
       "dropLevel": 70,
       "dropLevels": [
@@ -19188,6 +21259,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyDexIntUnique1Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Quartered Crest Shield",
+      "dropLevel": 59,
+      "dropLevels": [
+        59
+      ],
+      "minDropLevel": 59,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt5CruelVerisium"
       ],
       "dnt": false
     },
@@ -19264,6 +21354,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Rampart Tower Shield",
+      "dropLevel": 28,
+      "dropLevels": [
+        28
+      ],
+      "minDropLevel": 28,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr6Verisium"
       ],
       "dnt": false
     },
@@ -19568,6 +21677,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsStr1Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Royal Tower Shield",
+      "dropLevel": 65,
+      "dropLevels": [
+        65
+      ],
+      "minDropLevel": 65,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr3EndgameVerisium"
       ],
       "dnt": false
     },
@@ -19917,6 +22045,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Sectarian Crest Shield",
+      "dropLevel": 33,
+      "dropLevels": [
+        33
+      ],
+      "minDropLevel": 33,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt5Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Sectioned Bracers",
       "dropLevel": 28,
       "dropLevels": [
@@ -19974,6 +22121,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Seer Crest Shield",
+      "dropLevel": 50,
+      "dropLevels": [
+        50
+      ],
+      "minDropLevel": 50,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt8Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Sekhema Sandals",
       "dropLevel": 80,
       "dropLevels": [
@@ -19989,6 +22155,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsInt6EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Sekheman Crest Shield",
+      "dropLevel": 70,
+      "dropLevels": [
+        70
+      ],
+      "minDropLevel": 70,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt4EndgameVerisium"
       ],
       "dnt": false
     },
@@ -20226,6 +22411,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Sigil Crest Shield",
+      "dropLevel": 7,
+      "dropLevels": [
+        7
+      ],
+      "minDropLevel": 7,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt2Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Signet Cuffs",
       "dropLevel": 61,
       "dropLevels": [
@@ -20412,6 +22616,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Helmets/FourHelmetDexInt5EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Soaring Targe",
+      "dropLevel": 75,
+      "dropLevels": [
+        75
+      ],
+      "minDropLevel": 75,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex6EndgameVerisium"
       ],
       "dnt": false
     },
@@ -20663,6 +22886,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Splintered Tower Shield",
+      "dropLevel": 1,
+      "dropLevels": [
+        1
+      ],
+      "minDropLevel": 1,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr1Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Stacked Sabatons",
       "dropLevel": 33,
       "dropLevels": [
@@ -20815,6 +23057,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Stoic Crest Shield",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt9Verisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Stone Cuirass",
       "dropLevel": 62,
       "dropLevels": [
@@ -20849,6 +23110,63 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsStr5Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Stone Targe",
+      "dropLevel": 59,
+      "dropLevels": [
+        59
+      ],
+      "minDropLevel": 59,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex5CruelVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Stone Tower Shield",
+      "dropLevel": 36,
+      "dropLevels": [
+        36
+      ],
+      "minDropLevel": 36,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr8Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Stratified Targe",
+      "dropLevel": 46,
+      "dropLevels": [
+        46
+      ],
+      "minDropLevel": 46,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex7Verisium"
       ],
       "dnt": false
     },
@@ -20946,6 +23264,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsInt7Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Studded Targe",
+      "dropLevel": 16,
+      "dropLevels": [
+        16
+      ],
+      "minDropLevel": 16,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex3Verisium"
       ],
       "dnt": false
     },
@@ -21098,6 +23435,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyInt1Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Tawhoan Tower Shield",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr10EndgameVerisium"
       ],
       "dnt": false
     },
@@ -21522,6 +23878,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Vaal Crest Shield",
+      "dropLevel": 75,
+      "dropLevels": [
+        75
+      ],
+      "minDropLevel": 75,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt6EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Vaal Cuirass",
       "dropLevel": 37,
       "dropLevels": [
@@ -21594,6 +23969,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Gloves/FourGlovesStr5EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Vaal Tower Shield",
+      "dropLevel": 75,
+      "dropLevels": [
+        75
+      ],
+      "minDropLevel": 75,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisium"
       ],
       "dnt": false
     },
@@ -22088,6 +24482,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4Verisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Wayward Crest Shield",
+      "dropLevel": 45,
+      "dropLevels": [
+        45
+      ],
+      "minDropLevel": 45,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt7Verisium"
       ],
       "dnt": false
     },
@@ -22684,6 +25097,25 @@
       "dnt": false
     },
     {
+      "name": "Runemastered Barricade Tower Shield",
+      "dropLevel": 38,
+      "dropLevels": [
+        38
+      ],
+      "minDropLevel": 38,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr4VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runemastered Beaded Circlet",
       "dropLevel": 38,
       "dropLevels": [
@@ -22699,6 +25131,44 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Helmets/FourHelmetInt3VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Blacksteel Tower Shield",
+      "dropLevel": 65,
+      "dropLevels": [
+        65
+      ],
+      "minDropLevel": 65,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr13VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Blazon Crest Shield",
+      "dropLevel": 40,
+      "dropLevels": [
+        40
+      ],
+      "minDropLevel": 40,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt1VerisiumUnique1"
       ],
       "dnt": false
     },
@@ -22775,6 +25245,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsStrDex2VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Braced Tower Shield",
+      "dropLevel": 38,
+      "dropLevels": [
+        38
+      ],
+      "minDropLevel": 38,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr3VerisiumUnique1"
       ],
       "dnt": false
     },
@@ -23083,6 +25572,47 @@
       "dnt": false
     },
     {
+      "name": "Runemastered Crescent Targe",
+      "dropLevel": 38,
+      "dropLevels": [
+        38
+      ],
+      "minDropLevel": 38,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex4VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Crucible Tower Shield",
+      "dropLevel": 65,
+      "dropLevels": [
+        65
+      ],
+      "minDropLevel": 65,
+      "variants": 4,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique1",
+        "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique2",
+        "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique3",
+        "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique4"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runemastered Crystal Focus",
       "dropLevel": 40,
       "dropLevels": [
@@ -23159,6 +25689,25 @@
       "dnt": false
     },
     {
+      "name": "Runemastered Deified Crest Shield",
+      "dropLevel": 65,
+      "dropLevels": [
+        65
+      ],
+      "minDropLevel": 65,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt11VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runemastered Destroyer Mitts",
       "dropLevel": 65,
       "dropLevels": [
@@ -23216,6 +25765,25 @@
       "dnt": false
     },
     {
+      "name": "Runemastered Effigial Tower Shield",
+      "dropLevel": 38,
+      "dropLevels": [
+        38
+      ],
+      "minDropLevel": 38,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr5VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runemastered Elementalist Robe",
       "dropLevel": 55,
       "dropLevels": [
@@ -23250,6 +25818,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Helmets/FourHelmetStr5VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Emblem Crest Shield",
+      "dropLevel": 38,
+      "dropLevels": [
+        38
+      ],
+      "minDropLevel": 38,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt3VerisiumUnique1"
       ],
       "dnt": false
     },
@@ -23672,6 +26259,25 @@
       "dnt": false
     },
     {
+      "name": "Runemastered Glacial Fortress",
+      "dropLevel": 70,
+      "dropLevels": [
+        70
+      ],
+      "minDropLevel": 70,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrUnique1VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runemastered Gladiator Armour",
       "dropLevel": 65,
       "dropLevels": [
@@ -23884,6 +26490,25 @@
       "dnt": false
     },
     {
+      "name": "Runemastered Hardwood Targe",
+      "dropLevel": 38,
+      "dropLevels": [
+        38
+      ],
+      "minDropLevel": 38,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex1VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runemastered Havoc Raiment",
       "dropLevel": 70,
       "dropLevels": [
@@ -23940,6 +26565,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Helmets/FourHelmetStrInt5VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Heraldric Tower Shield",
+      "dropLevel": 50,
+      "dropLevels": [
+        50
+      ],
+      "minDropLevel": 50,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr7VerisiumUnique1"
       ],
       "dnt": false
     },
@@ -24092,6 +26736,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsDexInt3VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Intricate Crest Shield",
+      "dropLevel": 65,
+      "dropLevels": [
+        65
+      ],
+      "minDropLevel": 65,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisiumUnique1"
       ],
       "dnt": false
     },
@@ -24263,6 +26926,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Gloves/FourGlovesInt4VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Jingling Crest Shield",
+      "dropLevel": 38,
+      "dropLevels": [
+        38
+      ],
+      "minDropLevel": 38,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt4VerisiumUnique1"
       ],
       "dnt": false
     },
@@ -24763,6 +27445,25 @@
       "dnt": false
     },
     {
+      "name": "Runemastered Omen Crest Shield",
+      "dropLevel": 48,
+      "dropLevels": [
+        48
+      ],
+      "minDropLevel": 48,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt6VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runemastered Ornate Buckler",
       "dropLevel": 55,
       "dropLevels": [
@@ -24797,6 +27498,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStrIntUnique1VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Painted Tower Shield",
+      "dropLevel": 38,
+      "dropLevels": [
+        38
+      ],
+      "minDropLevel": 38,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr2VerisiumUnique1"
       ],
       "dnt": false
     },
@@ -24987,6 +27707,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStr4VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Rampart Tower Shield",
+      "dropLevel": 40,
+      "dropLevels": [
+        40
+      ],
+      "minDropLevel": 40,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr6VerisiumUnique1"
       ],
       "dnt": false
     },
@@ -25508,6 +28247,25 @@
       "dnt": false
     },
     {
+      "name": "Runemastered Sigil Crest Shield",
+      "dropLevel": 40,
+      "dropLevels": [
+        40
+      ],
+      "minDropLevel": 40,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt2VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runemastered Silk Robe",
       "dropLevel": 38,
       "dropLevels": [
@@ -25717,6 +28475,25 @@
         "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique1",
         "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique2",
         "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique3"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Splintered Tower Shield",
+      "dropLevel": 38,
+      "dropLevels": [
+        38
+      ],
+      "minDropLevel": 38,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr1VerisiumUnique1"
       ],
       "dnt": false
     },
@@ -26258,6 +29035,25 @@
       "dnt": false
     },
     {
+      "name": "Runemastered Vaal Tower Shield",
+      "dropLevel": 75,
+      "dropLevels": [
+        75
+      ],
+      "minDropLevel": 75,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runemastered Vagabond Armour",
       "dropLevel": 38,
       "dropLevels": [
@@ -26352,6 +29148,28 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Helmets/FourHelmetDex9VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Venerable Defender",
+      "dropLevel": 65,
+      "dropLevels": [
+        65
+      ],
+      "minDropLevel": 65,
+      "variants": 4,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique1",
+        "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique2",
+        "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique3",
+        "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique4"
       ],
       "dnt": false
     },
@@ -27348,6 +30166,25 @@
       "dnt": false
     },
     {
+      "name": "Sectarian Crest Shield",
+      "dropLevel": 33,
+      "dropLevels": [
+        33
+      ],
+      "minDropLevel": 33,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt5"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Sectioned Bracers",
       "dropLevel": 28,
       "dropLevels": [
@@ -27405,6 +30242,25 @@
       "dnt": false
     },
     {
+      "name": "Seer Crest Shield",
+      "dropLevel": 50,
+      "dropLevels": [
+        50
+      ],
+      "minDropLevel": 50,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt8"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Sekhema Sandals",
       "dropLevel": 80,
       "dropLevels": [
@@ -27420,6 +30276,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsInt6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Sekheman Crest Shield",
+      "dropLevel": 70,
+      "dropLevels": [
+        70
+      ],
+      "minDropLevel": 70,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt4Endgame"
       ],
       "dnt": false
     },
@@ -27748,6 +30623,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Sigil Crest Shield",
+      "dropLevel": 7,
+      "dropLevels": [
+        7
+      ],
+      "minDropLevel": 7,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt2"
       ],
       "dnt": false
     },
@@ -28246,6 +31140,25 @@
       "dnt": false
     },
     {
+      "name": "Snare Trap",
+      "dropLevel": 45,
+      "dropLevels": [
+        45
+      ],
+      "minDropLevel": 45,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Soaring Mask",
       "dropLevel": 75,
       "dropLevels": [
@@ -28280,6 +31193,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear4Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Soaring Targe",
+      "dropLevel": 75,
+      "dropLevels": [
+        75
+      ],
+      "minDropLevel": 75,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame"
       ],
       "dnt": false
     },
@@ -28470,6 +31402,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Spike Trap",
+      "dropLevel": 33,
+      "dropLevels": [
+        33
+      ],
+      "minDropLevel": 33,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7"
       ],
       "dnt": false
     },
@@ -28679,6 +31630,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Splintered Tower Shield",
+      "dropLevel": 1,
+      "dropLevels": [
+        1
+      ],
+      "minDropLevel": 1,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr1"
       ],
       "dnt": false
     },
@@ -28968,6 +31938,25 @@
       "dnt": false
     },
     {
+      "name": "Stoic Crest Shield",
+      "dropLevel": 54,
+      "dropLevels": [
+        54
+      ],
+      "minDropLevel": 54,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt9"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Stoic Sceptre",
       "dropLevel": 6,
       "dropLevels": [
@@ -29063,6 +32052,44 @@
       "dnt": false
     },
     {
+      "name": "Stone Targe",
+      "dropLevel": 59,
+      "dropLevels": [
+        59
+      ],
+      "minDropLevel": 59,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex5Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Stone Tower Shield",
+      "dropLevel": 36,
+      "dropLevels": [
+        36
+      ],
+      "minDropLevel": 36,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr8"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Storm Dagger",
       "dropLevel": 77,
       "dropLevels": [
@@ -29097,6 +32124,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Stratified Targe",
+      "dropLevel": 45,
+      "dropLevels": [
+        45
+      ],
+      "minDropLevel": 45,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex7"
       ],
       "dnt": false
     },
@@ -29270,6 +32316,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsInt7"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Studded Targe",
+      "dropLevel": 16,
+      "dropLevels": [
+        16
+      ],
+      "minDropLevel": 16,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex3"
       ],
       "dnt": false
     },
@@ -29517,6 +32582,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Tawhoan Tower Shield",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr10Endgame"
       ],
       "dnt": false
     },
@@ -30627,6 +33711,25 @@
       "dnt": false
     },
     {
+      "name": "Urn Trap",
+      "dropLevel": 16,
+      "dropLevels": [
+        16
+      ],
+      "minDropLevel": 16,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Utility Belt",
       "dropLevel": 54,
       "dropLevels": [
@@ -30680,6 +33783,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStr8Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Vaal Crest Shield",
+      "dropLevel": 75,
+      "dropLevels": [
+        75
+      ],
+      "minDropLevel": 75,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame"
       ],
       "dnt": false
     },
@@ -30756,6 +33878,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Gloves/FourGlovesStr5Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Vaal Tower Shield",
+      "dropLevel": 75,
+      "dropLevels": [
+        75
+      ],
+      "minDropLevel": 75,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr8Endgame"
       ],
       "dnt": false
     },
@@ -30908,6 +34049,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Helmets/FourHelmetDex9"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Venerable Defender",
+      "dropLevel": 62,
+      "dropLevels": [
+        62
+      ],
+      "minDropLevel": 62,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1"
       ],
       "dnt": false
     },
@@ -31174,6 +34334,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff3"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Voltaic Trap",
+      "dropLevel": 78,
+      "dropLevels": [
+        78
+      ],
+      "minDropLevel": 78,
+      "variants": 1,
+      "classes": [
+        "Traps"
+      ],
+      "classIds": [
+        "TrapTool"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap8Endgame"
       ],
       "dnt": false
     },
@@ -31573,6 +34752,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsDexInt1Cruel"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Wayward Crest Shield",
+      "dropLevel": 45,
+      "dropLevels": [
+        45
+      ],
+      "minDropLevel": 45,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt7"
       ],
       "dnt": false
     },

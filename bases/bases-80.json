@@ -1,7 +1,7 @@
 {
   "metadata": {
     "game": "poe2",
-    "generatedAt": "2026-12-26T10:12:28.422Z",
+    "generatedAt": "2026-12-26T15:10:10.513Z",
     "source": "live-client",
     "clientRoot": "D:\\SteamLibrary\\steamapps\\common\\Path of Exile 2",
     "indexSha256": "54e351e41af084d7a425dd2566285ece5ff8f0ceed04c5207e1c4e489e69e59f",
@@ -9,11 +9,11 @@
     "includeDnt": false,
     "counts": {
       "rowsAtOrAboveLevel": 143,
-      "equipment": 55,
+      "equipment": 61,
       "dntExcluded": 0,
-      "nonEquipmentExcluded": 88,
-      "bases": 55,
-      "duplicateNames": 36,
+      "nonEquipmentExcluded": 82,
+      "bases": 61,
+      "duplicateNames": 38,
       "duplicateDropLevels": 12
     },
     "tables": {
@@ -86,6 +86,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Blacksteel Crest Shield",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt7Endgame"
       ],
       "dnt": false
     },
@@ -299,6 +318,25 @@
       "dnt": false
     },
     {
+      "name": "Golden Targe",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex10Endgame"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Grinning Mask",
       "dropLevel": 80,
       "dropLevels": [
@@ -447,6 +485,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Blacksteel Crest Shield",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Crest Shields"
+      ],
+      "classIds": [
+        "CrestShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt7EndgameVerisium"
       ],
       "dnt": false
     },
@@ -662,6 +719,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Golden Targe",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Targes"
+      ],
+      "classIds": [
+        "Targe"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStrDex10EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Grinning Mask",
       "dropLevel": 80,
       "dropLevels": [
@@ -852,6 +928,25 @@
       "dnt": false
     },
     {
+      "name": "Runeforged Tawhoan Tower Shield",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr10EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
       "name": "Runeforged Thane Mail",
       "dropLevel": 80,
       "dropLevels": [
@@ -1038,6 +1133,25 @@
       ],
       "metadataIds": [
         "Metadata/Items/Armours/Boots/FourBootsStr6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Tawhoan Tower Shield",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Tower Shields"
+      ],
+      "classIds": [
+        "TowerShield"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldStr10Endgame"
       ],
       "dnt": false
     },
