@@ -1,0 +1,1083 @@
+{
+  "metadata": {
+    "game": "poe2",
+    "generatedAt": "2026-12-26T10:12:28.422Z",
+    "source": "live-client",
+    "clientRoot": "D:\\SteamLibrary\\steamapps\\common\\Path of Exile 2",
+    "indexSha256": "54e351e41af084d7a425dd2566285ece5ff8f0ceed04c5207e1c4e489e69e59f",
+    "minDropLevel": 80,
+    "includeDnt": false,
+    "counts": {
+      "rowsAtOrAboveLevel": 143,
+      "equipment": 55,
+      "dntExcluded": 0,
+      "nonEquipmentExcluded": 88,
+      "bases": 55,
+      "duplicateNames": 36,
+      "duplicateDropLevels": 12
+    },
+    "tables": {
+      "BaseItemTypes": {
+        "rows": 5957,
+        "rowLength": 365,
+        "sha256": "1810d55442d882e134b47ca432d91ee6198d5906216d2b9decf53af956d887fa",
+        "warnings": 0
+      },
+      "ItemClasses": {
+        "rows": 124,
+        "rowLength": 150,
+        "sha256": "114a7c4672a787e2e772164dfd084918c407688b3c424c9284bccceda61ce621",
+        "warnings": 0
+      }
+    }
+  },
+  "bases": [
+    {
+      "name": "Adherent Cuffs",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesStrInt4Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Ancestral Tiara",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetInt8Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Austere Garb",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Blacksteel Gauntlets",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Blacksteel Sabatons",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsStrDex4Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Corsair Coat",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyDex10Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Cryptic Crown",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetStrInt6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Cryptic Leggings",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsStrInt4Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Daggerfoot Shoes",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsDexInt4Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Desert Buckler",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Bucklers"
+      ],
+      "classIds": [
+        "Buckler"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldDex9Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Drakeskin Boots",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsDex6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Feathered Raiment",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyInt10Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Freebooter Cap",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetDex7Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Gladiatorial Helm",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetStrDex6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Grinning Mask",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetDexInt6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Imperial Greathelm",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetStr7Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Massive Mitts",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Polished Bracers",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesDex6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Primordial Blade",
+      "dropLevel": 90,
+      "dropLevels": [
+        90
+      ],
+      "minDropLevel": 90,
+      "variants": 1,
+      "classes": [
+        "Two Hand Swords"
+      ],
+      "classIds": [
+        "Two Hand Sword"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique3"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Adherent Cuffs",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesStrInt4EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Ancestral Tiara",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetInt8EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Austere Garb",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Blacksteel Gauntlets",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesStrDex4EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Blacksteel Sabatons",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsStrDex4EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Corsair Coat",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyDex10EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Cryptic Crown",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetStrInt6EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Cryptic Leggings",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsStrInt4EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Daggerfoot Shoes",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsDexInt4EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Desert Buckler",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Bucklers"
+      ],
+      "classIds": [
+        "Buckler"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Shields/FourShieldDex9EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Drakeskin Boots",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsDex6EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Feathered Raiment",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyInt10EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Freebooter Cap",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetDex7EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Gladiatorial Helm",
+      "dropLevel": 80,
+      "dropLevels": [
+        59,
+        80
+      ],
+      "minDropLevel": 59,
+      "variants": 2,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetStrDex5CruelVerisium",
+        "Metadata/Items/Armours/Helmets/FourHelmetStrDex6EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Grinning Mask",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetDexInt6EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Imperial Greathelm",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Helmets"
+      ],
+      "classIds": [
+        "Helmet"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Helmets/FourHelmetStr7EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Massive Mitts",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesStr6EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Polished Bracers",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesDex6EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Seastorm Mantle",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Secured Wraps",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesDexInt4EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Sekhema Sandals",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsInt6EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Sirenscale Gloves",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesInt6EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Tasalian Focus",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Foci"
+      ],
+      "classIds": [
+        "Focus"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Focii/FourFocus10EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Tasalian Greaves",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsStr6EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Thane Mail",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyStrDex8EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runeforged Warlord Cuirass",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyStr10EndgameVerisium"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Adorned Coat",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyDex15VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Runemastered Primal Markings",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyDexIntUnique1VerisiumUnique1"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Seastorm Mantle",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Secured Wraps",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Sekhema Sandals",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsInt6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Sirenscale Gloves",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Gloves"
+      ],
+      "classIds": [
+        "Gloves"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Gloves/FourGlovesInt6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Tasalian Focus",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Foci"
+      ],
+      "classIds": [
+        "Focus"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Focii/FourFocus10Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Tasalian Greaves",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Boots"
+      ],
+      "classIds": [
+        "Boots"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/Boots/FourBootsStr6Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Thane Mail",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyStrDex8Endgame"
+      ],
+      "dnt": false
+    },
+    {
+      "name": "Warlord Cuirass",
+      "dropLevel": 80,
+      "dropLevels": [
+        80
+      ],
+      "minDropLevel": 80,
+      "variants": 1,
+      "classes": [
+        "Body Armours"
+      ],
+      "classIds": [
+        "Body Armour"
+      ],
+      "metadataIds": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyStr10Endgame"
+      ],
+      "dnt": false
+    }
+  ]
+}
