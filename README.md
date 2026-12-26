@@ -16,7 +16,7 @@
 - Простая HTML-таблица с сортировкой по колонкам и фильтрами по ilvl, классу, поиску и стоимости базы (min / p4 / медиана, диапазон, выбор валюты: chaos / divine / exalted): **https://gafgafgaf5612.github.io/poe2-bases/**
 - Исходник таблицы: [`index.html`](index.html); компактные данные: [`prices/latest.json`](prices/latest.json).
 - По умолчанию включён фильтр «≥ 10 лотов» (толстый рынок); снимите галочку, чтобы увидеть все строки, включая тонкие рынки и базы без лотов.
-- Данные цен: скан trade2 `Conquerors of Wraeclast`, лига/курс из `prices/latest.json`; ilvl 79–83 по одиночным уровням.
+- Данные цен: скан trade2 `Conquerors of Wraeclast`, лига/курс из `prices/latest.json`; ilvl 79–83 по одиночным уровням. В таблице 56 баз (55 endgame + `Greatsword`); DropLevel как фильтр не используется — только item level.
 
 ## Источник и снимок
 
