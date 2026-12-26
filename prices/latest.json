@@ -20,6 +20,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -33,6 +36,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -46,6 +52,9 @@
       "minEx": 1,
       "p4Ex": 2,
       "medianEx": 2,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.143452,
       "supplyOk": true
     },
     {
@@ -59,6 +68,9 @@
       "minEx": 3,
       "p4Ex": 5,
       "medianEx": 5,
+      "minChaos": 0.215178,
+      "p4Chaos": 0.35863,
+      "medianChaos": 0.35863,
       "supplyOk": true
     },
     {
@@ -72,6 +84,9 @@
       "minEx": 13.941946,
       "p4Ex": 27.883891,
       "medianEx": 34.854864,
+      "minChaos": 1,
+      "p4Chaos": 2,
+      "medianChaos": 2.5,
       "supplyOk": true
     },
     {
@@ -85,6 +100,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -98,6 +116,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -111,6 +132,9 @@
       "minEx": 3,
       "p4Ex": 3,
       "medianEx": 3,
+      "minChaos": 0.215178,
+      "p4Chaos": 0.215178,
+      "medianChaos": 0.215178,
       "supplyOk": true
     },
     {
@@ -124,6 +148,9 @@
       "minEx": 50,
       "p4Ex": 80,
       "medianEx": 80,
+      "minChaos": 3.5863,
+      "p4Chaos": 5.73808,
+      "medianChaos": 5.73808,
       "supplyOk": true
     },
     {
@@ -137,6 +164,9 @@
       "minEx": 80,
       "p4Ex": 97.59362,
       "medianEx": 97.59362,
+      "minChaos": 5.73808,
+      "p4Chaos": 7,
+      "medianChaos": 7,
       "supplyOk": true
     },
     {
@@ -150,6 +180,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -163,6 +196,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -176,6 +212,9 @@
       "minEx": 3,
       "p4Ex": 3,
       "medianEx": 3,
+      "minChaos": 0.215178,
+      "p4Chaos": 0.215178,
+      "medianChaos": 0.215178,
       "supplyOk": true
     },
     {
@@ -189,6 +228,9 @@
       "minEx": 3,
       "p4Ex": 3,
       "medianEx": 3,
+      "minChaos": 0.215178,
+      "p4Chaos": 0.215178,
+      "medianChaos": 0.215178,
       "supplyOk": true
     },
     {
@@ -202,6 +244,9 @@
       "minEx": 5,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 0.35863,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -215,6 +260,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -228,6 +276,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -241,6 +292,9 @@
       "minEx": 2,
       "p4Ex": 2,
       "medianEx": 3,
+      "minChaos": 0.143452,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.215178,
       "supplyOk": true
     },
     {
@@ -254,6 +308,9 @@
       "minEx": 5,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 0.35863,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -267,6 +324,9 @@
       "minEx": 13,
       "p4Ex": 27.883891,
       "medianEx": 34.854864,
+      "minChaos": 0.932438,
+      "p4Chaos": 2,
+      "medianChaos": 2.5,
       "supplyOk": true
     },
     {
@@ -280,6 +340,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -293,6 +356,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -306,6 +372,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -319,6 +388,9 @@
       "minEx": 13.941946,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 1,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -332,6 +404,9 @@
       "minEx": 41.825837,
       "p4Ex": 41.825837,
       "medianEx": 55.767783,
+      "minChaos": 3,
+      "p4Chaos": 3,
+      "medianChaos": 4,
       "supplyOk": true
     },
     {
@@ -345,6 +420,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -358,6 +436,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -371,6 +452,9 @@
       "minEx": 1,
       "p4Ex": 2,
       "medianEx": 2,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.143452,
       "supplyOk": true
     },
     {
@@ -384,6 +468,9 @@
       "minEx": 2,
       "p4Ex": 3,
       "medianEx": 3,
+      "minChaos": 0.143452,
+      "p4Chaos": 0.215178,
+      "medianChaos": 0.215178,
       "supplyOk": true
     },
     {
@@ -397,6 +484,9 @@
       "minEx": 4,
       "p4Ex": 13.941946,
       "medianEx": 20.912919,
+      "minChaos": 0.286904,
+      "p4Chaos": 1,
+      "medianChaos": 1.5,
       "supplyOk": true
     },
     {
@@ -410,6 +500,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -423,6 +516,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -436,6 +532,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -449,6 +548,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -462,6 +564,9 @@
       "minEx": 3,
       "p4Ex": 8,
       "medianEx": 13.941946,
+      "minChaos": 0.215178,
+      "p4Chaos": 0.573808,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -475,6 +580,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -488,6 +596,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -501,6 +612,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -514,6 +628,9 @@
       "minEx": 1,
       "p4Ex": 3,
       "medianEx": 4,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.215178,
+      "medianChaos": 0.286904,
       "supplyOk": true
     },
     {
@@ -527,6 +644,9 @@
       "minEx": 13.941946,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 1,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -540,6 +660,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -553,6 +676,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -566,6 +692,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -579,6 +708,9 @@
       "minEx": 13,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 0.932438,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -592,6 +724,9 @@
       "minEx": 13.941946,
       "p4Ex": 13.941946,
       "medianEx": 27.883891,
+      "minChaos": 1,
+      "p4Chaos": 1,
+      "medianChaos": 2,
       "supplyOk": true
     },
     {
@@ -605,6 +740,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -618,6 +756,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -631,6 +772,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -644,6 +788,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -657,6 +804,9 @@
       "minEx": 2,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 0.143452,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -670,6 +820,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -683,6 +836,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -696,6 +852,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -709,6 +868,9 @@
       "minEx": 3,
       "p4Ex": 5,
       "medianEx": 5,
+      "minChaos": 0.215178,
+      "p4Chaos": 0.35863,
+      "medianChaos": 0.35863,
       "supplyOk": true
     },
     {
@@ -722,6 +884,9 @@
       "minEx": 13.941946,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 1,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -735,6 +900,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -748,6 +916,9 @@
       "minEx": 9,
       "p4Ex": 10,
       "medianEx": 10.5,
+      "minChaos": 0.645534,
+      "p4Chaos": 0.71726,
+      "medianChaos": 0.753123,
       "supplyOk": true
     },
     {
@@ -761,6 +932,9 @@
       "minEx": 9,
       "p4Ex": 10,
       "medianEx": 10,
+      "minChaos": 0.645534,
+      "p4Chaos": 0.71726,
+      "medianChaos": 0.71726,
       "supplyOk": true
     },
     {
@@ -774,6 +948,9 @@
       "minEx": 10,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 0.71726,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -787,6 +964,9 @@
       "minEx": 27.883891,
       "p4Ex": 55,
       "medianEx": 62.738756,
+      "minChaos": 2,
+      "p4Chaos": 3.94493,
+      "medianChaos": 4.5,
       "supplyOk": true
     },
     {
@@ -800,6 +980,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -813,6 +996,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -826,6 +1012,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -839,6 +1028,9 @@
       "minEx": 1,
       "p4Ex": 2,
       "medianEx": 3.5,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.251041,
       "supplyOk": true
     },
     {
@@ -852,6 +1044,9 @@
       "minEx": 13.941946,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 1,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -865,6 +1060,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -878,6 +1076,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -891,6 +1092,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -904,6 +1108,9 @@
       "minEx": 1,
       "p4Ex": 2,
       "medianEx": 2,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.143452,
       "supplyOk": true
     },
     {
@@ -917,6 +1124,9 @@
       "minEx": 5,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 0.35863,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -930,6 +1140,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -943,6 +1156,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -956,6 +1172,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -969,6 +1188,9 @@
       "minEx": 2,
       "p4Ex": 4,
       "medianEx": 4,
+      "minChaos": 0.143452,
+      "p4Chaos": 0.286904,
+      "medianChaos": 0.286904,
       "supplyOk": true
     },
     {
@@ -982,6 +1204,9 @@
       "minEx": 27.883891,
       "p4Ex": 41.825837,
       "medianEx": 69.709729,
+      "minChaos": 2,
+      "p4Chaos": 3,
+      "medianChaos": 5,
       "supplyOk": true
     },
     {
@@ -995,6 +1220,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1008,6 +1236,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -1021,6 +1252,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -1034,6 +1268,9 @@
       "minEx": 10,
       "p4Ex": 13,
       "medianEx": 13.470973,
+      "minChaos": 0.71726,
+      "p4Chaos": 0.932438,
+      "medianChaos": 0.966219,
       "supplyOk": true
     },
     {
@@ -1047,6 +1284,9 @@
       "minEx": 24,
       "p4Ex": 27.883891,
       "medianEx": 55.767783,
+      "minChaos": 1.721424,
+      "p4Chaos": 2,
+      "medianChaos": 4,
       "supplyOk": true
     },
     {
@@ -1060,6 +1300,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1073,6 +1316,9 @@
       "minEx": 2,
       "p4Ex": 2,
       "medianEx": 2,
+      "minChaos": 0.143452,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.143452,
       "supplyOk": true
     },
     {
@@ -1086,6 +1332,9 @@
       "minEx": 4,
       "p4Ex": 5,
       "medianEx": 6,
+      "minChaos": 0.286904,
+      "p4Chaos": 0.35863,
+      "medianChaos": 0.430356,
       "supplyOk": true
     },
     {
@@ -1099,6 +1348,9 @@
       "minEx": 41.825837,
       "p4Ex": 41.825837,
       "medianEx": 41.825837,
+      "minChaos": 3,
+      "p4Chaos": 3,
+      "medianChaos": 3,
       "supplyOk": true
     },
     {
@@ -1112,6 +1364,9 @@
       "minEx": 41.825837,
       "p4Ex": 41.825837,
       "medianEx": 41.825837,
+      "minChaos": 3,
+      "p4Chaos": 3,
+      "medianChaos": 3,
       "supplyOk": true
     },
     {
@@ -1125,6 +1380,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1138,6 +1396,9 @@
       "minEx": 1,
       "p4Ex": 2,
       "medianEx": 2,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.143452,
       "supplyOk": true
     },
     {
@@ -1151,6 +1412,9 @@
       "minEx": 2,
       "p4Ex": 3,
       "medianEx": 3,
+      "minChaos": 0.143452,
+      "p4Chaos": 0.215178,
+      "medianChaos": 0.215178,
       "supplyOk": true
     },
     {
@@ -1164,6 +1428,9 @@
       "minEx": 8,
       "p4Ex": 9,
       "medianEx": 9.5,
+      "minChaos": 0.573808,
+      "p4Chaos": 0.645534,
+      "medianChaos": 0.681397,
       "supplyOk": true
     },
     {
@@ -1177,6 +1444,9 @@
       "minEx": 13.941946,
       "p4Ex": 27.883891,
       "medianEx": 35.912919,
+      "minChaos": 1,
+      "p4Chaos": 2,
+      "medianChaos": 2.57589,
       "supplyOk": true
     },
     {
@@ -1190,6 +1460,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1203,6 +1476,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1216,6 +1492,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1229,6 +1508,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1242,6 +1524,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1255,6 +1540,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1268,6 +1556,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1281,6 +1572,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1294,6 +1588,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1307,6 +1604,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1320,6 +1620,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1333,6 +1636,9 @@
       "minEx": 8549.898224,
       "p4Ex": null,
       "medianEx": 8549.898224,
+      "minChaos": 613.25,
+      "p4Chaos": null,
+      "medianChaos": 613.25,
       "supplyOk": false
     },
     {
@@ -1346,6 +1652,9 @@
       "minEx": 8549.898224,
       "p4Ex": null,
       "medianEx": 8549.898224,
+      "minChaos": 613.25,
+      "p4Chaos": null,
+      "medianChaos": 613.25,
       "supplyOk": false
     },
     {
@@ -1359,6 +1668,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1372,6 +1684,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1385,6 +1700,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1398,6 +1716,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1411,6 +1732,9 @@
       "minEx": 3419.95929,
       "p4Ex": null,
       "medianEx": 3419.95929,
+      "minChaos": 245.3,
+      "p4Chaos": null,
+      "medianChaos": 245.3,
       "supplyOk": false
     },
     {
@@ -1424,6 +1748,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1437,6 +1764,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1450,6 +1780,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1463,6 +1796,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1476,6 +1812,9 @@
       "minEx": 2051.975574,
       "p4Ex": 2051.975574,
       "medianEx": 2051.975574,
+      "minChaos": 147.18,
+      "p4Chaos": 147.18,
+      "medianChaos": 147.18,
       "supplyOk": false
     },
     {
@@ -1489,6 +1828,9 @@
       "minEx": 2051.975574,
       "p4Ex": null,
       "medianEx": 2051.975574,
+      "minChaos": 147.18,
+      "p4Chaos": null,
+      "medianChaos": 147.18,
       "supplyOk": false
     },
     {
@@ -1502,6 +1844,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1515,6 +1860,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1528,6 +1876,9 @@
       "minEx": 3419.95929,
       "p4Ex": null,
       "medianEx": 3419.95929,
+      "minChaos": 245.3,
+      "p4Chaos": null,
+      "medianChaos": 245.3,
       "supplyOk": false
     },
     {
@@ -1541,6 +1892,9 @@
       "minEx": 45,
       "p4Ex": 1709.979645,
       "medianEx": 2051.975574,
+      "minChaos": 3.22767,
+      "p4Chaos": 122.65,
+      "medianChaos": 147.18,
       "supplyOk": true
     },
     {
@@ -1554,6 +1908,9 @@
       "minEx": 683.991858,
       "p4Ex": null,
       "medianEx": 683.991858,
+      "minChaos": 49.06,
+      "p4Chaos": null,
+      "medianChaos": 49.06,
       "supplyOk": false
     },
     {
@@ -1567,6 +1924,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1580,6 +1940,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1593,6 +1956,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1606,6 +1972,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1619,6 +1988,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1632,6 +2004,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1645,6 +2020,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1658,6 +2036,9 @@
       "minEx": 41.825837,
       "p4Ex": null,
       "medianEx": 41.825837,
+      "minChaos": 3,
+      "p4Chaos": null,
+      "medianChaos": 3,
       "supplyOk": false
     },
     {
@@ -1671,6 +2052,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1684,6 +2068,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1697,6 +2084,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1710,6 +2100,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1723,6 +2116,9 @@
       "minEx": 139.419457,
       "p4Ex": 341.995929,
       "medianEx": 341.995929,
+      "minChaos": 10,
+      "p4Chaos": 24.53,
+      "medianChaos": 24.53,
       "supplyOk": true
     },
     {
@@ -1736,6 +2132,9 @@
       "minEx": 278.838915,
       "p4Ex": 341.995929,
       "medianEx": 341.995929,
+      "minChaos": 20,
+      "p4Chaos": 24.53,
+      "medianChaos": 24.53,
       "supplyOk": true
     },
     {
@@ -1749,6 +2148,9 @@
       "minEx": 1709.979645,
       "p4Ex": null,
       "medianEx": 1709.979645,
+      "minChaos": 122.65,
+      "p4Chaos": null,
+      "medianChaos": 122.65,
       "supplyOk": false
     },
     {
@@ -1762,6 +2164,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1775,6 +2180,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1788,6 +2196,9 @@
       "minEx": 1025.987787,
       "p4Ex": null,
       "medianEx": 1025.987787,
+      "minChaos": 73.59,
+      "p4Chaos": null,
+      "medianChaos": 73.59,
       "supplyOk": false
     },
     {
@@ -1801,6 +2212,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1814,6 +2228,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1827,6 +2244,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1840,6 +2260,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1853,6 +2276,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1866,6 +2292,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1879,6 +2308,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1892,6 +2324,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1905,6 +2340,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1918,6 +2356,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1931,6 +2372,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1944,6 +2388,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1957,6 +2404,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1970,6 +2420,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -1983,6 +2436,9 @@
       "minEx": 341.995929,
       "p4Ex": null,
       "medianEx": 341.995929,
+      "minChaos": 24.53,
+      "p4Chaos": null,
+      "medianChaos": 24.53,
       "supplyOk": false
     },
     {
@@ -1996,6 +2452,9 @@
       "minEx": 341.995929,
       "p4Ex": 341.995929,
       "medianEx": 341.995929,
+      "minChaos": 24.53,
+      "p4Chaos": 24.53,
+      "medianChaos": 24.53,
       "supplyOk": false
     },
     {
@@ -2009,6 +2468,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2022,6 +2484,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2035,6 +2500,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2048,6 +2516,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2061,6 +2532,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2074,6 +2548,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2087,6 +2564,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2100,6 +2580,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2113,6 +2596,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2126,6 +2612,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2139,6 +2628,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2152,6 +2644,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2165,6 +2660,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2178,6 +2676,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2191,6 +2692,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2204,6 +2708,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2217,6 +2724,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2230,6 +2740,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2243,6 +2756,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2256,6 +2772,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2269,6 +2788,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2282,6 +2804,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2295,6 +2820,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2308,6 +2836,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2321,6 +2852,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2334,6 +2868,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2347,6 +2884,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2360,6 +2900,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2373,6 +2916,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2386,6 +2932,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2399,6 +2948,9 @@
       "minEx": 3419.95929,
       "p4Ex": null,
       "medianEx": 3419.95929,
+      "minChaos": 245.3,
+      "p4Chaos": null,
+      "medianChaos": 245.3,
       "supplyOk": false
     },
     {
@@ -2412,6 +2964,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2425,6 +2980,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2438,6 +2996,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2451,6 +3012,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2464,6 +3028,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2477,6 +3044,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2490,6 +3060,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2503,6 +3076,9 @@
       "minEx": 341.995929,
       "p4Ex": 5813.930792,
       "medianEx": 5813.930792,
+      "minChaos": 24.53,
+      "p4Chaos": 417.01,
+      "medianChaos": 417.01,
       "supplyOk": true
     },
     {
@@ -2516,6 +3092,9 @@
       "minEx": 683.991858,
       "p4Ex": null,
       "medianEx": 1025.987787,
+      "minChaos": 49.06,
+      "p4Chaos": null,
+      "medianChaos": 73.59,
       "supplyOk": false
     },
     {
@@ -2529,6 +3108,9 @@
       "minEx": 1367.983716,
       "p4Ex": 5813.930792,
       "medianEx": 3590.957254,
+      "minChaos": 98.12,
+      "p4Chaos": 417.01,
+      "medianChaos": 257.565,
       "supplyOk": false
     },
     {
@@ -2542,6 +3124,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2555,6 +3140,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2568,6 +3156,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2581,6 +3172,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2594,6 +3188,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2607,6 +3204,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2620,6 +3220,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2633,6 +3236,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2646,6 +3252,9 @@
       "minEx": 341.995929,
       "p4Ex": null,
       "medianEx": 341.995929,
+      "minChaos": 24.53,
+      "p4Chaos": null,
+      "medianChaos": 24.53,
       "supplyOk": false
     },
     {
@@ -2659,6 +3268,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2672,6 +3284,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2685,6 +3300,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2698,6 +3316,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2711,6 +3332,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2724,6 +3348,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2737,6 +3364,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2750,6 +3380,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2763,6 +3396,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2776,6 +3412,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2789,6 +3428,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2802,6 +3444,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2815,6 +3460,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2828,6 +3476,9 @@
       "minEx": 278.838915,
       "p4Ex": null,
       "medianEx": 278.838915,
+      "minChaos": 20,
+      "p4Chaos": null,
+      "medianChaos": 20,
       "supplyOk": false
     },
     {
@@ -2841,6 +3492,9 @@
       "minEx": 3419.95929,
       "p4Ex": null,
       "medianEx": 3419.95929,
+      "minChaos": 245.3,
+      "p4Chaos": null,
+      "medianChaos": 245.3,
       "supplyOk": false
     },
     {
@@ -2854,6 +3508,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2867,6 +3524,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2880,6 +3540,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2893,6 +3556,9 @@
       "minEx": 41.825837,
       "p4Ex": null,
       "medianEx": 118.506539,
+      "minChaos": 3,
+      "p4Chaos": null,
+      "medianChaos": 8.5,
       "supplyOk": false
     },
     {
@@ -2906,6 +3572,9 @@
       "minEx": 683.991858,
       "p4Ex": null,
       "medianEx": 683.991858,
+      "minChaos": 49.06,
+      "p4Chaos": null,
+      "medianChaos": 49.06,
       "supplyOk": false
     },
     {
@@ -2919,6 +3588,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2932,6 +3604,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2945,6 +3620,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2958,6 +3636,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2971,6 +3652,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2984,6 +3668,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -2997,6 +3684,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3010,6 +3700,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3023,6 +3716,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3036,6 +3732,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3049,6 +3748,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3062,6 +3764,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3075,6 +3780,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3088,6 +3796,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -3101,6 +3812,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 2,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.143452,
       "supplyOk": true
     },
     {
@@ -3114,6 +3828,9 @@
       "minEx": 1,
       "p4Ex": 2,
       "medianEx": 2.5,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.179315,
       "supplyOk": true
     },
     {
@@ -3127,6 +3844,9 @@
       "minEx": 5,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 0.35863,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -3140,6 +3860,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3153,6 +3876,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1.5,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.107589,
       "supplyOk": true
     },
     {
@@ -3166,6 +3892,9 @@
       "minEx": 1,
       "p4Ex": 2,
       "medianEx": 2,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.143452,
       "supplyOk": true
     },
     {
@@ -3179,6 +3908,9 @@
       "minEx": 13.941946,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 1,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -3192,6 +3924,9 @@
       "minEx": 13.941946,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 1,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -3205,6 +3940,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3218,6 +3956,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1.5,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.107589,
       "supplyOk": true
     },
     {
@@ -3231,6 +3972,9 @@
       "minEx": 5,
       "p4Ex": 5,
       "medianEx": 5,
+      "minChaos": 0.35863,
+      "p4Chaos": 0.35863,
+      "medianChaos": 0.35863,
       "supplyOk": true
     },
     {
@@ -3244,6 +3988,9 @@
       "minEx": 97.59362,
       "p4Ex": 139,
       "medianEx": 139.419457,
+      "minChaos": 7,
+      "p4Chaos": 9.969914,
+      "medianChaos": 10,
       "supplyOk": true
     },
     {
@@ -3257,6 +4004,9 @@
       "minEx": 139.419457,
       "p4Ex": 153.361403,
       "medianEx": 167.303349,
+      "minChaos": 10,
+      "p4Chaos": 11,
+      "medianChaos": 12,
       "supplyOk": true
     },
     {
@@ -3270,6 +4020,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3283,6 +4036,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -3296,6 +4052,9 @@
       "minEx": 1,
       "p4Ex": 2,
       "medianEx": 3,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.215178,
       "supplyOk": true
     },
     {
@@ -3309,6 +4068,9 @@
       "minEx": 10,
       "p4Ex": 13,
       "medianEx": 13.941946,
+      "minChaos": 0.71726,
+      "p4Chaos": 0.932438,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -3322,6 +4084,9 @@
       "minEx": 27.883891,
       "p4Ex": 27.883891,
       "medianEx": 34.854864,
+      "minChaos": 2,
+      "p4Chaos": 2,
+      "medianChaos": 2.5,
       "supplyOk": true
     },
     {
@@ -3335,6 +4100,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3348,6 +4116,9 @@
       "minEx": 1,
       "p4Ex": 2,
       "medianEx": 2,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.143452,
       "supplyOk": true
     },
     {
@@ -3361,6 +4132,9 @@
       "minEx": 2,
       "p4Ex": 4,
       "medianEx": 4.5,
+      "minChaos": 0.143452,
+      "p4Chaos": 0.286904,
+      "medianChaos": 0.322767,
       "supplyOk": true
     },
     {
@@ -3374,6 +4148,9 @@
       "minEx": 8,
       "p4Ex": 10,
       "medianEx": 10,
+      "minChaos": 0.573808,
+      "p4Chaos": 0.71726,
+      "medianChaos": 0.71726,
       "supplyOk": true
     },
     {
@@ -3387,6 +4164,9 @@
       "minEx": 13.941946,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 1,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -3400,6 +4180,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3413,6 +4196,9 @@
       "minEx": 3,
       "p4Ex": 4,
       "medianEx": 4,
+      "minChaos": 0.215178,
+      "p4Chaos": 0.286904,
+      "medianChaos": 0.286904,
       "supplyOk": true
     },
     {
@@ -3426,6 +4212,9 @@
       "minEx": 4,
       "p4Ex": 5,
       "medianEx": 5,
+      "minChaos": 0.286904,
+      "p4Chaos": 0.35863,
+      "medianChaos": 0.35863,
       "supplyOk": true
     },
     {
@@ -3439,6 +4228,9 @@
       "minEx": 27.883891,
       "p4Ex": 98,
       "medianEx": 99.5,
+      "minChaos": 2,
+      "p4Chaos": 7.029148,
+      "medianChaos": 7.136737,
       "supplyOk": true
     },
     {
@@ -3452,6 +4244,9 @@
       "minEx": 97.59362,
       "p4Ex": 111.535566,
       "medianEx": 111.535566,
+      "minChaos": 7,
+      "p4Chaos": 8,
+      "medianChaos": 8,
       "supplyOk": true
     },
     {
@@ -3465,6 +4260,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3478,6 +4276,9 @@
       "minEx": 1,
       "p4Ex": 2,
       "medianEx": 2,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.143452,
       "supplyOk": true
     },
     {
@@ -3491,6 +4292,9 @@
       "minEx": 1,
       "p4Ex": 3,
       "medianEx": 3,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.215178,
+      "medianChaos": 0.215178,
       "supplyOk": true
     },
     {
@@ -3504,6 +4308,9 @@
       "minEx": 3,
       "p4Ex": 5,
       "medianEx": 5,
+      "minChaos": 0.215178,
+      "p4Chaos": 0.35863,
+      "medianChaos": 0.35863,
       "supplyOk": true
     },
     {
@@ -3517,6 +4324,9 @@
       "minEx": 7,
       "p4Ex": 13.941946,
       "medianEx": 13.941946,
+      "minChaos": 0.502082,
+      "p4Chaos": 1,
+      "medianChaos": 1,
       "supplyOk": true
     },
     {
@@ -3530,6 +4340,9 @@
       "minEx": null,
       "p4Ex": null,
       "medianEx": null,
+      "minChaos": null,
+      "p4Chaos": null,
+      "medianChaos": null,
       "supplyOk": false
     },
     {
@@ -3543,6 +4356,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -3556,6 +4372,9 @@
       "minEx": 1,
       "p4Ex": 1,
       "medianEx": 1,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.071726,
+      "medianChaos": 0.071726,
       "supplyOk": true
     },
     {
@@ -3569,6 +4388,9 @@
       "minEx": 13.941946,
       "p4Ex": 23,
       "medianEx": 23.5,
+      "minChaos": 1,
+      "p4Chaos": 1.649698,
+      "medianChaos": 1.685561,
       "supplyOk": true
     },
     {
@@ -3582,6 +4404,9 @@
       "minEx": 13.941946,
       "p4Ex": 41.825837,
       "medianEx": 55.767783,
+      "minChaos": 1,
+      "p4Chaos": 3,
+      "medianChaos": 4,
       "supplyOk": true
     }
   ]
