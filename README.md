@@ -11,6 +11,13 @@
 | [`bases/bases-endgame-flasks.json`](bases/bases-endgame-flasks.json) | 87 | 55 endgame-баз (80+) + 32 Life/Mana/Utility Flask |
 | [`bases/bases-flasks-charms.json`](bases/bases-flasks-charms.json) | 32 | 9 Life + 10 Mana (включая `Anemic Flask`) + 13 Utility Flask |
 
+## Таблица цен
+
+- Простая HTML-таблица с сортировкой по колонкам и фильтрами по ilvl, классу, поиску и стоимости базы (min / p4 / медиана, диапазон в ex): **https://gafgafgaf5612.github.io/poe2-bases/**
+- Исходник таблицы: [`index.html`](index.html); компактные данные: [`prices/latest.json`](prices/latest.json).
+- По умолчанию включён фильтр «≥ 10 лотов» (толстый рынок); снимите галочку, чтобы увидеть все строки, включая тонкие рынки и базы без лотов.
+- Данные цен: скан trade2 `Conquerors of Wraeclast`, лига/курс из `prices/latest.json`; ilvl 79–83 по одиночным уровням.
+
 ## Источник и снимок
 
 - Клиент: Path of Exile 2, `Bundles2/_.index.bin`, SHA-256 `54e351e41af084d7a425dd2566285ece5ff8f0ceed04c5207e1c4e489e69e59f` (размер 142 913 843 байта, mtime `2026-12-24T12:23:09.577Z`).
