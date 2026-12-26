@@ -1,7 +1,7 @@
 {
   "league": "Conquerors of Wraeclast",
-  "generatedAt": "2026-12-26T14:27:43.339Z",
-  "scan": "prices-conquerors-of-wraeclast-2026-12-26_2127.json",
+  "generatedAt": "2026-12-26T14:53:24.981Z",
+  "scan": "prices-conquerors-of-wraeclast-2026-12-26_2153.json",
   "clientIndexSha256": "54e351e41af084d7a425dd2566285ece5ff8f0ceed04c5207e1c4e489e69e59f",
   "minLots": 10,
   "rates": {
@@ -12,7 +12,6 @@
     {
       "base": "Adherent Cuffs",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -28,7 +27,6 @@
     {
       "base": "Adherent Cuffs",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -44,7 +42,6 @@
     {
       "base": "Adherent Cuffs",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -60,7 +57,6 @@
     {
       "base": "Adherent Cuffs",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -76,7 +72,6 @@
     {
       "base": "Adherent Cuffs",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -92,7 +87,6 @@
     {
       "base": "Ancestral Tiara",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -108,7 +102,6 @@
     {
       "base": "Ancestral Tiara",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -124,7 +117,6 @@
     {
       "base": "Ancestral Tiara",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -140,7 +132,6 @@
     {
       "base": "Ancestral Tiara",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -156,7 +147,6 @@
     {
       "base": "Ancestral Tiara",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -172,7 +162,6 @@
     {
       "base": "Austere Garb",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -188,7 +177,6 @@
     {
       "base": "Austere Garb",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -204,7 +192,6 @@
     {
       "base": "Austere Garb",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -220,7 +207,6 @@
     {
       "base": "Austere Garb",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -236,7 +222,6 @@
     {
       "base": "Austere Garb",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -252,7 +237,6 @@
     {
       "base": "Blacksteel Gauntlets",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -268,7 +252,6 @@
     {
       "base": "Blacksteel Gauntlets",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -284,7 +267,6 @@
     {
       "base": "Blacksteel Gauntlets",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -300,7 +282,6 @@
     {
       "base": "Blacksteel Gauntlets",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -316,7 +297,6 @@
     {
       "base": "Blacksteel Gauntlets",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -332,7 +312,6 @@
     {
       "base": "Blacksteel Sabatons",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -348,7 +327,6 @@
     {
       "base": "Blacksteel Sabatons",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -364,7 +342,6 @@
     {
       "base": "Blacksteel Sabatons",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -380,7 +357,6 @@
     {
       "base": "Blacksteel Sabatons",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -396,7 +372,6 @@
     {
       "base": "Blacksteel Sabatons",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -412,7 +387,6 @@
     {
       "base": "Corsair Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -428,7 +402,6 @@
     {
       "base": "Corsair Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -444,7 +417,6 @@
     {
       "base": "Corsair Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -460,7 +432,6 @@
     {
       "base": "Corsair Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -476,7 +447,6 @@
     {
       "base": "Corsair Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -492,7 +462,6 @@
     {
       "base": "Cryptic Crown",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -508,7 +477,6 @@
     {
       "base": "Cryptic Crown",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -524,7 +492,6 @@
     {
       "base": "Cryptic Crown",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -540,7 +507,6 @@
     {
       "base": "Cryptic Crown",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -556,7 +522,6 @@
     {
       "base": "Cryptic Crown",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -572,7 +537,6 @@
     {
       "base": "Cryptic Leggings",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -588,7 +552,6 @@
     {
       "base": "Cryptic Leggings",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -604,7 +567,6 @@
     {
       "base": "Cryptic Leggings",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -620,7 +582,6 @@
     {
       "base": "Cryptic Leggings",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -636,7 +597,6 @@
     {
       "base": "Cryptic Leggings",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -652,7 +612,6 @@
     {
       "base": "Daggerfoot Shoes",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -668,7 +627,6 @@
     {
       "base": "Daggerfoot Shoes",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -684,7 +642,6 @@
     {
       "base": "Daggerfoot Shoes",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -700,7 +657,6 @@
     {
       "base": "Daggerfoot Shoes",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -716,7 +672,6 @@
     {
       "base": "Daggerfoot Shoes",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -732,7 +687,6 @@
     {
       "base": "Desert Buckler",
       "classes": "Bucklers",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -748,7 +702,6 @@
     {
       "base": "Desert Buckler",
       "classes": "Bucklers",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -764,7 +717,6 @@
     {
       "base": "Desert Buckler",
       "classes": "Bucklers",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -780,7 +732,6 @@
     {
       "base": "Desert Buckler",
       "classes": "Bucklers",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -796,7 +747,6 @@
     {
       "base": "Desert Buckler",
       "classes": "Bucklers",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -812,7 +762,6 @@
     {
       "base": "Drakeskin Boots",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -828,7 +777,6 @@
     {
       "base": "Drakeskin Boots",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -844,7 +792,6 @@
     {
       "base": "Drakeskin Boots",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -860,7 +807,6 @@
     {
       "base": "Drakeskin Boots",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -876,7 +822,6 @@
     {
       "base": "Drakeskin Boots",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -892,7 +837,6 @@
     {
       "base": "Feathered Raiment",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -908,7 +852,6 @@
     {
       "base": "Feathered Raiment",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -924,7 +867,6 @@
     {
       "base": "Feathered Raiment",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -940,7 +882,6 @@
     {
       "base": "Feathered Raiment",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -956,7 +897,6 @@
     {
       "base": "Feathered Raiment",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -972,7 +912,6 @@
     {
       "base": "Freebooter Cap",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -988,7 +927,6 @@
     {
       "base": "Freebooter Cap",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -1004,7 +942,6 @@
     {
       "base": "Freebooter Cap",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -1020,7 +957,6 @@
     {
       "base": "Freebooter Cap",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -1036,7 +972,6 @@
     {
       "base": "Freebooter Cap",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -1052,7 +987,6 @@
     {
       "base": "Gladiatorial Helm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1068,7 +1002,6 @@
     {
       "base": "Gladiatorial Helm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -1084,7 +1017,6 @@
     {
       "base": "Gladiatorial Helm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -1100,7 +1032,6 @@
     {
       "base": "Gladiatorial Helm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -1116,7 +1047,6 @@
     {
       "base": "Gladiatorial Helm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -1130,9 +1060,83 @@
       "supplyOk": true
     },
     {
+      "base": "Greatsword",
+      "classes": "Two Hand Swords",
+      "ilvl": "79",
+      "ilvlMin": 79,
+      "fetched": 10,
+      "total": 8634,
+      "minEx": 1,
+      "p4Ex": 2,
+      "medianEx": 2,
+      "minChaos": 0.071726,
+      "p4Chaos": 0.143452,
+      "medianChaos": 0.143452,
+      "supplyOk": true
+    },
+    {
+      "base": "Greatsword",
+      "classes": "Two Hand Swords",
+      "ilvl": "80",
+      "ilvlMin": 80,
+      "fetched": 10,
+      "total": 7714,
+      "minEx": 2,
+      "p4Ex": 3,
+      "medianEx": 3,
+      "minChaos": 0.143452,
+      "p4Chaos": 0.215178,
+      "medianChaos": 0.215178,
+      "supplyOk": true
+    },
+    {
+      "base": "Greatsword",
+      "classes": "Two Hand Swords",
+      "ilvl": "81",
+      "ilvlMin": 81,
+      "fetched": 10,
+      "total": 1680,
+      "minEx": 3,
+      "p4Ex": 27.883891,
+      "medianEx": 34.854864,
+      "minChaos": 0.215178,
+      "p4Chaos": 2,
+      "medianChaos": 2.5,
+      "supplyOk": true
+    },
+    {
+      "base": "Greatsword",
+      "classes": "Two Hand Swords",
+      "ilvl": "82",
+      "ilvlMin": 82,
+      "fetched": 10,
+      "total": 422,
+      "minEx": 341.995929,
+      "p4Ex": 362.490589,
+      "medianEx": 369.461562,
+      "minChaos": 24.53,
+      "p4Chaos": 26,
+      "medianChaos": 26.5,
+      "supplyOk": true
+    },
+    {
+      "base": "Greatsword",
+      "classes": "Two Hand Swords",
+      "ilvl": "83",
+      "ilvlMin": 83,
+      "fetched": 10,
+      "total": 120,
+      "minEx": 390.374481,
+      "p4Ex": 390.374481,
+      "medianEx": 390.374481,
+      "minChaos": 28,
+      "p4Chaos": 28,
+      "medianChaos": 28,
+      "supplyOk": true
+    },
+    {
       "base": "Grinning Mask",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1148,7 +1152,6 @@
     {
       "base": "Grinning Mask",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -1164,7 +1167,6 @@
     {
       "base": "Grinning Mask",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -1180,7 +1182,6 @@
     {
       "base": "Grinning Mask",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -1196,7 +1197,6 @@
     {
       "base": "Grinning Mask",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -1212,7 +1212,6 @@
     {
       "base": "Imperial Greathelm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1228,7 +1227,6 @@
     {
       "base": "Imperial Greathelm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -1244,7 +1242,6 @@
     {
       "base": "Imperial Greathelm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -1260,7 +1257,6 @@
     {
       "base": "Imperial Greathelm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -1276,7 +1272,6 @@
     {
       "base": "Imperial Greathelm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -1292,7 +1287,6 @@
     {
       "base": "Massive Mitts",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1308,7 +1302,6 @@
     {
       "base": "Massive Mitts",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -1324,7 +1317,6 @@
     {
       "base": "Massive Mitts",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -1340,7 +1332,6 @@
     {
       "base": "Massive Mitts",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -1356,7 +1347,6 @@
     {
       "base": "Massive Mitts",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -1372,7 +1362,6 @@
     {
       "base": "Polished Bracers",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1388,7 +1377,6 @@
     {
       "base": "Polished Bracers",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -1404,7 +1392,6 @@
     {
       "base": "Polished Bracers",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -1420,7 +1407,6 @@
     {
       "base": "Polished Bracers",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -1436,7 +1422,6 @@
     {
       "base": "Polished Bracers",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -1452,7 +1437,6 @@
     {
       "base": "Primordial Blade",
       "classes": "Two Hand Swords",
-      "dropLevel": 90,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1468,7 +1452,6 @@
     {
       "base": "Primordial Blade",
       "classes": "Two Hand Swords",
-      "dropLevel": 90,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -1484,7 +1467,6 @@
     {
       "base": "Primordial Blade",
       "classes": "Two Hand Swords",
-      "dropLevel": 90,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -1500,7 +1482,6 @@
     {
       "base": "Primordial Blade",
       "classes": "Two Hand Swords",
-      "dropLevel": 90,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -1516,7 +1497,6 @@
     {
       "base": "Primordial Blade",
       "classes": "Two Hand Swords",
-      "dropLevel": 90,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -1532,7 +1512,6 @@
     {
       "base": "Runeforged Adherent Cuffs",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1548,7 +1527,6 @@
     {
       "base": "Runeforged Adherent Cuffs",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -1564,7 +1542,6 @@
     {
       "base": "Runeforged Adherent Cuffs",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -1580,7 +1557,6 @@
     {
       "base": "Runeforged Adherent Cuffs",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -1596,7 +1572,6 @@
     {
       "base": "Runeforged Adherent Cuffs",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -1612,7 +1587,6 @@
     {
       "base": "Runeforged Ancestral Tiara",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1628,7 +1602,6 @@
     {
       "base": "Runeforged Ancestral Tiara",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 1,
@@ -1644,7 +1617,6 @@
     {
       "base": "Runeforged Ancestral Tiara",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 1,
@@ -1660,7 +1632,6 @@
     {
       "base": "Runeforged Ancestral Tiara",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -1676,7 +1647,6 @@
     {
       "base": "Runeforged Ancestral Tiara",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -1692,7 +1662,6 @@
     {
       "base": "Runeforged Austere Garb",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1708,7 +1677,6 @@
     {
       "base": "Runeforged Austere Garb",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -1724,7 +1692,6 @@
     {
       "base": "Runeforged Austere Garb",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 1,
@@ -1740,7 +1707,6 @@
     {
       "base": "Runeforged Austere Garb",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -1756,7 +1722,6 @@
     {
       "base": "Runeforged Austere Garb",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -1772,7 +1737,6 @@
     {
       "base": "Runeforged Blacksteel Gauntlets",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1788,7 +1752,6 @@
     {
       "base": "Runeforged Blacksteel Gauntlets",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -1804,7 +1767,6 @@
     {
       "base": "Runeforged Blacksteel Gauntlets",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 4,
@@ -1820,7 +1782,6 @@
     {
       "base": "Runeforged Blacksteel Gauntlets",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 1,
@@ -1836,7 +1797,6 @@
     {
       "base": "Runeforged Blacksteel Gauntlets",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -1852,7 +1812,6 @@
     {
       "base": "Runeforged Blacksteel Sabatons",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1868,7 +1827,6 @@
     {
       "base": "Runeforged Blacksteel Sabatons",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 1,
@@ -1884,7 +1842,6 @@
     {
       "base": "Runeforged Blacksteel Sabatons",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -1900,7 +1857,6 @@
     {
       "base": "Runeforged Blacksteel Sabatons",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 1,
@@ -1916,7 +1872,6 @@
     {
       "base": "Runeforged Blacksteel Sabatons",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -1932,7 +1887,6 @@
     {
       "base": "Runeforged Corsair Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -1948,7 +1902,6 @@
     {
       "base": "Runeforged Corsair Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -1964,7 +1917,6 @@
     {
       "base": "Runeforged Corsair Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -1980,7 +1932,6 @@
     {
       "base": "Runeforged Corsair Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -1996,7 +1947,6 @@
     {
       "base": "Runeforged Corsair Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2012,7 +1962,6 @@
     {
       "base": "Runeforged Cryptic Crown",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2028,7 +1977,6 @@
     {
       "base": "Runeforged Cryptic Crown",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 1,
@@ -2044,7 +1992,6 @@
     {
       "base": "Runeforged Cryptic Crown",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -2060,7 +2007,6 @@
     {
       "base": "Runeforged Cryptic Crown",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -2076,7 +2022,6 @@
     {
       "base": "Runeforged Cryptic Crown",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2092,7 +2037,6 @@
     {
       "base": "Runeforged Cryptic Leggings",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2108,7 +2052,6 @@
     {
       "base": "Runeforged Cryptic Leggings",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -2124,7 +2067,6 @@
     {
       "base": "Runeforged Cryptic Leggings",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -2140,7 +2082,6 @@
     {
       "base": "Runeforged Cryptic Leggings",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 1,
@@ -2156,7 +2097,6 @@
     {
       "base": "Runeforged Cryptic Leggings",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2172,7 +2112,6 @@
     {
       "base": "Runeforged Daggerfoot Shoes",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2188,7 +2127,6 @@
     {
       "base": "Runeforged Daggerfoot Shoes",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 1,
@@ -2204,7 +2142,6 @@
     {
       "base": "Runeforged Daggerfoot Shoes",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -2220,7 +2157,6 @@
     {
       "base": "Runeforged Daggerfoot Shoes",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -2236,7 +2172,6 @@
     {
       "base": "Runeforged Daggerfoot Shoes",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2252,7 +2187,6 @@
     {
       "base": "Runeforged Desert Buckler",
       "classes": "Bucklers",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2268,7 +2202,6 @@
     {
       "base": "Runeforged Desert Buckler",
       "classes": "Bucklers",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -2284,7 +2217,6 @@
     {
       "base": "Runeforged Desert Buckler",
       "classes": "Bucklers",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -2300,7 +2232,6 @@
     {
       "base": "Runeforged Desert Buckler",
       "classes": "Bucklers",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -2316,7 +2247,6 @@
     {
       "base": "Runeforged Desert Buckler",
       "classes": "Bucklers",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2332,7 +2262,6 @@
     {
       "base": "Runeforged Drakeskin Boots",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2348,7 +2277,6 @@
     {
       "base": "Runeforged Drakeskin Boots",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -2364,7 +2292,6 @@
     {
       "base": "Runeforged Drakeskin Boots",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -2380,7 +2307,6 @@
     {
       "base": "Runeforged Drakeskin Boots",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -2396,7 +2322,6 @@
     {
       "base": "Runeforged Drakeskin Boots",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2412,7 +2337,6 @@
     {
       "base": "Runeforged Feathered Raiment",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2428,7 +2352,6 @@
     {
       "base": "Runeforged Feathered Raiment",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 3,
@@ -2444,7 +2367,6 @@
     {
       "base": "Runeforged Feathered Raiment",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 6,
@@ -2460,7 +2382,6 @@
     {
       "base": "Runeforged Feathered Raiment",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -2476,7 +2397,6 @@
     {
       "base": "Runeforged Feathered Raiment",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2492,7 +2412,6 @@
     {
       "base": "Runeforged Freebooter Cap",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2508,7 +2427,6 @@
     {
       "base": "Runeforged Freebooter Cap",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -2524,7 +2442,6 @@
     {
       "base": "Runeforged Freebooter Cap",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -2540,7 +2457,6 @@
     {
       "base": "Runeforged Freebooter Cap",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -2556,7 +2472,6 @@
     {
       "base": "Runeforged Freebooter Cap",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2572,7 +2487,6 @@
     {
       "base": "Runeforged Gladiatorial Helm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2588,7 +2502,6 @@
     {
       "base": "Runeforged Gladiatorial Helm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -2604,7 +2517,6 @@
     {
       "base": "Runeforged Gladiatorial Helm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -2620,7 +2532,6 @@
     {
       "base": "Runeforged Gladiatorial Helm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -2636,7 +2547,6 @@
     {
       "base": "Runeforged Gladiatorial Helm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2652,7 +2562,6 @@
     {
       "base": "Runeforged Grinning Mask",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2668,7 +2577,6 @@
     {
       "base": "Runeforged Grinning Mask",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -2684,7 +2592,6 @@
     {
       "base": "Runeforged Grinning Mask",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -2700,7 +2607,6 @@
     {
       "base": "Runeforged Grinning Mask",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -2716,7 +2622,6 @@
     {
       "base": "Runeforged Grinning Mask",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2732,7 +2637,6 @@
     {
       "base": "Runeforged Imperial Greathelm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2748,7 +2652,6 @@
     {
       "base": "Runeforged Imperial Greathelm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -2764,7 +2667,6 @@
     {
       "base": "Runeforged Imperial Greathelm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -2780,7 +2682,6 @@
     {
       "base": "Runeforged Imperial Greathelm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -2796,7 +2697,6 @@
     {
       "base": "Runeforged Imperial Greathelm",
       "classes": "Helmets",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2812,7 +2712,6 @@
     {
       "base": "Runeforged Massive Mitts",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2828,7 +2727,6 @@
     {
       "base": "Runeforged Massive Mitts",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -2844,7 +2742,6 @@
     {
       "base": "Runeforged Massive Mitts",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -2860,7 +2757,6 @@
     {
       "base": "Runeforged Massive Mitts",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -2876,7 +2772,6 @@
     {
       "base": "Runeforged Massive Mitts",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2892,7 +2787,6 @@
     {
       "base": "Runeforged Polished Bracers",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2908,7 +2802,6 @@
     {
       "base": "Runeforged Polished Bracers",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -2924,7 +2817,6 @@
     {
       "base": "Runeforged Polished Bracers",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -2940,7 +2832,6 @@
     {
       "base": "Runeforged Polished Bracers",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 1,
@@ -2956,7 +2847,6 @@
     {
       "base": "Runeforged Polished Bracers",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -2972,7 +2862,6 @@
     {
       "base": "Runeforged Seastorm Mantle",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -2988,7 +2877,6 @@
     {
       "base": "Runeforged Seastorm Mantle",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -3004,7 +2892,6 @@
     {
       "base": "Runeforged Seastorm Mantle",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -3020,7 +2907,6 @@
     {
       "base": "Runeforged Seastorm Mantle",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -3036,7 +2922,6 @@
     {
       "base": "Runeforged Seastorm Mantle",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -3052,7 +2937,6 @@
     {
       "base": "Runeforged Secured Wraps",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3068,7 +2952,6 @@
     {
       "base": "Runeforged Secured Wraps",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -3084,7 +2967,6 @@
     {
       "base": "Runeforged Secured Wraps",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 3,
@@ -3100,7 +2982,6 @@
     {
       "base": "Runeforged Secured Wraps",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 4,
@@ -3116,7 +2997,6 @@
     {
       "base": "Runeforged Secured Wraps",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -3132,7 +3012,6 @@
     {
       "base": "Runeforged Sekhema Sandals",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3148,7 +3027,6 @@
     {
       "base": "Runeforged Sekhema Sandals",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -3164,7 +3042,6 @@
     {
       "base": "Runeforged Sekhema Sandals",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -3180,7 +3057,6 @@
     {
       "base": "Runeforged Sekhema Sandals",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -3196,7 +3072,6 @@
     {
       "base": "Runeforged Sekhema Sandals",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -3212,7 +3087,6 @@
     {
       "base": "Runeforged Sirenscale Gloves",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3228,7 +3102,6 @@
     {
       "base": "Runeforged Sirenscale Gloves",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -3244,7 +3117,6 @@
     {
       "base": "Runeforged Sirenscale Gloves",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 1,
@@ -3260,7 +3132,6 @@
     {
       "base": "Runeforged Sirenscale Gloves",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -3276,7 +3147,6 @@
     {
       "base": "Runeforged Sirenscale Gloves",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -3292,7 +3162,6 @@
     {
       "base": "Runeforged Tasalian Focus",
       "classes": "Foci",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3308,7 +3177,6 @@
     {
       "base": "Runeforged Tasalian Focus",
       "classes": "Foci",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -3324,7 +3192,6 @@
     {
       "base": "Runeforged Tasalian Focus",
       "classes": "Foci",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -3340,7 +3207,6 @@
     {
       "base": "Runeforged Tasalian Focus",
       "classes": "Foci",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -3356,7 +3222,6 @@
     {
       "base": "Runeforged Tasalian Focus",
       "classes": "Foci",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -3372,7 +3237,6 @@
     {
       "base": "Runeforged Tasalian Greaves",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3388,7 +3252,6 @@
     {
       "base": "Runeforged Tasalian Greaves",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -3404,7 +3267,6 @@
     {
       "base": "Runeforged Tasalian Greaves",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -3420,7 +3282,6 @@
     {
       "base": "Runeforged Tasalian Greaves",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -3436,7 +3297,6 @@
     {
       "base": "Runeforged Tasalian Greaves",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -3452,7 +3312,6 @@
     {
       "base": "Runeforged Thane Mail",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3468,7 +3327,6 @@
     {
       "base": "Runeforged Thane Mail",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 1,
@@ -3484,7 +3342,6 @@
     {
       "base": "Runeforged Thane Mail",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 1,
@@ -3500,7 +3357,6 @@
     {
       "base": "Runeforged Thane Mail",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -3516,7 +3372,6 @@
     {
       "base": "Runeforged Thane Mail",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -3532,7 +3387,6 @@
     {
       "base": "Runeforged Warlord Cuirass",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3548,7 +3402,6 @@
     {
       "base": "Runeforged Warlord Cuirass",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 2,
@@ -3564,7 +3417,6 @@
     {
       "base": "Runeforged Warlord Cuirass",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 1,
@@ -3580,7 +3432,6 @@
     {
       "base": "Runeforged Warlord Cuirass",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -3596,7 +3447,6 @@
     {
       "base": "Runeforged Warlord Cuirass",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -3612,7 +3462,6 @@
     {
       "base": "Runemastered Adorned Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3628,7 +3477,6 @@
     {
       "base": "Runemastered Adorned Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -3644,7 +3492,6 @@
     {
       "base": "Runemastered Adorned Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -3660,7 +3507,6 @@
     {
       "base": "Runemastered Adorned Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -3676,7 +3522,6 @@
     {
       "base": "Runemastered Adorned Coat",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -3692,7 +3537,6 @@
     {
       "base": "Runemastered Primal Markings",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3708,7 +3552,6 @@
     {
       "base": "Runemastered Primal Markings",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 0,
@@ -3724,7 +3567,6 @@
     {
       "base": "Runemastered Primal Markings",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 0,
@@ -3740,7 +3582,6 @@
     {
       "base": "Runemastered Primal Markings",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 0,
@@ -3756,7 +3597,6 @@
     {
       "base": "Runemastered Primal Markings",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 0,
@@ -3772,7 +3612,6 @@
     {
       "base": "Seastorm Mantle",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3788,7 +3627,6 @@
     {
       "base": "Seastorm Mantle",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -3804,7 +3642,6 @@
     {
       "base": "Seastorm Mantle",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -3820,7 +3657,6 @@
     {
       "base": "Seastorm Mantle",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -3836,7 +3672,6 @@
     {
       "base": "Seastorm Mantle",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -3852,7 +3687,6 @@
     {
       "base": "Secured Wraps",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3868,7 +3702,6 @@
     {
       "base": "Secured Wraps",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -3884,7 +3717,6 @@
     {
       "base": "Secured Wraps",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -3900,7 +3732,6 @@
     {
       "base": "Secured Wraps",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -3916,7 +3747,6 @@
     {
       "base": "Secured Wraps",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -3932,7 +3762,6 @@
     {
       "base": "Sekhema Sandals",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -3948,7 +3777,6 @@
     {
       "base": "Sekhema Sandals",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -3964,7 +3792,6 @@
     {
       "base": "Sekhema Sandals",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -3980,7 +3807,6 @@
     {
       "base": "Sekhema Sandals",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -3996,7 +3822,6 @@
     {
       "base": "Sekhema Sandals",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -4012,7 +3837,6 @@
     {
       "base": "Sirenscale Gloves",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -4028,7 +3852,6 @@
     {
       "base": "Sirenscale Gloves",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -4044,7 +3867,6 @@
     {
       "base": "Sirenscale Gloves",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -4060,7 +3882,6 @@
     {
       "base": "Sirenscale Gloves",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -4076,7 +3897,6 @@
     {
       "base": "Sirenscale Gloves",
       "classes": "Gloves",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -4092,7 +3912,6 @@
     {
       "base": "Tasalian Focus",
       "classes": "Foci",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -4108,7 +3927,6 @@
     {
       "base": "Tasalian Focus",
       "classes": "Foci",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -4124,7 +3942,6 @@
     {
       "base": "Tasalian Focus",
       "classes": "Foci",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -4140,7 +3957,6 @@
     {
       "base": "Tasalian Focus",
       "classes": "Foci",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -4156,7 +3972,6 @@
     {
       "base": "Tasalian Focus",
       "classes": "Foci",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -4172,7 +3987,6 @@
     {
       "base": "Tasalian Greaves",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -4188,7 +4002,6 @@
     {
       "base": "Tasalian Greaves",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -4204,7 +4017,6 @@
     {
       "base": "Tasalian Greaves",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -4220,7 +4032,6 @@
     {
       "base": "Tasalian Greaves",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -4236,7 +4047,6 @@
     {
       "base": "Tasalian Greaves",
       "classes": "Boots",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -4252,7 +4062,6 @@
     {
       "base": "Thane Mail",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -4268,7 +4077,6 @@
     {
       "base": "Thane Mail",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -4284,7 +4092,6 @@
     {
       "base": "Thane Mail",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -4300,7 +4107,6 @@
     {
       "base": "Thane Mail",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -4316,7 +4122,6 @@
     {
       "base": "Thane Mail",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
@@ -4332,7 +4137,6 @@
     {
       "base": "Warlord Cuirass",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "79",
       "ilvlMin": 79,
       "fetched": 0,
@@ -4348,7 +4152,6 @@
     {
       "base": "Warlord Cuirass",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "80",
       "ilvlMin": 80,
       "fetched": 10,
@@ -4364,7 +4167,6 @@
     {
       "base": "Warlord Cuirass",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "81",
       "ilvlMin": 81,
       "fetched": 10,
@@ -4380,7 +4182,6 @@
     {
       "base": "Warlord Cuirass",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "82",
       "ilvlMin": 82,
       "fetched": 10,
@@ -4396,7 +4197,6 @@
     {
       "base": "Warlord Cuirass",
       "classes": "Body Armours",
-      "dropLevel": 80,
       "ilvl": "83",
       "ilvlMin": 83,
       "fetched": 10,
