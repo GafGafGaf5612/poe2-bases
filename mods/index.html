@@ -24,21 +24,33 @@
   input, select { font: inherit; background: #222; color: #eee; border: 1px solid #555; }
   .note { color: #999; max-width: 1100px; }
   h2 { font-size: 15px; margin: 18px 0 6px; }
+  details.sec { margin: 10px 0; }
+  details.sec > summary { cursor: pointer; color: #8cf; padding: 3px 0; }
+  details.sec > summary h2 { display: inline; margin: 0; color: #eee; }
+  details.sec > summary .cnt { color: #999; font-weight: normal; }
+  details.sec[open] > summary { margin-bottom: 4px; }
+  details.help { margin: 2px 0 6px; }
+  details.help > summary { cursor: pointer; color: #8cf; }
 </style>
 </head>
 <body>
 <h1 style="font-size:16px;margin:0 0 6px">PoE2: какие моды ловить после Transmute / Augment</h1>
+<div class="note"><a href="../">← цены баз</a> · Magic, не corrupted, instant buyout, <b id="age"></b>.</div>
+<details class="help"><summary>Как читать страницу</summary>
 <div class="note">
-  <a href="../">← цены баз</a> · Magic, не corrupted, instant buyout, <b id="age"></b>. <b>p4</b> — 4-й самый дешёвый лот magic-предмета
+  <b>p4</b> — 4-й самый дешёвый лот magic-предмета
   с этим модом (точный тир, натуральный explicit) на этой базе; chaos/exalted/divine искались отдельно и пересчитаны по курсу.
   <b>ур. мода</b> — уровень мода (item level базы должен быть не ниже; greater / perfect отрезают моды ниже 44 / 70, но верхний тир каждого семейства оставляют всегда). <b>Лотов</b> — сколько таких предметов
   выставлено; меньше <span id="thinN"></span> — тонкий рынок (серым). Это цены выставления, не продаж.
   * — база из списка poe.ninja ≥100 персонажей. Моды дешевле <span id="minChaos"></span>c не показываются.
 </div>
-<div id="evBlock" style="display:none">
-<h2>Рецепты крафта: какую трансмутку, потом какой ауг <span id="evIlvl" style="color:#fc6"></span></h2>
+</details>
+<details class="sec" id="evBlock" style="display:none">
+<summary><h2>Рецепты крафта: какую трансмутку, потом какой ауг <span id="evIlvl" style="color:#fc6"></span></h2> <span class="cnt" id="evSumCount"></span></summary>
+<details class="help"><summary>Пояснения к рецептам</summary>
 <div class="note" id="evNote"></div>
 <div class="note" id="evThrNote"></div>
+</details>
 <div class="filters">
   <label>Поиск <input id="rq" type="text" placeholder="база / мод"></label>
   <label>item level <select id="ril"><option value="">все</option></select></label>
@@ -52,11 +64,12 @@
   <span class="hint">▸ нажмите на строку — откроется пошаговый рецепт и все ценные результаты с шансами и ценами</span>
 </div>
 <table><thead><tr id="rhead"></tr></thead><tbody id="rrows"></tbody></table>
-</div>
-<h2>Моды по базам</h2>
-<div class="note" id="advNote" style="display:none"><b>Рецепт базы</b> — лучший рецепт для этой базы (трансмутка → ауг) и сколько chaos чистой прибыли он приносит с одной обычной базы;
+</details>
+<details class="sec" id="modsBlock">
+<summary><h2>Моды по базам</h2> <span class="cnt" id="sumCount"></span></summary>
+<details class="help" id="advNote" style="display:none"><summary>Пояснения к таблице</summary><div class="note"><b>Рецепт базы</b> — лучший рецепт для этой базы (трансмутка → ауг) и сколько chaos чистой прибыли он приносит с одной обычной базы;
 «не крафтить» — любой рецепт в минусе. <b>Шанс мода</b> — с каким шансом по рецепту базы этот мод окажется самым дорогим на предмете (трансмуткой или аугом вслепую).
-<span class="hint">▸ у названия базы — нажмите на строку, чтобы раскрыть рецепт и все ценные результаты.</span></div>
+<span class="hint">▸ у названия базы — нажмите на строку, чтобы раскрыть рецепт и все ценные результаты.</span></div></details>
 <div class="filters">
   <label>Поиск <input id="q" type="text" placeholder="база / мод"></label>
   <label>Категория <select id="cat"><option value="">все</option></select></label>
@@ -68,7 +81,8 @@
   <span id="count"></span>
 </div>
 <table><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table>
-<details style="margin-top:14px"><summary style="cursor:pointer;color:#8cf">Редкие пары (лаки дроп, низкая уверенность — в расчёт не входят)</summary>
+</details>
+<details class="sec"><summary><h2>Редкие пары</h2> <span class="cnt">(лаки дроп, низкая уверенность — в расчёт не входят)</span></summary>
 <div class="note">Magic-предметы с двумя ценными модами по лотам разведки. Видны редко, часто 4–5 лотов, это цены выставления, а не продаж — в ценность крафта не входят.
 «Сумма одиночных» — пол первого мода + пол второго по категории.</div>
 <table><thead><tr id="phead"></tr></thead><tbody id="prows"></tbody></table>
@@ -317,6 +331,7 @@
         (x.dayP == null ? '—' : price(x.dayP) + (x.bm ? '*' : '')) + '</td><td class="num">' + pctf(v.pAny) + '</td></tr>';
     }).join('');
     $('evCount').textContent = 'строк: ' + list.length + ' из ' + R.length;
+    $('evSumCount').textContent = '— ' + list.length + ' из ' + R.length;
   }
   $('rq').oninput = function (e) { state.rq = e.target.value; render(); };
   $('onlyPlus').onchange = function (e) { state.onlyPlus = e.target.checked; render(); };
@@ -419,6 +434,7 @@
         '</td><td class="num">' + price(r.catFloorChaos) + '</td><td class="num">' + esc(r.chars || '—') + '</td>' + trCell(r) + augCell(r) + '</tr>';
     }).join('');
     $('count').textContent = 'строк: ' + list.length + ' из ' + P.rows.length;
+    $('sumCount').textContent = '— ' + list.length + ' из ' + P.rows.length;
     var plist = P.pairs.filter(function (p) {
       if (state.cat && p.category !== state.cat) return false;
       if (needle && (p.pair + ' ' + p.bases).toLowerCase().indexOf(needle) < 0) return false;
