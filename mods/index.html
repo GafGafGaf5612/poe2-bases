@@ -136,6 +136,7 @@
   var sideHint = { P: 'только если трансмутка дала префикс (название мода НЕ начинается с «of»); на суффикс ауг не кидать', S: 'только если трансмутка дала суффикс (название мода начинается с «of»); на префикс ауг не кидать' };
   var recipeName = function (x) { return orbRu[x.t] + ' → ' + (x.u ? orbRu[x.u] + (sideRu[x.on] ? ' ' + sideRu[x.on] : '') : 'без ауга'); };
   var ROWS0 = P.rows, PAIRS0 = P.pairs, MIN0 = P.minChaos;
+  var curThr = Number(P.threshold);
   // Advice of the mod table for the current recipes (same rule as attachAdvice on the server):
   // row.rc = index of the base recipe at the main item level (or -1), row.pm = chance it ends with the mod.
   function attachAdvice(E) {
@@ -252,6 +253,30 @@
     var long = str.length > 250 ? ' <span style="color:#e96">(' + str.length + ' символов — длиннее лимита 250, разбейте)</span>' : '';
     return '<div class="stash"><span class="sl" title="' + escA(tip || '') + '">' + label + '</span> <input class="ss" readonly value="' + escA(str) + '" size="' + Math.min(60, Math.max(18, str.length + 2)) + '"> <span class="cp" data-copy="' + escA(str) + '">копировать</span>' + long + '</div>';
   }
+  // "a|b|c" boxes of at most 250 characters (search box limit); names go by value, so part 1 holds the dearest.
+  function altBoxes(label, names, tip) {
+    var parts = [], curP = [];
+    names.map(reEsc).forEach(function (n) {
+      if (curP.length && ('"' + curP.concat(n).join('|') + '"').length > 250) { parts.push(curP); curP = []; }
+      curP.push(n);
+    });
+    if (curP.length) parts.push(curP);
+    return parts.map(function (p, j) {
+      return stashBox(label + (parts.length > 1 ? ' ' + (j + 1) + '/' + parts.length : '') + ':', '"' + p.join('|') + '"',
+        tip + (parts.length > 1 ? '; строк несколько — лимит поиска 250 символов, первая — самые дорогие' : ''));
+    }).join('');
+  }
+  // Mod x base rows of the lowest threshold variant (the widest list of priced mods), by base.
+  var lowIdx = null;
+  function lowRowsOf(base) {
+    if (!lowIdx) {
+      lowIdx = {};
+      var lowT = Math.min.apply(null, P.thresholds || [P.threshold]);
+      var rows = lowT === P.threshold ? ROWS0 : (P.byThreshold[String(lowT)] || {}).rows || ROWS0;
+      rows.forEach(function (r) { (lowIdx[r.base] = lowIdx[r.base] || []).push(r); });
+    }
+    return lowIdx[base] || [];
+  }
   function stashHtml(x) {
     var b = reEsc(x.base);
     var out = '';
@@ -262,17 +287,37 @@
     }
     var names = [];
     (x.res || []).forEach(function (y) { y[0].split(' + ').forEach(function (m) { var n = m.replace(/^[PS]\d+ /, ''); if (names.indexOf(n) < 0) names.push(n); }); });
-    // Split into strings of at most 250 characters (search box limit); results go by value, so part 1 holds the dearest.
-    var parts = [], curP = [];
-    names.map(reEsc).forEach(function (n) {
-      if (curP.length && ('"' + curP.concat(n).join('|') + '"').length > 250) { parts.push(curP); curP = []; }
-      curP.push(n);
+    out += altBoxes('ценные (продавать)', names, 'подсветит предметы с ценным модом из таблицы ниже (по названию мода, без учёта тира)');
+    // Cheap mods: priced on this base in the lowest-threshold data but below the current
+    // threshold (counted as 0 by the recipe). Bands by the lower thresholds, dearest first.
+    // Edges: [current threshold, lower thresholds...]; band 0 = priced at or above the threshold but
+    // not among the results (the recipe's orbs cannot roll that tier, or its base price is unreliable).
+    var edges = [curThr].concat((P.thresholds || []).filter(function (t) { return t < curThr; }).sort(function (a, b) { return b - a; }));
+    var cheapAll = [];
+    var bands = edges.map(function () { return []; });
+    lowRowsOf(x.base).filter(function (r) { return (r.level || 0) <= x.il && names.indexOf(r.name) < 0; })
+      .sort(function (a, b) { return b.p4Chaos - a.p4Chaos; })
+      .forEach(function (r) {
+        if (cheapAll.indexOf(r.name) >= 0) return;
+        var k = 0;
+        while (k < edges.length - 1 && !(r.p4Chaos >= edges[k])) k++;
+        bands[k].push(r); cheapAll.push(r.name);
+      });
+    var priced = function (rs) { return 'p4 на этой базе: ' + rs.map(function (r) { return r.tier + ' ' + r.name + ' ' + cur(r.p4Chaos); }).join(', '); };
+    bands.forEach(function (rs, k) {
+      if (!rs.length) return;
+      if (k === 0) out += altBoxes('другие от ' + curThr + 'c', rs.map(function (r) { return r.name; }),
+        'моды с ценой не ниже порога, которых нет в результатах этого рецепта: его сферы не катают этот тир (perfect / greater отрезают младшие), или цена на базе ненадёжна (оценка по разведке). Если такой предмет у вас есть — его стоит продать; ' + priced(rs));
+      else out += altBoxes('дешёвые ≈' + edges[k] + '–' + edges[k - 1] + 'c', rs.map(function (r) { return r.name; }),
+        'моды дешевле порога ' + curThr + 'c (рецепт считает их нулём); ' + priced(rs) + '. Цены — оценка по лотам разведки от 3c');
     });
-    if (curP.length) parts.push(curP);
-    parts.forEach(function (p, j) {
-      out += stashBox('ценные (продавать)' + (parts.length > 1 ? ' ' + (j + 1) + '/' + parts.length : '') + ':', '"' + p.join('|') + '"',
-        'подсветит предметы с ценным модом из таблицы ниже (по названию мода, без учёта тира)' + (parts.length > 1 ? '; строк несколько — лимит поиска 250 символов, первая — самые ценные' : ''));
-    });
+    // Junk: this base, none of the valuable / cheap mods (cheaper than the lowest threshold or unpriced).
+    // One box only: groups AND together, the 250-character limit is for the whole box.
+    var junk = '"' + b + '" "!' + names.concat(cheapAll).map(reEsc).join('|') + '"';
+    var lowT = Math.min.apply(null, P.thresholds || [P.threshold]);
+    if (names.length + cheapAll.length === 0) { /* nothing priced: no junk string */ }
+    else if (junk.length <= 250) out += stashBox('мусор (дешевле ' + lowT + 'c):', junk, 'подсветит предметы этой базы без ценных и дешёвых модов выше: их цена ниже ' + lowT + 'c или неизвестна');
+    else out += '<div class="stash note">мусор: строка не помещается в лимит 250 символов (' + junk.length + ') — ищите по строкам выше</div>';
     if (!out) return '';
     return '<div style="margin:2px 0 6px"><b>Поиск в тайнике</b> <span class="note">(Ctrl+F во вкладке, вставить строку; для предметов этой базы с одним модом после трансмутки)</span>' + out + '</div>';
   }
@@ -537,6 +582,7 @@
     P.rows = v ? v.rows : ROWS0;
     P.pairs = v ? v.pairs : PAIRS0;
     P.minChaos = v ? v.minChaos : MIN0;
+    curThr = Number(t);
     prepR();
     fillCats();
     $('minChaos').textContent = P.minChaos == null ? '?' : P.minChaos;
