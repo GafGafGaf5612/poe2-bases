@@ -10,7 +10,7 @@
     "exaltedChaos": 0.066469
   },
   "craft": {
-    "generatedAt": "2026-12-27T16:17:05.680Z",
+    "generatedAt": "2026-12-27T16:28:55.087Z",
     "reportGeneratedAt": "2026-12-26T22:37:13.285Z",
     "ratesAt": "2026-12-26T22:41:33.785Z"
   },
@@ -2441,9 +2441,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        359,
-        213.54,
-        46.96
+        300,
+        178.45,
+        39.24
       ],
       "craftSm": null,
       "craftEv": 0.7256,
@@ -4937,9 +4937,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        707,
-        329.5,
-        92.48
+        300,
+        139.82,
+        39.24
       ],
       "craftSm": null,
       "craftEv": 0.5969,
@@ -5769,9 +5769,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        315,
-        173.6,
-        41.2
+        300,
+        165.33,
+        39.24
       ],
       "craftSm": null,
       "craftEv": 0.6819,
@@ -6929,9 +6929,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        398,
-        758.81,
-        52.06
+        300,
+        571.97,
+        39.24
       ],
       "craftSm": null,
       "craftEv": 2.0373,
@@ -14287,9 +14287,9 @@
       "craftU": "perfect",
       "craftOn": "P",
       "craftDay": [
-        528,
-        680.8,
-        4171.88
+        300,
+        386.82,
+        2370.39
       ],
       "craftSm": [
         1,
@@ -15277,9 +15277,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        2627,
-        5704.75,
-        343.62
+        300,
+        651.48,
+        39.24
       ],
       "craftSm": null,
       "craftEv": 2.3025,
@@ -15319,9 +15319,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        1334,
-        2630.88,
-        440.5
+        300,
+        591.65,
+        99.06
       ],
       "craftSm": null,
       "craftEv": 2.3025,
@@ -15361,9 +15361,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        1337,
-        1228.94,
-        2760.01
+        300,
+        275.75,
+        619.3
       ],
       "craftSm": null,
       "craftEv": 2.9835,
@@ -18613,9 +18613,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        563,
-        35.97,
-        260.75
+        300,
+        19.17,
+        138.94
       ],
       "craftSm": null,
       "craftEv": 0.527,
@@ -20781,9 +20781,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        303,
-        562.04,
-        59.77
+        300,
+        556.95,
+        59.18
       ],
       "craftSm": null,
       "craftEv": 2.0567,
@@ -27116,9 +27116,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        340,
-        60.64,
-        293.07
+        300,
+        53.5,
+        258.59
       ],
       "craftSm": null,
       "craftEv": 1.0403,
@@ -29402,9 +29402,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        541,
-        586.63,
-        106.72
+        300,
+        325.31,
+        59.18
       ],
       "craftSm": null,
       "craftEv": 1.2817,
@@ -34066,9 +34066,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        782,
-        633.71,
-        102.29
+        300,
+        243.11,
+        39.24
       ],
       "craftSm": null,
       "craftEv": 0.9412,
@@ -34108,9 +34108,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        1548,
-        1159.09,
-        202.48
+        300,
+        234.63,
+        39.24
       ],
       "craftSm": null,
       "craftEv": 0.9127,
@@ -36962,9 +36962,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        408,
-        458.25,
-        53.37
+        300,
+        336.95,
+        39.24
       ],
       "craftSm": null,
       "craftEv": 1.2539,
@@ -37004,9 +37004,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        331,
-        371.77,
-        43.3
+        300,
+        336.95,
+        39.24
       ],
       "craftSm": null,
       "craftEv": 1.2539,
@@ -37046,9 +37046,9 @@
       "craftU": "greater",
       "craftOn": null,
       "craftDay": [
-        913,
-        850.76,
-        422.85
+        300,
+        279.55,
+        138.94
       ],
       "craftSm": null,
       "craftEv": 1.3949,
