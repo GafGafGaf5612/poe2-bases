@@ -25,7 +25,16 @@
    "minChaos": 245.3,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -40,7 +49,16 @@
    "minChaos": 613.25,
    "supply": 104,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0038,
+    3643.09,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -55,7 +73,16 @@
    "minChaos": 343.42,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -70,7 +97,16 @@
    "minChaos": 367.95000000000005,
    "supply": 93,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0038,
+    2196.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -85,7 +121,16 @@
    "minChaos": 196.24,
    "supply": 38,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0038,
+    636.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -100,7 +145,16 @@
    "minChaos": 220.77,
    "supply": 34,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0038,
+    601.47,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -115,7 +169,16 @@
    "minChaos": 220.77,
    "supply": 36,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0038,
+    896.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -130,7 +193,16 @@
    "minChaos": 171.71,
    "supply": 57,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0012,
+    403.06,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -145,7 +217,16 @@
    "minChaos": 196.24,
    "supply": 38,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -160,7 +241,16 @@
    "minChaos": 220.77,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -175,7 +265,16 @@
    "minChaos": 171.71,
    "supply": 29,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -190,7 +289,16 @@
    "minChaos": 171.71,
    "supply": 68,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0038,
+    636.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -205,7 +313,16 @@
    "minChaos": 441.54,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -220,7 +337,16 @@
    "minChaos": 367.95000000000005,
    "supply": 180,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    3643.09,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -235,7 +361,16 @@
    "minChaos": 73.59,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -250,7 +385,16 @@
    "minChaos": 114,
    "supply": 179,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    2196.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -265,7 +409,16 @@
    "minChaos": 98.12,
    "supply": 88,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    896.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -280,7 +433,16 @@
    "minChaos": 122.65,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -295,7 +457,16 @@
    "minChaos": 98.12,
    "supply": 45,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    636.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -310,7 +481,16 @@
    "minChaos": 98.12,
    "supply": 62,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    403.06,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -325,7 +505,16 @@
    "minChaos": 98.12,
    "supply": 43,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -340,7 +529,16 @@
    "minChaos": 87,
    "supply": 56,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    601.47,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -355,7 +553,16 @@
    "minChaos": 73.59,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -370,7 +577,16 @@
    "minChaos": 73.59,
    "supply": 38,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -385,7 +601,16 @@
    "minChaos": 75,
    "supply": 59,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    636.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -400,7 +625,16 @@
    "minChaos": 269.83000000000004,
    "supply": 112,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    2196.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -415,7 +649,16 @@
    "minChaos": 245.3,
    "supply": 163,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    3643.09,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -430,7 +673,16 @@
    "minChaos": 73.59,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -445,7 +697,16 @@
    "minChaos": 122.65,
    "supply": 27,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    636.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -460,7 +721,16 @@
    "minChaos": 122.65,
    "supply": 33,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -475,7 +745,16 @@
    "minChaos": 75,
    "supply": 54,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    896.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -490,7 +769,16 @@
    "minChaos": 98.12,
    "supply": 39,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -505,7 +793,16 @@
    "minChaos": 73.59,
    "supply": 39,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -520,7 +817,16 @@
    "minChaos": 73.59,
    "supply": 36,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    403.06,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -535,7 +841,16 @@
    "minChaos": 73.59,
    "supply": 37,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    601.47,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -550,7 +865,16 @@
    "minChaos": 73.59,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -565,7 +889,16 @@
    "minChaos": 73.59,
    "supply": 61,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0038,
+    636.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -580,7 +913,16 @@
    "minChaos": 35,
    "supply": 161,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0038,
+    2196.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -595,7 +937,16 @@
    "minChaos": 10,
    "supply": 34,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -610,7 +961,16 @@
    "minChaos": 5,
    "supply": 260,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0038,
+    3643.09,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -625,7 +985,16 @@
    "minChaos": 5,
    "supply": 53,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0038,
+    636.8,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -640,7 +1009,16 @@
    "minChaos": 5,
    "supply": 36,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0012,
+    26.18,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Амулеты",
@@ -655,7 +1033,16 @@
    "minChaos": 7,
    "supply": 77,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "normal",
+    0.0014,
+    616.86,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -670,7 +1057,16 @@
    "minChaos": 5,
    "supply": 133,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "normal",
+    0.0014,
+    4910.77,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -685,7 +1081,16 @@
    "minChaos": 8,
    "supply": 68,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "normal",
+    0.0014,
+    1411.77,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -700,7 +1105,16 @@
    "minChaos": 0.071726,
    "supply": 55,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "normal",
+    0.0014,
+    711.97,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Амулеты",
@@ -715,7 +1129,16 @@
    "minChaos": 3,
    "supply": 176,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "normal",
+    0.0014,
+    8803.5,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Пояса",
@@ -730,7 +1153,16 @@
    "minChaos": 10,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0475,
+    72.61,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Пояса",
@@ -745,7 +1177,16 @@
    "minChaos": 8,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0175,
+    1.85,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Пояса",
@@ -760,7 +1201,16 @@
    "minChaos": 1,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0175,
+    1.85,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Пояса",
@@ -775,7 +1225,16 @@
    "minChaos": 3,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0175,
+    1.85,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Пояса",
@@ -790,7 +1249,16 @@
    "minChaos": 0.71726,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "greater",
+    0.0175,
+    1.85,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Пояса",
@@ -805,7 +1273,16 @@
    "minChaos": 1,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 0.573808
+   "catFloorChaos": 0.573808,
+   "adv": [
+    "perfect",
+    0.0119,
+    290.43,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Пояса",
@@ -820,7 +1297,16 @@
    "minChaos": 0.573808,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 0.502082
+   "catFloorChaos": 0.502082,
+   "adv": [
+    "perfect",
+    0.0475,
+    51.56,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Кольца",
@@ -835,7 +1321,16 @@
    "minChaos": 1,
    "supply": 272,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0246,
+    99.5,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Кольца",
@@ -850,7 +1345,16 @@
    "minChaos": 0.071726,
    "supply": 151,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0246,
+    99.5,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Кольца",
@@ -865,7 +1369,16 @@
    "minChaos": 1,
    "supply": 826,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0246,
+    587,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Сапоги",
@@ -880,7 +1393,16 @@
    "minChaos": 4,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "greater",
+    0.0204,
+    1.58,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Сапоги",
@@ -895,7 +1417,16 @@
    "minChaos": 24.53,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "greater",
+    0.0204,
+    1.58,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Сапоги",
@@ -910,7 +1441,16 @@
    "minChaos": 10,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "greater",
+    0.0208,
+    1.55,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Сапоги",
@@ -925,7 +1465,16 @@
    "minChaos": 24.53,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "greater",
+    0.0204,
+    1.58,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Сапоги",
@@ -940,7 +1489,16 @@
    "minChaos": 20,
    "supply": 41,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.081,
+    30.25,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Сапоги",
@@ -955,7 +1513,16 @@
    "minChaos": 25,
    "supply": 173,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.081,
+    34.32,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Сапоги",
@@ -970,7 +1537,16 @@
    "minChaos": 28,
    "supply": 242,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.081,
+    67.3,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Сапоги",
@@ -985,7 +1561,16 @@
    "minChaos": 20,
    "supply": 108,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.081,
+    29.39,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Сапоги",
@@ -1000,7 +1585,16 @@
    "minChaos": 15,
    "supply": 45,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.081,
+    54.95,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Сапоги",
@@ -1015,7 +1609,16 @@
    "minChaos": 20,
    "supply": 174,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.081,
+    42.6,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Сапоги",
@@ -1030,7 +1633,16 @@
    "minChaos": 15,
    "supply": 140,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.081,
+    67.3,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Сапоги",
@@ -1045,7 +1657,16 @@
    "minChaos": 12,
    "supply": 102,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.081,
+    42.6,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Сапоги",
@@ -1060,7 +1681,16 @@
    "minChaos": 7,
    "supply": 56,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.081,
+    23.64,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Сапоги",
@@ -1075,7 +1705,16 @@
    "minChaos": 4,
    "supply": 108,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.081,
+    30.21,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Баклеры",
@@ -1090,7 +1729,16 @@
    "minChaos": 0.071726,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0161,
+    2.01,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Баклеры",
@@ -1105,7 +1753,16 @@
    "minChaos": 1,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.005,
+    6.42,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Баклеры",
@@ -1120,7 +1777,16 @@
    "minChaos": 1,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.005,
+    6.42,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Баклеры",
@@ -1135,7 +1801,16 @@
    "minChaos": 2,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 0.573808
+   "catFloorChaos": 0.573808,
+   "adv": [
+    "greater",
+    0.005,
+    6.42,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Щиты с гербом",
@@ -1150,7 +1825,16 @@
    "minChaos": 0.071726,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "greater",
+    0.0044,
+    7.3,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Щиты с гербом",
@@ -1165,7 +1849,16 @@
    "minChaos": 0.071726,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "greater",
+    0.0044,
+    7.3,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Щиты с гербом",
@@ -1180,7 +1873,16 @@
    "minChaos": 0.71726,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "greater",
+    0.0044,
+    7.3,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Щиты с гербом",
@@ -1195,7 +1897,16 @@
    "minChaos": 9.969914,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0177,
+    1.83,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Щиты с гербом",
@@ -1210,7 +1921,16 @@
    "minChaos": 0.071726,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0177,
+    1.83,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Фокусы",
@@ -1225,7 +1945,16 @@
    "minChaos": 73.59,
    "supply": 72,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "normal",
+    0.001,
+    475.91,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Фокусы",
@@ -1240,7 +1969,16 @@
    "minChaos": 49.06,
    "supply": 40,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "normal",
+    0.001,
+    17.14,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Фокусы",
@@ -1255,7 +1993,16 @@
    "minChaos": 24.53,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "normal",
+    0.001,
+    1003.14,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Фокусы",
@@ -1270,7 +2017,16 @@
    "minChaos": 24.53,
    "supply": 33,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "normal",
+    0.001,
+    344.83,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Фокусы",
@@ -1285,7 +2041,16 @@
    "minChaos": 24.53,
    "supply": 17,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "normal",
+    0.001,
+    17.14,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Фокусы",
@@ -1300,7 +2065,16 @@
    "minChaos": 49.06,
    "supply": 47,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "normal",
+    0.001,
+    82.68,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Фокусы",
@@ -1315,7 +2089,16 @@
    "minChaos": 49.06,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "normal",
+    0.001,
+    17.14,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Фокусы",
@@ -1330,7 +2113,16 @@
    "minChaos": 24.53,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "normal",
+    0.001,
+    17.14,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Фокусы",
@@ -1345,7 +2137,16 @@
    "minChaos": 24.53,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "normal",
+    0.001,
+    279.3,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1360,7 +2161,10 @@
    "minChaos": 1594.45,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 662.3100000000001
+   "catFloorChaos": 662.3100000000001,
+   "adv": [
+    "none"
+   ]
   },
   {
    "category": "Перчатки",
@@ -1375,7 +2179,10 @@
    "minChaos": 1349.15,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 662.3100000000001
+   "catFloorChaos": 662.3100000000001,
+   "adv": [
+    "none"
+   ]
   },
   {
    "category": "Перчатки",
@@ -1390,7 +2197,10 @@
    "minChaos": 122.65,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 245.3
+   "catFloorChaos": 245.3,
+   "adv": [
+    "none"
+   ]
   },
   {
    "category": "Перчатки",
@@ -1405,7 +2215,10 @@
    "minChaos": 343.42,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 245.3
+   "catFloorChaos": 245.3,
+   "adv": [
+    "none"
+   ]
   },
   {
    "category": "Перчатки",
@@ -1420,7 +2233,16 @@
    "minChaos": 196.24,
    "supply": 98,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    286.13,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1435,7 +2257,16 @@
    "minChaos": 171.71,
    "supply": 51,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    1195.91,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1450,7 +2281,16 @@
    "minChaos": 171.71,
    "supply": 33,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    1195.91,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1465,7 +2305,16 @@
    "minChaos": 147.18,
    "supply": 21,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    10.31,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Перчатки",
@@ -1480,7 +2329,16 @@
    "minChaos": 80,
    "supply": 80,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    522.54,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1495,7 +2353,16 @@
    "minChaos": 113,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    10.31,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Перчатки",
@@ -1510,7 +2377,16 @@
    "minChaos": 98.12,
    "supply": 49,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    603.11,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1525,7 +2401,16 @@
    "minChaos": 20,
    "supply": 23,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    122.44,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1540,7 +2425,16 @@
    "minChaos": 49.06,
    "supply": 37,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    272.61,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1555,7 +2449,16 @@
    "minChaos": 59,
    "supply": 46,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    235.07,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1570,7 +2473,16 @@
    "minChaos": 49.06,
    "supply": 93,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    272.61,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1585,7 +2497,16 @@
    "minChaos": 43,
    "supply": 59,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    574.62,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1600,7 +2521,16 @@
    "minChaos": 20,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    162.25,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1615,7 +2545,16 @@
    "minChaos": 49.06,
    "supply": 19,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    200.33,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1630,7 +2569,16 @@
    "minChaos": 24.53,
    "supply": 67,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    162.25,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1645,7 +2593,16 @@
    "minChaos": 20,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    385.24,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1660,7 +2617,16 @@
    "minChaos": 20.800539999999998,
    "supply": 38,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    570.55,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1675,7 +2641,16 @@
    "minChaos": 15,
    "supply": 71,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    586.83,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1690,7 +2665,16 @@
    "minChaos": 24.53,
    "supply": 27,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    345.23,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1705,7 +2689,16 @@
    "minChaos": 18,
    "supply": 46,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    379.78,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1720,7 +2713,16 @@
    "minChaos": 20,
    "supply": 53,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    382.51,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1735,7 +2737,16 @@
    "minChaos": 10,
    "supply": 127,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    431.76,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1750,7 +2761,16 @@
    "minChaos": 20,
    "supply": 46,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    470.1,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1765,7 +2785,16 @@
    "minChaos": 24.53,
    "supply": 43,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    570.55,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1780,7 +2809,16 @@
    "minChaos": 22,
    "supply": 47,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    379.78,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1795,7 +2833,16 @@
    "minChaos": 24.53,
    "supply": 58,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    416.79,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1810,7 +2857,16 @@
    "minChaos": 24.53,
    "supply": 34,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    48.03,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1825,7 +2881,16 @@
    "minChaos": 24.53,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    564.83,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1840,7 +2905,16 @@
    "minChaos": 24.53,
    "supply": 70,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    46.69,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1855,7 +2929,16 @@
    "minChaos": 24.53,
    "supply": 43,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    124.18,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1870,7 +2953,16 @@
    "minChaos": 24.53,
    "supply": 68,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0018,
+    233.4,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1885,7 +2977,16 @@
    "minChaos": 20,
    "supply": 58,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    316.74,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Перчатки",
@@ -1900,7 +3001,16 @@
    "minChaos": 20,
    "supply": 52,
    "thin": false,
-   "catFloorChaos": 11
+   "catFloorChaos": 11,
+   "adv": [
+    "normal",
+    0.0017,
+    585.12,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Тарчи",
@@ -1915,7 +3025,16 @@
    "minChaos": 1,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0023,
+    14.01,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Башенные щиты",
@@ -1930,7 +3049,16 @@
    "minChaos": 5,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0024,
+    13.33,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Башенные щиты",
@@ -1945,7 +3073,16 @@
    "minChaos": 5,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0024,
+    13.33,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Башенные щиты",
@@ -1960,7 +3097,16 @@
    "minChaos": 5,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0048,
+    61.52,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Башенные щиты",
@@ -1975,7 +3121,16 @@
    "minChaos": 2,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0048,
+    6.67,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Чармы",
@@ -2635,7 +3790,16 @@
    "minChaos": 735.9000000000001,
    "supply": 61,
    "thin": false,
-   "catFloorChaos": 220.77
+   "catFloorChaos": 220.77,
+   "adv": [
+    "perfect",
+    0.0043,
+    1276.21,
+    false,
+    "perfect",
+    11.9082,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2650,7 +3814,16 @@
    "minChaos": 245.3,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 220.77
+   "catFloorChaos": 220.77,
+   "adv": [
+    "greater",
+    0.0007,
+    49.65,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Луки",
@@ -2665,7 +3838,16 @@
    "minChaos": 539.6600000000001,
    "supply": 24,
    "thin": false,
-   "catFloorChaos": 220.77
+   "catFloorChaos": 220.77,
+   "adv": [
+    "greater",
+    0.0007,
+    355.97,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2680,7 +3862,16 @@
    "minChaos": 367.95000000000005,
    "supply": 27,
    "thin": false,
-   "catFloorChaos": 220.77
+   "catFloorChaos": 220.77,
+   "adv": [
+    "perfect",
+    0.0043,
+    572.92,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2695,7 +3886,16 @@
    "minChaos": 245.3,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 220.77
+   "catFloorChaos": 220.77,
+   "adv": [
+    "perfect",
+    0.0043,
+    573.61,
+    false,
+    "perfect",
+    28.9429,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2710,7 +3910,16 @@
    "minChaos": 245.3,
    "supply": 22,
    "thin": false,
-   "catFloorChaos": 220.77
+   "catFloorChaos": 220.77,
+   "adv": [
+    "greater",
+    0.0007,
+    355.97,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2725,7 +3934,16 @@
    "minChaos": 245.3,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 220.77
+   "catFloorChaos": 220.77,
+   "adv": [
+    "greater",
+    0.0007,
+    355.97,
+    false,
+    "perfect",
+    28.9429,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2740,7 +3958,16 @@
    "minChaos": 171.71,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 220.77
+   "catFloorChaos": 220.77,
+   "adv": [
+    "perfect",
+    0.0043,
+    463.95,
+    false,
+    "perfect",
+    31.4981,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2755,7 +3982,16 @@
    "minChaos": 196.24,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 220.77
+   "catFloorChaos": 220.77,
+   "adv": [
+    "perfect",
+    0.0043,
+    572.92,
+    false,
+    "perfect",
+    30.6464,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2770,7 +4006,16 @@
    "minChaos": 294.36,
    "supply": 216,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0085,
+    638.11,
+    false,
+    "perfect",
+    36.9492,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2785,7 +4030,16 @@
    "minChaos": 245.3,
    "supply": 56,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0013,
+    177.99,
+    true,
+    "perfect",
+    18.7221,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2800,7 +4054,16 @@
    "minChaos": 73.59,
    "supply": 172,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0085,
+    286.46,
+    false,
+    "perfect",
+    23.4918,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2815,7 +4078,16 @@
    "minChaos": 49.06,
    "supply": 23,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0085,
+    231.97,
+    false,
+    "perfect",
+    52.2805,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2830,7 +4102,16 @@
    "minChaos": 73.59,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0013,
+    24.82,
+    true,
+    "perfect",
+    23.4918,
+    true
+   ]
   },
   {
    "category": "Луки",
@@ -2845,7 +4126,16 @@
    "minChaos": 35.863,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0013,
+    24.82,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Луки",
@@ -2860,7 +4150,16 @@
    "minChaos": 24.53,
    "supply": 32,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0013,
+    177.99,
+    false,
+    "perfect",
+    24.8546,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2875,7 +4174,16 @@
    "minChaos": 24.53,
    "supply": 48,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0085,
+    286.81,
+    false,
+    "perfect",
+    53.8136,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2890,7 +4198,16 @@
    "minChaos": 49.06,
    "supply": 23,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0013,
+    24.82,
+    true,
+    "perfect",
+    52.2805,
+    true
+   ]
   },
   {
    "category": "Луки",
@@ -2905,7 +4222,16 @@
    "minChaos": 49.06,
    "supply": 103,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0085,
+    286.46,
+    false,
+    "perfect",
+    52.2805,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2920,7 +4246,16 @@
    "minChaos": 24.53,
    "supply": 123,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0013,
+    177.99,
+    false,
+    "perfect",
+    24.8546,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2935,7 +4270,16 @@
    "minChaos": 24.53,
    "supply": 57,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0013,
+    177.99,
+    false,
+    "perfect",
+    53.8136,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2950,7 +4294,16 @@
    "minChaos": 49.06,
    "supply": 47,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0013,
+    177.99,
+    false,
+    "perfect",
+    52.2805,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -2965,7 +4318,16 @@
    "minChaos": 24.53,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0026,
+    12.41,
+    true,
+    "perfect",
+    21.2527,
+    true
+   ]
   },
   {
    "category": "Луки",
@@ -2980,7 +4342,16 @@
    "minChaos": 24.53,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0026,
+    12.41,
+    true,
+    "perfect",
+    18.8052,
+    true
+   ]
   },
   {
    "category": "Луки",
@@ -2995,7 +4366,16 @@
    "minChaos": 49.06,
    "supply": 121,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "perfect",
+    0.0171,
+    319.05,
+    false,
+    "perfect",
+    25.8759,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3010,7 +4390,16 @@
    "minChaos": 10,
    "supply": 31,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0026,
+    88.99,
+    false,
+    "perfect",
+    21.736,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3025,7 +4414,16 @@
    "minChaos": 14,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "perfect",
+    0.0171,
+    115.99,
+    false,
+    "perfect",
+    20.7871,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3040,7 +4438,16 @@
    "minChaos": 12,
    "supply": 26,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0026,
+    88.99,
+    false,
+    "perfect",
+    19.083,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3055,7 +4462,16 @@
    "minChaos": 24.53,
    "supply": 55,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0026,
+    88.99,
+    false,
+    "perfect",
+    21.2527,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3070,7 +4486,16 @@
    "minChaos": 15,
    "supply": 28,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0026,
+    88.99,
+    false,
+    "perfect",
+    19.0165,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3085,7 +4510,16 @@
    "minChaos": 24.53,
    "supply": 80,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "perfect",
+    0.0171,
+    143.23,
+    false,
+    "perfect",
+    22.6125,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3100,7 +4534,16 @@
    "minChaos": 8,
    "supply": 69,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "perfect",
+    0.0171,
+    143.23,
+    false,
+    "perfect",
+    21.2586,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3115,7 +4558,16 @@
    "minChaos": 10,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "perfect",
+    0.0171,
+    143.4,
+    false,
+    "perfect",
+    21.736,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3130,7 +4582,16 @@
    "minChaos": 10,
    "supply": 58,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0026,
+    88.99,
+    false,
+    "perfect",
+    24.9994,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3145,7 +4606,16 @@
    "minChaos": 49.06,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    12.41,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Луки",
@@ -3160,7 +4630,16 @@
    "minChaos": 24.53,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    12.41,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Луки",
@@ -3175,7 +4654,16 @@
    "minChaos": 24.53,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    396.46,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3190,7 +4678,16 @@
    "minChaos": 49.06,
    "supply": 117,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    1548.61,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3205,7 +4702,16 @@
    "minChaos": 24.53,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    216.63,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3220,7 +4726,16 @@
    "minChaos": 5,
    "supply": 36,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    88.99,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3235,7 +4750,16 @@
    "minChaos": 20,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    88.99,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3250,7 +4774,16 @@
    "minChaos": 7.1726,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    88.99,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3265,7 +4798,16 @@
    "minChaos": 9,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    88.99,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3280,7 +4822,16 @@
    "minChaos": 10,
    "supply": 42,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    395.32,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3295,7 +4846,16 @@
    "minChaos": 15,
    "supply": 151,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    395.32,
+    false,
+    "greater",
+    0.0118,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3310,7 +4870,16 @@
    "minChaos": 8,
    "supply": 76,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0026,
+    88.99,
+    false,
+    "greater",
+    0.044,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3325,7 +4894,16 @@
    "minChaos": 5,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0033,
+    9.93,
+    false,
+    "perfect",
+    13.7992,
+    true
+   ]
   },
   {
    "category": "Луки",
@@ -3340,7 +4918,16 @@
    "minChaos": 4,
    "supply": 76,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0213,
+    255.24,
+    false,
+    "perfect",
+    27.4189,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3355,7 +4942,16 @@
    "minChaos": 5,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0213,
+    92.79,
+    false,
+    "perfect",
+    27.3413,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3370,7 +4966,16 @@
    "minChaos": 1,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0213,
+    114.72,
+    false,
+    "perfect",
+    27.4744,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3385,7 +4990,16 @@
    "minChaos": 3,
    "supply": 17,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0033,
+    71.19,
+    false,
+    "perfect",
+    27.4078,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3400,7 +5014,16 @@
    "minChaos": 4,
    "supply": 34,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0213,
+    114.58,
+    false,
+    "perfect",
+    27.3746,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3415,7 +5038,16 @@
    "minChaos": 1,
    "supply": 17,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0033,
+    71.19,
+    false,
+    "perfect",
+    13.8879,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3430,7 +5062,16 @@
    "minChaos": 0.35863,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0026,
+    88.99,
+    false,
+    "greater",
+    0.039,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3445,7 +5086,16 @@
    "minChaos": 5,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0171,
+    319.05,
+    false,
+    "greater",
+    0.1706,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3460,7 +5110,16 @@
    "minChaos": 1,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0052,
+    44.5,
+    false,
+    "greater",
+    0.0209,
+    false
+   ]
   },
   {
    "category": "Луки",
@@ -3475,7 +5134,16 @@
    "minChaos": 3,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0052,
+    6.21,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Луки",
@@ -3490,7 +5158,16 @@
    "minChaos": 5,
    "supply": 37,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0052,
+    44.5,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3505,7 +5182,16 @@
    "minChaos": 24.53,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0031,
+    31.85,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3520,7 +5206,16 @@
    "minChaos": 122.65,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0039,
+    469.78,
+    false,
+    "perfect",
+    12.8223,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3535,7 +5230,16 @@
    "minChaos": 147.18,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0039,
+    622.6,
+    false,
+    "perfect",
+    12.224,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3550,7 +5254,16 @@
    "minChaos": 24.53,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0007,
+    151.16,
+    false,
+    "perfect",
+    15.2154,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3565,7 +5278,16 @@
    "minChaos": 220.77,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0007,
+    354.58,
+    false,
+    "perfect",
+    10.4291,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3580,7 +5302,16 @@
    "minChaos": 98.12,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0039,
+    435.98,
+    false,
+    "perfect",
+    13.4206,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3595,7 +5326,16 @@
    "minChaos": 49.06,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0039,
+    435.98,
+    false,
+    "perfect",
+    14.6171,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3610,7 +5350,16 @@
    "minChaos": 73.59,
    "supply": 21,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0007,
+    252.87,
+    false,
+    "perfect",
+    14.0188,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3625,7 +5374,16 @@
    "minChaos": 49.06,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0007,
+    354.58,
+    false,
+    "perfect",
+    14.6171,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3640,7 +5398,16 @@
    "minChaos": 24.53,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0006,
+    159.26,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3655,7 +5422,16 @@
    "minChaos": 20,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0026,
+    12.36,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3670,7 +5446,16 @@
    "minChaos": 24.53,
    "supply": 34,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0026,
+    88.65,
+    false,
+    "perfect",
+    4.1198,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3685,7 +5470,16 @@
    "minChaos": 20,
    "supply": 19,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0026,
+    37.79,
+    false,
+    "perfect",
+    20.0437,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3700,7 +5494,16 @@
    "minChaos": 49.06,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "perfect",
+    0.0157,
+    113.22,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3715,7 +5518,16 @@
    "minChaos": 24.53,
    "supply": 26,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "perfect",
+    0.0157,
+    155.65,
+    false,
+    "perfect",
+    19.893,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3730,7 +5542,16 @@
    "minChaos": 25,
    "supply": 71,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0026,
+    63.22,
+    false,
+    "perfect",
+    19.8774,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3745,7 +5566,16 @@
    "minChaos": 24.53,
    "supply": 67,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0026,
+    88.65,
+    false,
+    "perfect",
+    19.893,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3760,7 +5590,16 @@
    "minChaos": 10,
    "supply": 25,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0026,
+    88.65,
+    false,
+    "perfect",
+    10.9688,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3775,7 +5614,16 @@
    "minChaos": 14,
    "supply": 26,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "perfect",
+    0.0157,
+    117.44,
+    false,
+    "perfect",
+    4.2366,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3790,7 +5638,16 @@
    "minChaos": 15,
    "supply": 88,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "perfect",
+    0.0157,
+    109,
+    false,
+    "perfect",
+    20.21,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3805,7 +5662,16 @@
    "minChaos": 20,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0026,
+    12.36,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3820,7 +5686,16 @@
    "minChaos": 8,
    "supply": 36,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "perfect",
+    0.0157,
+    109,
+    false,
+    "perfect",
+    20.4428,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3835,7 +5710,16 @@
    "minChaos": 15,
    "supply": 30,
    "thin": false,
-   "catFloorChaos": 1.79315
+   "catFloorChaos": 1.79315,
+   "adv": [
+    "perfect",
+    0.0079,
+    311.3,
+    false,
+    "perfect",
+    12.6088,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3850,7 +5734,16 @@
    "minChaos": 7,
    "supply": 38,
    "thin": false,
-   "catFloorChaos": 1.79315
+   "catFloorChaos": 1.79315,
+   "adv": [
+    "greater",
+    0.0013,
+    177.29,
+    false,
+    "perfect",
+    12.6515,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3865,7 +5758,16 @@
    "minChaos": 15,
    "supply": 99,
    "thin": false,
-   "catFloorChaos": 1.79315
+   "catFloorChaos": 1.79315,
+   "adv": [
+    "perfect",
+    0.0079,
+    217.99,
+    false,
+    "perfect",
+    12.4564,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3880,7 +5782,16 @@
    "minChaos": 12,
    "supply": 22,
    "thin": false,
-   "catFloorChaos": 1.79315
+   "catFloorChaos": 1.79315,
+   "adv": [
+    "greater",
+    0.0013,
+    75.58,
+    false,
+    "perfect",
+    12.5296,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3895,7 +5806,16 @@
    "minChaos": 10,
    "supply": 89,
    "thin": false,
-   "catFloorChaos": 1.79315
+   "catFloorChaos": 1.79315,
+   "adv": [
+    "greater",
+    0.0013,
+    177.29,
+    false,
+    "perfect",
+    12.5784,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3910,7 +5830,16 @@
    "minChaos": 3,
    "supply": 85,
    "thin": false,
-   "catFloorChaos": 1.79315
+   "catFloorChaos": 1.79315,
+   "adv": [
+    "greater",
+    0.0013,
+    126.44,
+    false,
+    "perfect",
+    12.7491,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3925,7 +5854,16 @@
    "minChaos": 5,
    "supply": 44,
    "thin": false,
-   "catFloorChaos": 1.79315
+   "catFloorChaos": 1.79315,
+   "adv": [
+    "perfect",
+    0.0079,
+    217.99,
+    false,
+    "perfect",
+    12.7003,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3940,7 +5878,16 @@
    "minChaos": 5,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0033,
+    30.23,
+    false,
+    "greater",
+    0.0183,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3955,7 +5902,16 @@
    "minChaos": 20,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "perfect",
+    0.0197,
+    124.52,
+    false,
+    "greater",
+    0.1589,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3970,7 +5926,16 @@
    "minChaos": 0.71726,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0131,
+    17.73,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Арбалеты",
@@ -3985,7 +5950,16 @@
    "minChaos": 0.35863,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0131,
+    7.56,
+    false,
+    "greater",
+    0.0392,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4000,7 +5974,16 @@
    "minChaos": 220.77,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0006,
+    53.2,
+    true,
+    "perfect",
+    56.1375,
+    true
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4015,7 +5998,16 @@
    "minChaos": 466.07000000000005,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0035,
+    836.2,
+    false,
+    "perfect",
+    41.4927,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4030,7 +6022,16 @@
    "minChaos": 441.54,
    "supply": 37,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0035,
+    703.42,
+    false,
+    "perfect",
+    3.9044,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4045,7 +6046,16 @@
    "minChaos": 318.89,
    "supply": 37,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0035,
+    703.42,
+    false,
+    "perfect",
+    37.8315,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4060,7 +6070,16 @@
    "minChaos": 171.71,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0035,
+    988.92,
+    false,
+    "perfect",
+    42.2249,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4075,7 +6094,16 @@
    "minChaos": 196.24,
    "supply": 19,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0035,
+    703.42,
+    false,
+    "perfect",
+    57.6019,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4090,7 +6118,16 @@
    "minChaos": 245.3,
    "supply": 22,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0035,
+    988.92,
+    false,
+    "perfect",
+    88.8441,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4105,7 +6142,16 @@
    "minChaos": 269.83000000000004,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0006,
+    490.89,
+    false,
+    "perfect",
+    39.296,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4120,7 +6166,16 @@
    "minChaos": 220.77,
    "supply": 31,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0035,
+    683.48,
+    false,
+    "perfect",
+    40.7604,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4135,7 +6190,16 @@
    "minChaos": 98.12,
    "supply": 40,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0035,
+    703.42,
+    false,
+    "perfect",
+    44.4216,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4150,7 +6214,16 @@
    "minChaos": 147.18,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0035,
+    798.02,
+    false,
+    "perfect",
+    60.5309,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4165,7 +6238,16 @@
    "minChaos": 196.24,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    782.51,
+    false,
+    "perfect",
+    7.9637,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4180,7 +6262,16 @@
    "minChaos": 245.3,
    "supply": 22,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    399.01,
+    false,
+    "perfect",
+    39.5511,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4195,7 +6286,16 @@
    "minChaos": 171.71,
    "supply": 54,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    494.46,
+    false,
+    "perfect",
+    52.0153,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4210,7 +6310,16 @@
    "minChaos": 122.65,
    "supply": 40,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    351.71,
+    false,
+    "perfect",
+    42.1122,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4225,7 +6334,16 @@
    "minChaos": 49.06,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0012,
+    26.6,
+    true,
+    "perfect",
+    48.202,
+    true
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4240,7 +6358,16 @@
    "minChaos": 49.06,
    "supply": 26,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    638.91,
+    false,
+    "perfect",
+    33.006,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4255,7 +6382,16 @@
    "minChaos": 70,
    "supply": 72,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    341.74,
+    false,
+    "perfect",
+    69.2423,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4270,7 +6406,16 @@
    "minChaos": 73.59,
    "supply": 53,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    418.1,
+    false,
+    "perfect",
+    46.0962,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4285,7 +6430,16 @@
    "minChaos": 49.06,
    "supply": 65,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    351.71,
+    false,
+    "perfect",
+    72.789,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4300,7 +6454,16 @@
    "minChaos": 49.06,
    "supply": 126,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    351.71,
+    false,
+    "perfect",
+    59.1296,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4315,7 +6478,16 @@
    "minChaos": 49.06,
    "supply": 37,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0012,
+    245.44,
+    false,
+    "perfect",
+    61.8614,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4330,7 +6502,16 @@
    "minChaos": 49.06,
    "supply": 78,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    494.46,
+    false,
+    "perfect",
+    61.8614,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4345,7 +6526,16 @@
    "minChaos": 40,
    "supply": 113,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    351.71,
+    false,
+    "perfect",
+    60.0878,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4360,7 +6550,16 @@
    "minChaos": 220.77,
    "supply": 34,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    638.91,
+    false,
+    "perfect",
+    35.3907,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4375,7 +6574,16 @@
    "minChaos": 171.71,
    "supply": 116,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    351.71,
+    false,
+    "perfect",
+    4.1485,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4390,7 +6598,16 @@
    "minChaos": 73.59,
    "supply": 103,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    494.46,
+    false,
+    "perfect",
+    15.8643,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4405,7 +6622,16 @@
    "minChaos": 73.59,
    "supply": 78,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    418.1,
+    false,
+    "perfect",
+    44.1776,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4420,7 +6646,16 @@
    "minChaos": 122.65,
    "supply": 70,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    494.46,
+    false,
+    "perfect",
+    51.0118,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4435,7 +6670,16 @@
    "minChaos": 49.06,
    "supply": 160,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    351.71,
+    false,
+    "perfect",
+    16.5966,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4450,7 +6694,16 @@
    "minChaos": 49.06,
    "supply": 22,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0012,
+    26.6,
+    true,
+    "perfect",
+    45.642,
+    true
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4465,7 +6718,16 @@
    "minChaos": 73.59,
    "supply": 96,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    351.71,
+    false,
+    "perfect",
+    44.1776,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4480,7 +6742,16 @@
    "minChaos": 70,
    "supply": 118,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    341.74,
+    false,
+    "perfect",
+    15.9715,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4495,7 +6766,16 @@
    "minChaos": 49.06,
    "supply": 41,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0012,
+    245.44,
+    false,
+    "perfect",
+    16.5966,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4510,7 +6790,16 @@
    "minChaos": 24.53,
    "supply": 76,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    399.01,
+    false,
+    "perfect",
+    47.1065,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4525,7 +6814,16 @@
    "minChaos": 49.06,
    "supply": 181,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.007,
+    351.71,
+    false,
+    "perfect",
+    16.5966,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4540,7 +6838,16 @@
    "minChaos": 2,
    "supply": 225,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0139,
+    170.87,
+    false,
+    "perfect",
+    4.577,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4555,7 +6862,16 @@
    "minChaos": 8.60712,
    "supply": 254,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0139,
+    175.86,
+    false,
+    "perfect",
+    4.3797,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4570,7 +6886,16 @@
    "minChaos": 14.3452,
    "supply": 296,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0139,
+    175.86,
+    false,
+    "greater",
+    0.6368,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4585,7 +6910,16 @@
    "minChaos": 1,
    "supply": 169,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0139,
+    175.86,
+    false,
+    "perfect",
+    15.3165,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4600,7 +6934,16 @@
    "minChaos": 3,
    "supply": 183,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0139,
+    209.05,
+    false,
+    "perfect",
+    15.1971,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4615,7 +6958,16 @@
    "minChaos": 1,
    "supply": 99,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0024,
+    122.72,
+    false,
+    "perfect",
+    4.6068,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4630,7 +6982,16 @@
    "minChaos": 1,
    "supply": 114,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0139,
+    199.51,
+    false,
+    "perfect",
+    15.3165,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4645,7 +7006,16 @@
    "minChaos": 6,
    "supply": 161,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0139,
+    247.23,
+    false,
+    "perfect",
+    21.2446,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4660,7 +7030,16 @@
    "minChaos": 5,
    "supply": 107,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0139,
+    319.46,
+    false,
+    "perfect",
+    15.0777,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4675,7 +7054,16 @@
    "minChaos": 1,
    "supply": 231,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0139,
+    247.23,
+    false,
+    "perfect",
+    4.6068,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4690,7 +7078,16 @@
    "minChaos": 2,
    "supply": 17,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.0139,
+    391.26,
+    false,
+    "greater",
+    0.6619,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4705,7 +7102,16 @@
    "minChaos": 147.18,
    "supply": 17,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    1247.95,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4720,7 +7126,16 @@
    "minChaos": 49.06,
    "supply": 59,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    424.85,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4735,7 +7150,16 @@
    "minChaos": 24.53,
    "supply": 46,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    615.12,
+    false,
+    "greater",
+    0.0677,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4750,7 +7174,16 @@
    "minChaos": 24.53,
    "supply": 29,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    833.96,
+    false,
+    "greater",
+    1.015,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4765,7 +7198,16 @@
    "minChaos": 10,
    "supply": 32,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    122.72,
+    false,
+    "greater",
+    0.2062,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4780,7 +7222,16 @@
    "minChaos": 24.53,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    13.3,
+    true,
+    "greater",
+    0.0178,
+    true
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4795,7 +7246,16 @@
    "minChaos": 18,
    "supply": 95,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    424.85,
+    false,
+    "greater",
+    0.0311,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4810,7 +7270,16 @@
    "minChaos": 24.53,
    "supply": 99,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    833.96,
+    false,
+    "greater",
+    0.0178,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4825,7 +7294,16 @@
    "minChaos": 15,
    "supply": 61,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    396.27,
+    false,
+    "greater",
+    0.0798,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4840,7 +7318,16 @@
    "minChaos": 20,
    "supply": 42,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    424.85,
+    false,
+    "greater",
+    0.1766,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4855,7 +7342,16 @@
    "minChaos": 10,
    "supply": 155,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    424.85,
+    false,
+    "greater",
+    0.2062,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4870,7 +7366,16 @@
    "minChaos": 8,
    "supply": 44,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0024,
+    560.41,
+    false,
+    "greater",
+    0.4503,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4885,7 +7390,16 @@
    "minChaos": 24.53,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0153,
+    355.69,
+    false,
+    "greater",
+    0.5663,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4900,7 +7414,16 @@
    "minChaos": 12,
    "supply": 43,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "greater",
+    0.0027,
+    111.56,
+    false,
+    "greater",
+    1.241,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4915,7 +7438,16 @@
    "minChaos": 6,
    "supply": 49,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0153,
+    224.75,
+    false,
+    "perfect",
+    16.8512,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4930,7 +7462,16 @@
    "minChaos": 9,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "greater",
+    0.0027,
+    12.09,
+    false,
+    "perfect",
+    13.3744,
+    true
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4945,7 +7486,16 @@
    "minChaos": 10,
    "supply": 78,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0153,
+    159.87,
+    false,
+    "greater",
+    1.2532,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4960,7 +7510,16 @@
    "minChaos": 8,
    "supply": 73,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0153,
+    155.34,
+    false,
+    "greater",
+    1.2654,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4975,7 +7534,16 @@
    "minChaos": 8,
    "supply": 54,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0153,
+    224.75,
+    false,
+    "greater",
+    1.2654,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -4990,7 +7558,16 @@
    "minChaos": 10,
    "supply": 100,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0153,
+    159.87,
+    false,
+    "greater",
+    1.2532,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5005,7 +7582,16 @@
    "minChaos": 7.88986,
    "supply": 32,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0153,
+    181.37,
+    false,
+    "perfect",
+    13.4407,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5020,7 +7606,16 @@
    "minChaos": 12,
    "supply": 24,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0111,
+    249.38,
+    false,
+    "perfect",
+    13.4394,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5035,7 +7630,16 @@
    "minChaos": 13,
    "supply": 55,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0111,
+    309.04,
+    false,
+    "perfect",
+    13.3796,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5050,7 +7654,16 @@
    "minChaos": 9,
    "supply": 61,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0111,
+    219.82,
+    false,
+    "greater",
+    0.6762,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5065,7 +7678,16 @@
    "minChaos": 9,
    "supply": 89,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0111,
+    219.82,
+    false,
+    "greater",
+    0.8105,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5080,7 +7702,16 @@
    "minChaos": 7,
    "supply": 43,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0111,
+    219.82,
+    false,
+    "greater",
+    0.6518,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5095,7 +7726,16 @@
    "minChaos": 8,
    "supply": 39,
    "thin": false,
-   "catFloorChaos": 6
+   "catFloorChaos": 6,
+   "adv": [
+    "perfect",
+    0.0111,
+    213.59,
+    false,
+    "greater",
+    0.6538,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5110,7 +7750,16 @@
    "minChaos": 12,
    "supply": 51,
    "thin": false,
-   "catFloorChaos": 5.37945
+   "catFloorChaos": 5.37945,
+   "adv": [
+    "perfect",
+    0.0125,
+    195.4,
+    false,
+    "greater",
+    0.6925,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5125,7 +7774,16 @@
    "minChaos": 5,
    "supply": 24,
    "thin": false,
-   "catFloorChaos": 5.37945
+   "catFloorChaos": 5.37945,
+   "adv": [
+    "greater",
+    0.0022,
+    136.36,
+    false,
+    "greater",
+    0.7352,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5140,7 +7798,16 @@
    "minChaos": 10,
    "supply": 45,
    "thin": false,
-   "catFloorChaos": 5.37945
+   "catFloorChaos": 5.37945,
+   "adv": [
+    "perfect",
+    0.0125,
+    195.4,
+    false,
+    "greater",
+    0.7047,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5155,7 +7822,16 @@
    "minChaos": 12,
    "supply": 19,
    "thin": false,
-   "catFloorChaos": 5.37945
+   "catFloorChaos": 5.37945,
+   "adv": [
+    "perfect",
+    0.0125,
+    221.67,
+    false,
+    "perfect",
+    19.7854,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5170,7 +7846,16 @@
    "minChaos": 10,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 5.37945
+   "catFloorChaos": 5.37945,
+   "adv": [
+    "perfect",
+    0.0125,
+    195.4,
+    false,
+    "perfect",
+    18.6844,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5185,7 +7870,16 @@
    "minChaos": 13,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 5.37945
+   "catFloorChaos": 5.37945,
+   "adv": [
+    "perfect",
+    0.0125,
+    189.86,
+    false,
+    "greater",
+    0.729,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5200,7 +7894,16 @@
    "minChaos": 10.113366,
    "supply": 42,
    "thin": false,
-   "catFloorChaos": 5.37945
+   "catFloorChaos": 5.37945,
+   "adv": [
+    "perfect",
+    0.0125,
+    274.7,
+    false,
+    "perfect",
+    22.3817,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5215,7 +7918,16 @@
    "minChaos": 5.37945,
    "supply": 44,
    "thin": false,
-   "catFloorChaos": 5.37945
+   "catFloorChaos": 5.37945,
+   "adv": [
+    "perfect",
+    0.0125,
+    232.28,
+    false,
+    "perfect",
+    18.4721,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5230,7 +7942,16 @@
    "minChaos": 7,
    "supply": 38,
    "thin": false,
-   "catFloorChaos": 5.37945
+   "catFloorChaos": 5.37945,
+   "adv": [
+    "perfect",
+    0.0125,
+    274.7,
+    false,
+    "greater",
+    0.723,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5245,7 +7966,16 @@
    "minChaos": 98.12,
    "supply": 60,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0348,
+    98.89,
+    false,
+    "perfect",
+    71.8214,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5260,7 +7990,16 @@
    "minChaos": 23,
    "supply": 38,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0348,
+    127.78,
+    false,
+    "perfect",
+    29.1285,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5275,7 +8014,16 @@
    "minChaos": 2,
    "supply": 40,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0348,
+    79.8,
+    false,
+    "perfect",
+    92.1159,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5290,7 +8038,16 @@
    "minChaos": 12,
    "supply": 54,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0348,
+    70.34,
+    false,
+    "perfect",
+    62.9469,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5305,7 +8062,16 @@
    "minChaos": 4,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0061,
+    5.32,
+    false,
+    "perfect",
+    44.956,
+    true
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5320,7 +8086,16 @@
    "minChaos": 5,
    "supply": 80,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0348,
+    83.62,
+    false,
+    "perfect",
+    63.8077,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5335,7 +8110,16 @@
    "minChaos": 49.06,
    "supply": 22,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0024,
+    122.72,
+    false,
+    "perfect",
+    54.0642,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5350,7 +8134,16 @@
    "minChaos": 49.06,
    "supply": 88,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0139,
+    175.86,
+    false,
+    "perfect",
+    41.5431,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5365,7 +8158,16 @@
    "minChaos": 16,
    "supply": 89,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0139,
+    175.86,
+    false,
+    "perfect",
+    59.8171,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5380,7 +8182,16 @@
    "minChaos": 4,
    "supply": 61,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0139,
+    247.23,
+    false,
+    "perfect",
+    62.2394,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5395,7 +8206,16 @@
    "minChaos": 9,
    "supply": 75,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0139,
+    170.87,
+    false,
+    "perfect",
+    61.0352,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5410,7 +8230,16 @@
    "minChaos": 7,
    "supply": 70,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "perfect",
+    0.0139,
+    247.23,
+    false,
+    "perfect",
+    61.3832,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5425,7 +8254,16 @@
    "minChaos": 19,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0049,
+    829.75,
+    false,
+    "greater",
+    0.3282,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5440,7 +8278,16 @@
    "minChaos": 24.53,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0049,
+    623.98,
+    false,
+    "greater",
+    0.0178,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5455,7 +8302,16 @@
    "minChaos": 10,
    "supply": 50,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0049,
+    307.56,
+    false,
+    "greater",
+    0.0972,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5470,7 +8326,16 @@
    "minChaos": 8,
    "supply": 97,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0049,
+    416.98,
+    false,
+    "greater",
+    0.0514,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5485,7 +8350,16 @@
    "minChaos": 6,
    "supply": 42,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0049,
+    416.98,
+    false,
+    "greater",
+    1.241,
+    false
+   ]
   },
   {
    "category": "Кинжалы",
@@ -5500,7 +8374,16 @@
    "minChaos": 5,
    "supply": 117,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0049,
+    212.43,
+    false,
+    "greater",
+    0.0391,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5515,7 +8398,16 @@
    "minChaos": 981.2,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 490.6
+   "catFloorChaos": 490.6,
+   "adv": [
+    "perfect",
+    0.0122,
+    201.57,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5530,7 +8422,16 @@
    "minChaos": 711.37,
    "supply": 31,
    "thin": false,
-   "catFloorChaos": 490.6
+   "catFloorChaos": 490.6,
+   "adv": [
+    "perfect",
+    0.0122,
+    146.63,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5545,7 +8446,16 @@
    "minChaos": 637.78,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 490.6
+   "catFloorChaos": 490.6,
+   "adv": [
+    "perfect",
+    0.0122,
+    201.57,
+    true,
+    "perfect",
+    18.7774,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5560,7 +8470,16 @@
    "minChaos": 441.54,
    "supply": 22,
    "thin": false,
-   "catFloorChaos": 490.6
+   "catFloorChaos": 490.6,
+   "adv": [
+    "perfect",
+    0.0122,
+    201.57,
+    true,
+    "perfect",
+    23.3306,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5575,7 +8494,16 @@
    "minChaos": 466.07000000000005,
    "supply": 49,
    "thin": false,
-   "catFloorChaos": 490.6
+   "catFloorChaos": 490.6,
+   "adv": [
+    "greater",
+    0.0023,
+    13.99,
+    true,
+    "perfect",
+    22.7614,
+    true
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5590,7 +8518,16 @@
    "minChaos": 490.6,
    "supply": 23,
    "thin": false,
-   "catFloorChaos": 490.6
+   "catFloorChaos": 490.6,
+   "adv": [
+    "perfect",
+    0.0122,
+    157.57,
+    true,
+    "perfect",
+    67.7236,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5605,7 +8542,16 @@
    "minChaos": 466.07000000000005,
    "supply": 19,
    "thin": false,
-   "catFloorChaos": 490.6
+   "catFloorChaos": 490.6,
+   "adv": [
+    "perfect",
+    0.0122,
+    168.51,
+    true,
+    "perfect",
+    22.7614,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5620,7 +8566,16 @@
    "minChaos": 515.13,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 490.6
+   "catFloorChaos": 490.6,
+   "adv": [
+    "perfect",
+    0.0122,
+    146.63,
+    true,
+    "perfect",
+    21.6231,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5635,7 +8590,16 @@
    "minChaos": 441.54,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 490.6
+   "catFloorChaos": 490.6,
+   "adv": [
+    "perfect",
+    0.0122,
+    173.98,
+    true,
+    "perfect",
+    23.3306,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5650,7 +8614,16 @@
    "minChaos": 490.6,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 490.6
+   "catFloorChaos": 490.6,
+   "adv": [
+    "perfect",
+    0.0122,
+    152.1,
+    true,
+    "perfect",
+    67.7236,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5665,7 +8638,16 @@
    "minChaos": 20,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.003,
+    806.29,
+    false,
+    "perfect",
+    1.8124,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5680,7 +8662,16 @@
    "minChaos": 49.06,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.003,
+    608.38,
+    false,
+    "perfect",
+    2.1416,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5695,7 +8686,16 @@
    "minChaos": 220.77,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0006,
+    55.95,
+    true,
+    "greater",
+    0.8859,
+    true
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5710,7 +8710,16 @@
    "minChaos": 294.36,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.003,
+    630.26,
+    false,
+    "greater",
+    0.7023,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5725,7 +8734,16 @@
    "minChaos": 220.77,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.003,
+    695.91,
+    false,
+    "greater",
+    0.7941,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5740,7 +8758,16 @@
    "minChaos": 73.59,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.003,
+    806.29,
+    false,
+    "perfect",
+    9.8136,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5755,7 +8782,16 @@
    "minChaos": 73.59,
    "supply": 17,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.003,
+    586.5,
+    false,
+    "perfect",
+    2.1416,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5770,7 +8806,16 @@
    "minChaos": 73.59,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.003,
+    674.03,
+    false,
+    "greater",
+    1.4366,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5785,7 +8830,16 @@
    "minChaos": 49.06,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.003,
+    586.5,
+    false,
+    "perfect",
+    5.7757,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5800,7 +8854,16 @@
    "minChaos": 5,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0012,
+    27.97,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5815,7 +8878,16 @@
    "minChaos": 20,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0061,
+    347.95,
+    false,
+    "perfect",
+    29.3444,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5830,7 +8902,16 @@
    "minChaos": 4,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0061,
+    403.15,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5845,7 +8926,16 @@
    "minChaos": 24.53,
    "supply": 50,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0061,
+    293.25,
+    false,
+    "perfect",
+    29.1953,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5860,7 +8950,16 @@
    "minChaos": 24.53,
    "supply": 60,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0012,
+    27.97,
+    false,
+    "perfect",
+    29.1953,
+    true
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5875,7 +8974,16 @@
    "minChaos": 20,
    "supply": 53,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0061,
+    315.13,
+    false,
+    "perfect",
+    29.3444,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5890,7 +8998,16 @@
    "minChaos": 4,
    "supply": 28,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0061,
+    403.15,
+    false,
+    "perfect",
+    29.8712,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5905,7 +9022,16 @@
    "minChaos": 9,
    "supply": 38,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0061,
+    304.19,
+    false,
+    "perfect",
+    29.7066,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5920,7 +9046,16 @@
    "minChaos": 8,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0061,
+    403.15,
+    false,
+    "perfect",
+    29.7395,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5935,7 +9070,16 @@
    "minChaos": 3,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0061,
+    337.01,
+    false,
+    "perfect",
+    22.2815,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5950,7 +9094,16 @@
    "minChaos": 15,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0058,
+    86.14,
+    false,
+    "perfect",
+    20.2999,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5965,7 +9118,16 @@
    "minChaos": 1,
    "supply": 31,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0058,
+    178.71,
+    false,
+    "greater",
+    0.0601,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5980,7 +9142,16 @@
    "minChaos": 24.53,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0058,
+    178.71,
+    false,
+    "greater",
+    0.0421,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -5995,7 +9166,16 @@
    "minChaos": 5,
    "supply": 27,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0058,
+    74.64,
+    false,
+    "perfect",
+    18.0111,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6010,7 +9190,16 @@
    "minChaos": 7,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0058,
+    120.67,
+    false,
+    "greater",
+    0.3301,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6025,7 +9214,16 @@
    "minChaos": 5,
    "supply": 56,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0058,
+    63.13,
+    false,
+    "greater",
+    0.1305,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6040,7 +9238,16 @@
    "minChaos": 8,
    "supply": 21,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0058,
+    178.71,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6055,7 +9262,16 @@
    "minChaos": 4,
    "supply": 66,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0058,
+    5.59,
+    false,
+    "greater",
+    0.3573,
+    true
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6070,7 +9286,16 @@
    "minChaos": 122.65,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0122,
+    201.57,
+    false,
+    "perfect",
+    2.8415,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6085,7 +9310,16 @@
    "minChaos": 1,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0122,
+    201.57,
+    false,
+    "perfect",
+    5.8844,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6100,7 +9334,16 @@
    "minChaos": 1.577972,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0122,
+    152.1,
+    false,
+    "perfect",
+    14.0962,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6115,7 +9358,16 @@
    "minChaos": 1,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0122,
+    146.63,
+    false,
+    "greater",
+    0.0406,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6130,7 +9382,16 @@
    "minChaos": 22,
    "supply": 29,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0023,
+    13.99,
+    true,
+    "perfect",
+    7.4826,
+    true
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6145,7 +9406,16 @@
    "minChaos": 8,
    "supply": 28,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0122,
+    146.63,
+    false,
+    "perfect",
+    6.2625,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6160,7 +9430,16 @@
    "minChaos": 8,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0122,
+    157.57,
+    false,
+    "perfect",
+    16.4203,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6175,7 +9454,16 @@
    "minChaos": 2,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0122,
+    173.98,
+    false,
+    "perfect",
+    8.1787,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6190,7 +9478,16 @@
    "minChaos": 2,
    "supply": 53,
    "thin": false,
-   "catFloorChaos": 0.43035599999999996
+   "catFloorChaos": 0.43035599999999996,
+   "adv": [
+    "perfect",
+    0.0122,
+    152.1,
+    false,
+    "perfect",
+    21.8613,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6205,7 +9502,16 @@
    "minChaos": 10,
    "supply": 71,
    "thin": false,
-   "catFloorChaos": 0.43035599999999996
+   "catFloorChaos": 0.43035599999999996,
+   "adv": [
+    "perfect",
+    0.0122,
+    157.57,
+    false,
+    "perfect",
+    21.5979,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6220,7 +9526,16 @@
    "minChaos": 19,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0058,
+    63.13,
+    false,
+    "greater",
+    0.0671,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6235,7 +9550,16 @@
    "minChaos": 9,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0023,
+    215.36,
+    false,
+    "perfect",
+    2.8011,
+    false
+   ]
   },
   {
    "category": "Одноручные булавы",
@@ -6250,7 +9574,16 @@
    "minChaos": 10,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0023,
+    446.79,
+    false,
+    "perfect",
+    1.977,
+    false
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6265,7 +9598,16 @@
    "minChaos": 32,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 15
+   "catFloorChaos": 15,
+   "adv": [
+    "greater",
+    0.0006,
+    58.57,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6280,7 +9622,16 @@
    "minChaos": 49.06,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 15
+   "catFloorChaos": 15,
+   "adv": [
+    "greater",
+    0.0006,
+    58.57,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6295,7 +9646,16 @@
    "minChaos": 10,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 15
+   "catFloorChaos": 15,
+   "adv": [
+    "perfect",
+    0.0026,
+    1305.2,
+    false,
+    "greater",
+    0.0156,
+    false
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6310,7 +9670,16 @@
    "minChaos": 98.12,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 15
+   "catFloorChaos": 15,
+   "adv": [
+    "greater",
+    0.0006,
+    58.57,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6325,7 +9694,16 @@
    "minChaos": 73.59,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 15
+   "catFloorChaos": 15,
+   "adv": [
+    "greater",
+    0.0006,
+    660.91,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6340,7 +9718,16 @@
    "minChaos": 73.59,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 15
+   "catFloorChaos": 15,
+   "adv": [
+    "greater",
+    0.0006,
+    58.57,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6355,7 +9742,16 @@
    "minChaos": 24.53,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 15
+   "catFloorChaos": 15,
+   "adv": [
+    "greater",
+    0.0006,
+    58.57,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6370,7 +9766,16 @@
    "minChaos": 20,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 15
+   "catFloorChaos": 15,
+   "adv": [
+    "greater",
+    0.0006,
+    58.57,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6385,7 +9790,16 @@
    "minChaos": 15,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 15
+   "catFloorChaos": 15,
+   "adv": [
+    "greater",
+    0.0006,
+    179.04,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6400,7 +9814,16 @@
    "minChaos": 10,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 15
+   "catFloorChaos": 15,
+   "adv": [
+    "greater",
+    0.0006,
+    58.57,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6415,7 +9838,16 @@
    "minChaos": 8,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 15
+   "catFloorChaos": 15,
+   "adv": [
+    "greater",
+    0.0006,
+    58.57,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6430,7 +9862,16 @@
    "minChaos": 14.3452,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "greater",
+    0.0022,
+    14.64,
+    false,
+    "greater",
+    0.1096,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6445,7 +9886,16 @@
    "minChaos": 24.53,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "perfect",
+    0.0106,
+    326.3,
+    false,
+    "perfect",
+    4.6443,
+    false
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6460,7 +9910,16 @@
    "minChaos": 12,
    "supply": 25,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "greater",
+    0.0022,
+    165.23,
+    false,
+    "greater",
+    0.0721,
+    false
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6475,7 +9934,16 @@
    "minChaos": 24.53,
    "supply": 24,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "greater",
+    0.0022,
+    44.76,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6490,7 +9958,16 @@
    "minChaos": 3,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "greater",
+    0.0022,
+    14.64,
+    false,
+    "greater",
+    0.0044,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6505,7 +9982,16 @@
    "minChaos": 3,
    "supply": 36,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "greater",
+    0.0022,
+    14.64,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6520,7 +10006,16 @@
    "minChaos": 5,
    "supply": 22,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "greater",
+    0.0022,
+    14.64,
+    false,
+    "greater",
+    0.0425,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6535,7 +10030,16 @@
    "minChaos": 5,
    "supply": 21,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "greater",
+    0.0022,
+    14.64,
+    false,
+    "greater",
+    0.0136,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6550,7 +10054,16 @@
    "minChaos": 10,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "greater",
+    0.0011,
+    29.29,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6565,7 +10078,16 @@
    "minChaos": 15,
    "supply": 30,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "greater",
+    0.0011,
+    29.29,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Одноручные мечи",
@@ -6580,7 +10102,16 @@
    "minChaos": 1,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.0053,
+    652.6,
+    false,
+    "perfect",
+    1.7936,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6595,7 +10126,16 @@
    "minChaos": 73.59,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0013,
+    225.43,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6610,7 +10150,16 @@
    "minChaos": 24.53,
    "supply": 21,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0013,
+    225.43,
+    false,
+    "greater",
+    1.1864,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6625,7 +10174,16 @@
    "minChaos": 24.53,
    "supply": 42,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "perfect",
+    0.006,
+    508.43,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6640,7 +10198,16 @@
    "minChaos": 13,
    "supply": 41,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "perfect",
+    0.006,
+    409.02,
+    false,
+    "greater",
+    0.0316,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6655,7 +10222,16 @@
    "minChaos": 13,
    "supply": 71,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "perfect",
+    0.006,
+    353.03,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6670,7 +10246,16 @@
    "minChaos": 122.65,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0013,
+    225.43,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6685,7 +10270,16 @@
    "minChaos": 171.71,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "perfect",
+    0.006,
+    910.02,
+    false,
+    "greater",
+    1.051,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6700,7 +10294,16 @@
    "minChaos": 19,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0013,
+    225.43,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6715,7 +10318,16 @@
    "minChaos": 98.12,
    "supply": 36,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "perfect",
+    0.006,
+    508.43,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6730,7 +10342,16 @@
    "minChaos": 49.06,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0013,
+    225.43,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6745,7 +10366,16 @@
    "minChaos": 20,
    "supply": 30,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "perfect",
+    0.006,
+    409.02,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6760,7 +10390,16 @@
    "minChaos": 294.36,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "perfect",
+    0.015,
+    364.01,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6775,7 +10414,16 @@
    "minChaos": 24.53,
    "supply": 27,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "perfect",
+    0.015,
+    163.61,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6790,7 +10438,16 @@
    "minChaos": 24.53,
    "supply": 49,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "perfect",
+    0.015,
+    203.37,
+    false,
+    "greater",
+    0.2109,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6805,7 +10462,16 @@
    "minChaos": 15,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0033,
+    90.17,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6820,7 +10486,16 @@
    "minChaos": 5,
    "supply": 26,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0033,
+    90.17,
+    false,
+    "greater",
+    0.3398,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6835,7 +10510,16 @@
    "minChaos": 10,
    "supply": 29,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0033,
+    90.17,
+    false,
+    "greater",
+    0.3877,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6850,7 +10534,16 @@
    "minChaos": 171.71,
    "supply": 294,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "perfect",
+    0.012,
+    176.51,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6865,7 +10558,16 @@
    "minChaos": 245.3,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "perfect",
+    0.015,
+    364.01,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6880,7 +10582,16 @@
    "minChaos": 2,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0033,
+    90.17,
+    false,
+    "perfect",
+    2.7854,
+    false
+   ]
   },
   {
    "category": "Скипетры",
@@ -6895,7 +10606,16 @@
    "minChaos": 0.71726,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0033,
+    90.17,
+    false,
+    "greater",
+    0.0283,
+    false
+   ]
   },
   {
    "category": "Копья",
@@ -6910,7 +10630,16 @@
    "minChaos": 122.65,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 60
+   "catFloorChaos": 60,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -6925,7 +10654,16 @@
    "minChaos": 60,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 60
+   "catFloorChaos": 60,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -6940,7 +10678,16 @@
    "minChaos": 98.12,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 60
+   "catFloorChaos": 60,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -6955,7 +10702,16 @@
    "minChaos": 98.12,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 60
+   "catFloorChaos": 60,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -6970,7 +10726,16 @@
    "minChaos": 171.71,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 60
+   "catFloorChaos": 60,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -6985,7 +10750,16 @@
    "minChaos": 49.06,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 60
+   "catFloorChaos": 60,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7000,7 +10774,16 @@
    "minChaos": 49.06,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 60
+   "catFloorChaos": 60,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7015,7 +10798,16 @@
    "minChaos": 73.59,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 60
+   "catFloorChaos": 60,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7030,7 +10822,16 @@
    "minChaos": 24.53,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 60
+   "catFloorChaos": 60,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    "greater",
+    0.0791,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7045,7 +10846,16 @@
    "minChaos": 73.59,
    "supply": 27,
    "thin": false,
-   "catFloorChaos": 60
+   "catFloorChaos": 60,
+   "adv": [
+    "perfect",
+    0.0074,
+    284.54,
+    false,
+    "greater",
+    0.1162,
+    false
+   ]
   },
   {
    "category": "Копья",
@@ -7060,7 +10870,16 @@
    "minChaos": 4,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0006,
+    53.1,
+    false,
+    "greater",
+    0.168,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7075,7 +10894,16 @@
    "minChaos": 171.71,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "perfect",
+    0.0037,
+    569.07,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Копья",
@@ -7090,7 +10918,16 @@
    "minChaos": 98.12,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0006,
+    53.1,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7105,7 +10942,16 @@
    "minChaos": 15,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0006,
+    53.1,
+    false,
+    "greater",
+    0.0658,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7120,7 +10966,16 @@
    "minChaos": 10,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0006,
+    53.1,
+    false,
+    "greater",
+    0.1976,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7135,7 +10990,16 @@
    "minChaos": 5,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0006,
+    53.1,
+    false,
+    "greater",
+    0.0639,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7150,7 +11014,16 @@
    "minChaos": 5,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0006,
+    53.1,
+    false,
+    "greater",
+    0.0578,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7165,7 +11038,16 @@
    "minChaos": 5,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0006,
+    53.1,
+    false,
+    "greater",
+    0.3079,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7180,7 +11062,16 @@
    "minChaos": 6,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0006,
+    53.1,
+    false,
+    "greater",
+    0.1558,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7195,7 +11086,16 @@
    "minChaos": 20,
    "supply": 19,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "perfect",
+    0.0074,
+    284.54,
+    false,
+    "greater",
+    0.1971,
+    false
+   ]
   },
   {
    "category": "Копья",
@@ -7210,7 +11110,16 @@
    "minChaos": 5.37945,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7225,7 +11134,16 @@
    "minChaos": 17.9315,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7240,7 +11158,16 @@
    "minChaos": 8,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7255,7 +11182,16 @@
    "minChaos": 4,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7270,7 +11206,16 @@
    "minChaos": 18,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7285,7 +11230,16 @@
    "minChaos": 9,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7300,7 +11254,16 @@
    "minChaos": 10,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7315,7 +11278,16 @@
    "minChaos": 4,
    "supply": 30,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7330,7 +11302,16 @@
    "minChaos": 10,
    "supply": 21,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    "greater",
+    0.1011,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7345,7 +11326,16 @@
    "minChaos": 8,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7360,7 +11350,16 @@
    "minChaos": 1,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 4
+   "catFloorChaos": 4,
+   "adv": [
+    "greater",
+    0.0012,
+    26.55,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Копья",
@@ -7375,7 +11374,16 @@
    "minChaos": 3,
    "supply": 52,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "perfect",
+    0.0074,
+    284.54,
+    false,
+    "greater",
+    0.1466,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7390,7 +11398,16 @@
    "minChaos": 318.89,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 122.65
+   "catFloorChaos": 122.65,
+   "adv": [
+    "greater",
+    0.0025,
+    148.42,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7405,7 +11422,16 @@
    "minChaos": 147.18,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 122.65
+   "catFloorChaos": 122.65,
+   "adv": [
+    "greater",
+    0.0025,
+    94.31,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7420,7 +11446,16 @@
    "minChaos": 147.18,
    "supply": 79,
    "thin": false,
-   "catFloorChaos": 122.65
+   "catFloorChaos": 122.65,
+   "adv": [
+    "greater",
+    0.0021,
+    80.31,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7435,7 +11470,16 @@
    "minChaos": 147.18,
    "supply": 21,
    "thin": false,
-   "catFloorChaos": 122.65
+   "catFloorChaos": 122.65,
+   "adv": [
+    "greater",
+    0.0025,
+    148.42,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7450,7 +11494,16 @@
    "minChaos": 122.65,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 122.65
+   "catFloorChaos": 122.65,
+   "adv": [
+    "greater",
+    0.0025,
+    94.31,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7465,7 +11518,16 @@
    "minChaos": 122.65,
    "supply": 49,
    "thin": false,
-   "catFloorChaos": 122.65
+   "catFloorChaos": 122.65,
+   "adv": [
+    "greater",
+    0.0026,
+    142.95,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7480,7 +11542,16 @@
    "minChaos": 147.18,
    "supply": 21,
    "thin": false,
-   "catFloorChaos": 122.65
+   "catFloorChaos": 122.65,
+   "adv": [
+    "greater",
+    0.0025,
+    67.26,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7495,7 +11566,16 @@
    "minChaos": 122.65,
    "supply": 55,
    "thin": false,
-   "catFloorChaos": 122.65
+   "catFloorChaos": 122.65,
+   "adv": [
+    "greater",
+    0.0021,
+    112.62,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7510,7 +11590,16 @@
    "minChaos": 122.65,
    "supply": 61,
    "thin": false,
-   "catFloorChaos": 122.65
+   "catFloorChaos": 122.65,
+   "adv": [
+    "greater",
+    0.0021,
+    15.71,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Посохи",
@@ -7525,7 +11614,16 @@
    "minChaos": 122.65,
    "supply": 19,
    "thin": false,
-   "catFloorChaos": 122.65
+   "catFloorChaos": 122.65,
+   "adv": [
+    "greater",
+    0.0027,
+    112.42,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7540,7 +11638,16 @@
    "minChaos": 122.65,
    "supply": 19,
    "thin": false,
-   "catFloorChaos": 122.65
+   "catFloorChaos": 122.65,
+   "adv": [
+    "greater",
+    0.0027,
+    137.48,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7555,7 +11662,16 @@
    "minChaos": 122.65,
    "supply": 108,
    "thin": false,
-   "catFloorChaos": 8
+   "catFloorChaos": 8,
+   "adv": [
+    "greater",
+    0.0026,
+    142.95,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7570,7 +11686,16 @@
    "minChaos": 8,
    "supply": 110,
    "thin": false,
-   "catFloorChaos": 8
+   "catFloorChaos": 8,
+   "adv": [
+    "greater",
+    0.0021,
+    15.71,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Посохи",
@@ -7585,7 +11710,16 @@
    "minChaos": 8,
    "supply": 161,
    "thin": false,
-   "catFloorChaos": 8
+   "catFloorChaos": 8,
+   "adv": [
+    "greater",
+    0.0021,
+    80.31,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7600,7 +11734,16 @@
    "minChaos": 15,
    "supply": 138,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0021,
+    80.31,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7615,7 +11758,16 @@
    "minChaos": 5,
    "supply": 64,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0025,
+    148.42,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Посохи",
@@ -7630,7 +11782,16 @@
    "minChaos": 24.53,
    "supply": 40,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0027,
+    137.48,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Талисманы",
@@ -7645,7 +11806,16 @@
    "minChaos": 20,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0006,
+    55.66,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Талисманы",
@@ -7660,7 +11830,16 @@
    "minChaos": 20,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0006,
+    513.55,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Талисманы",
@@ -7675,7 +11854,16 @@
    "minChaos": 10,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0006,
+    55.66,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Талисманы",
@@ -7690,7 +11878,16 @@
    "minChaos": 24.53,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0006,
+    513.55,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Талисманы",
@@ -7705,7 +11902,16 @@
    "minChaos": 24.53,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0006,
+    55.66,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Талисманы",
@@ -7720,7 +11926,16 @@
    "minChaos": 12,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0006,
+    170.13,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Талисманы",
@@ -7735,7 +11950,16 @@
    "minChaos": 15,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0006,
+    284.6,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Талисманы",
@@ -7750,7 +11974,16 @@
    "minChaos": 9,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0006,
+    55.66,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Талисманы",
@@ -7765,7 +11998,16 @@
    "minChaos": 5,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 9
+   "catFloorChaos": 9,
+   "adv": [
+    "greater",
+    0.0006,
+    55.66,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Талисманы",
@@ -7780,7 +12022,16 @@
    "minChaos": 73.59,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 0.43035599999999996
+   "catFloorChaos": 0.43035599999999996,
+   "adv": [
+    "greater",
+    0.0023,
+    13.91,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Талисманы",
@@ -7795,7 +12046,16 @@
    "minChaos": 12,
    "supply": 38,
    "thin": false,
-   "catFloorChaos": 0.43035599999999996
+   "catFloorChaos": 0.43035599999999996,
+   "adv": [
+    "greater",
+    0.0023,
+    13.91,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Талисманы",
@@ -7810,7 +12070,16 @@
    "minChaos": 10,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 0.43035599999999996
+   "catFloorChaos": 0.43035599999999996,
+   "adv": [
+    "greater",
+    0.0023,
+    42.53,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Талисманы",
@@ -7825,7 +12094,16 @@
    "minChaos": 2,
    "supply": 17,
    "thin": false,
-   "catFloorChaos": 0.43035599999999996
+   "catFloorChaos": 0.43035599999999996,
+   "adv": [
+    "greater",
+    0.0023,
+    13.91,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -7840,7 +12118,16 @@
    "minChaos": 220.77,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0034,
+    730.86,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Ловушки",
@@ -7855,7 +12142,16 @@
    "minChaos": 147.18,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0034,
+    1029.26,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Ловушки",
@@ -7870,7 +12166,16 @@
    "minChaos": 49.06,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0006,
+    50.56,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -7885,7 +12190,16 @@
    "minChaos": 122.65,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0006,
+    258.52,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Ловушки",
@@ -7900,7 +12214,16 @@
    "minChaos": 98.12,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0006,
+    50.56,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -7915,7 +12238,16 @@
    "minChaos": 98.12,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0006,
+    50.56,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -7930,7 +12262,16 @@
    "minChaos": 24.53,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0006,
+    50.56,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -7945,7 +12286,16 @@
    "minChaos": 49.06,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0006,
+    50.56,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -7960,7 +12310,16 @@
    "minChaos": 73.59,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0006,
+    50.56,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -7975,7 +12334,16 @@
    "minChaos": 49.06,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0006,
+    50.56,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -7990,7 +12358,16 @@
    "minChaos": 8,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0026,
+    12.64,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -8005,7 +12382,16 @@
    "minChaos": 3,
    "supply": 24,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0134,
+    257.31,
+    false,
+    "perfect",
+    19.9546,
+    false
+   ]
   },
   {
    "category": "Ловушки",
@@ -8020,7 +12406,16 @@
    "minChaos": 0.071726,
    "supply": 28,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0026,
+    12.64,
+    false,
+    "greater",
+    0.0503,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -8035,7 +12430,16 @@
    "minChaos": 8,
    "supply": 49,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0026,
+    12.64,
+    false,
+    "greater",
+    0.1193,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -8050,7 +12454,16 @@
    "minChaos": 15,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0013,
+    25.28,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Ловушки",
@@ -8065,7 +12478,16 @@
    "minChaos": 48,
    "supply": 46,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0067,
+    514.63,
+    false,
+    "perfect",
+    17.5758,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8080,7 +12502,16 @@
    "minChaos": 196.24,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 98.12
+   "catFloorChaos": 98.12,
+   "adv": [
+    "greater",
+    0.0006,
+    401.16,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8095,7 +12526,16 @@
    "minChaos": 490.6,
    "supply": 10,
    "thin": false,
-   "catFloorChaos": 98.12
+   "catFloorChaos": 98.12,
+   "adv": [
+    "perfect",
+    0.003,
+    806.29,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8110,7 +12550,16 @@
    "minChaos": 613.25,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 98.12
+   "catFloorChaos": 98.12,
+   "adv": [
+    "perfect",
+    0.003,
+    1135.49,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8125,7 +12574,16 @@
    "minChaos": 147.18,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 98.12
+   "catFloorChaos": 98.12,
+   "adv": [
+    "perfect",
+    0.003,
+    586.5,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8140,7 +12598,16 @@
    "minChaos": 245.3,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 98.12
+   "catFloorChaos": 98.12,
+   "adv": [
+    "perfect",
+    0.003,
+    652.14,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8155,7 +12622,16 @@
    "minChaos": 147.18,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 98.12
+   "catFloorChaos": 98.12,
+   "adv": [
+    "greater",
+    0.0006,
+    516.23,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8170,7 +12646,16 @@
    "minChaos": 196.24,
    "supply": 30,
    "thin": false,
-   "catFloorChaos": 98.12
+   "catFloorChaos": 98.12,
+   "adv": [
+    "perfect",
+    0.003,
+    674.03,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8185,7 +12670,16 @@
    "minChaos": 147.18,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 98.12
+   "catFloorChaos": 98.12,
+   "adv": [
+    "greater",
+    0.0006,
+    286.09,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8200,7 +12694,16 @@
    "minChaos": 367.95000000000005,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0122,
+    283.87,
+    true,
+    "perfect",
+    20.4848,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8215,7 +12718,16 @@
    "minChaos": 73.59,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0023,
+    129.06,
+    false,
+    "perfect",
+    41.8277,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8230,7 +12742,16 @@
    "minChaos": 98.12,
    "supply": 30,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0122,
+    201.57,
+    false,
+    "perfect",
+    43.8197,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8245,7 +12766,16 @@
    "minChaos": 122.65,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0023,
+    100.29,
+    true,
+    "greater",
+    0.0791,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8260,7 +12790,16 @@
    "minChaos": 122.65,
    "supply": 22,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0122,
+    163.04,
+    false,
+    "perfect",
+    16.2163,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8275,7 +12814,16 @@
    "minChaos": 73.59,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0122,
+    146.63,
+    false,
+    "greater",
+    0.0791,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8290,7 +12838,16 @@
    "minChaos": 73.59,
    "supply": 54,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0122,
+    168.51,
+    false,
+    "perfect",
+    42.3968,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8305,7 +12862,16 @@
    "minChaos": 122.65,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "greater",
+    0.0023,
+    71.52,
+    true,
+    "perfect",
+    15.078,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8320,7 +12886,16 @@
    "minChaos": 122.65,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 73.59
+   "catFloorChaos": 73.59,
+   "adv": [
+    "perfect",
+    0.0122,
+    283.87,
+    false,
+    "perfect",
+    43.2505,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8335,7 +12910,16 @@
    "minChaos": 49.06,
    "supply": 36,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "perfect",
+    0.0061,
+    567.75,
+    false,
+    "perfect",
+    10.2173,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8350,7 +12934,16 @@
    "minChaos": 24.53,
    "supply": 90,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "perfect",
+    0.0061,
+    337.01,
+    false,
+    "perfect",
+    10.6211,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8365,7 +12958,16 @@
    "minChaos": 6,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "greater",
+    0.0012,
+    27.97,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8380,7 +12982,16 @@
    "minChaos": 12,
    "supply": 57,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "perfect",
+    0.0061,
+    403.15,
+    false,
+    "perfect",
+    10.8274,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8395,7 +13006,16 @@
    "minChaos": 3,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "greater",
+    0.0012,
+    27.97,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8410,7 +13030,16 @@
    "minChaos": 9,
    "supply": 54,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "perfect",
+    0.0061,
+    326.07,
+    false,
+    "perfect",
+    10.8768,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8425,7 +13054,16 @@
    "minChaos": 8,
    "supply": 43,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "greater",
+    0.0012,
+    258.12,
+    false,
+    "perfect",
+    10.8932,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8440,7 +13078,16 @@
    "minChaos": 2,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "perfect",
+    0.0061,
+    567.75,
+    false,
+    "perfect",
+    10.992,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8455,7 +13102,16 @@
    "minChaos": 5,
    "supply": 25,
    "thin": false,
-   "catFloorChaos": 3
+   "catFloorChaos": 3,
+   "adv": [
+    "greater",
+    0.0012,
+    143.04,
+    false,
+    "perfect",
+    10.9426,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8470,7 +13126,16 @@
    "minChaos": 0.71726,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 0.8607119999999999
+   "catFloorChaos": 0.8607119999999999,
+   "adv": [
+    "perfect",
+    0.0122,
+    283.87,
+    false,
+    "perfect",
+    4.9563,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8485,7 +13150,16 @@
    "minChaos": 8,
    "supply": 22,
    "thin": false,
-   "catFloorChaos": 0.8607119999999999
+   "catFloorChaos": 0.8607119999999999,
+   "adv": [
+    "perfect",
+    0.0122,
+    283.87,
+    false,
+    "perfect",
+    4.8364,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8500,7 +13174,16 @@
    "minChaos": 5,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 0.8607119999999999
+   "catFloorChaos": 0.8607119999999999,
+   "adv": [
+    "perfect",
+    0.0122,
+    201.57,
+    false,
+    "perfect",
+    4.8858,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8515,7 +13198,16 @@
    "minChaos": 4,
    "supply": 22,
    "thin": false,
-   "catFloorChaos": 0.8607119999999999
+   "catFloorChaos": 0.8607119999999999,
+   "adv": [
+    "greater",
+    0.0023,
+    129.06,
+    false,
+    "perfect",
+    4.9023,
+    false
+   ]
   },
   {
    "category": "Двуручные булавы",
@@ -8530,7 +13222,16 @@
    "minChaos": 3,
    "supply": 64,
    "thin": false,
-   "catFloorChaos": 0.8607119999999999
+   "catFloorChaos": 0.8607119999999999,
+   "adv": [
+    "perfect",
+    0.0122,
+    168.51,
+    false,
+    "perfect",
+    4.9187,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8545,7 +13246,16 @@
    "minChaos": 343.42,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0026,
+    926.8,
+    false,
+    "perfect",
+    17.7566,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8560,7 +13270,16 @@
    "minChaos": 637.78,
    "supply": 168,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0026,
+    13414,
+    false,
+    "perfect",
+    13.596,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8575,7 +13294,16 @@
    "minChaos": 196.24,
    "supply": 4,
    "thin": true,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0026,
+    749.61,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8590,7 +13318,16 @@
    "minChaos": 343.42,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0006,
+    660.91,
+    false,
+    "perfect",
+    17.7566,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8605,7 +13342,16 @@
    "minChaos": 245.3,
    "supply": 7,
    "thin": true,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0026,
+    926.8,
+    false,
+    "perfect",
+    19.1434,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8620,7 +13366,16 @@
    "minChaos": 343.42,
    "supply": 23,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0006,
+    660.91,
+    false,
+    "perfect",
+    17.7566,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8635,7 +13390,16 @@
    "minChaos": 220.77,
    "supply": 15,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0026,
+    699.31,
+    false,
+    "perfect",
+    19.4902,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8650,7 +13414,16 @@
    "minChaos": 220.77,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0006,
+    660.91,
+    false,
+    "perfect",
+    19.4902,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8665,7 +13438,16 @@
    "minChaos": 245.3,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0026,
+    749.61,
+    false,
+    "perfect",
+    19.1434,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8680,7 +13462,16 @@
    "minChaos": 122.65,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "greater",
+    0.0006,
+    58.57,
+    true,
+    "perfect",
+    20.877,
+    true
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8695,7 +13486,16 @@
    "minChaos": 171.71,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 171.71
+   "catFloorChaos": 171.71,
+   "adv": [
+    "perfect",
+    0.0026,
+    925.67,
+    false,
+    "perfect",
+    20.1836,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8710,7 +13510,16 @@
    "minChaos": 122.65,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0106,
+    231.7,
+    false,
+    "perfect",
+    30.8714,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8725,7 +13534,16 @@
    "minChaos": 269.83000000000004,
    "supply": 235,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0106,
+    3353.5,
+    false,
+    "perfect",
+    45.5277,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8740,7 +13558,16 @@
    "minChaos": 49.06,
    "supply": 161,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0022,
+    165.23,
+    false,
+    "perfect",
+    52.4701,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8755,7 +13582,16 @@
    "minChaos": 73.59,
    "supply": 66,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0022,
+    165.23,
+    false,
+    "perfect",
+    51.6987,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8770,7 +13606,16 @@
    "minChaos": 73.59,
    "supply": 37,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0106,
+    187.4,
+    false,
+    "perfect",
+    51.6987,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8785,7 +13630,16 @@
    "minChaos": 49.06,
    "supply": 29,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0106,
+    231.7,
+    false,
+    "perfect",
+    52.4701,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8800,7 +13654,16 @@
    "minChaos": 49.06,
    "supply": 45,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0022,
+    14.64,
+    true,
+    "perfect",
+    52.4701,
+    true
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8815,7 +13678,16 @@
    "minChaos": 73.59,
    "supply": 21,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0106,
+    231.7,
+    false,
+    "perfect",
+    51.6987,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8830,7 +13702,16 @@
    "minChaos": 73.59,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0106,
+    199.98,
+    false,
+    "perfect",
+    31.8999,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8845,7 +13726,16 @@
    "minChaos": 49.06,
    "supply": 60,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0022,
+    165.23,
+    false,
+    "perfect",
+    52.4701,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8860,7 +13750,16 @@
    "minChaos": 49.06,
    "supply": 81,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0106,
+    174.83,
+    false,
+    "perfect",
+    52.4701,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8875,7 +13774,16 @@
    "minChaos": 49.06,
    "supply": 45,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0106,
+    231.42,
+    false,
+    "perfect",
+    52.4701,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8890,7 +13798,16 @@
    "minChaos": 245.3,
    "supply": 606,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "perfect",
+    0.0053,
+    6707,
+    false,
+    "perfect",
+    17.4099,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8905,7 +13822,16 @@
    "minChaos": 147.18,
    "supply": 119,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "greater",
+    0.0011,
+    330.46,
+    false,
+    "perfect",
+    18.7967,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8920,7 +13846,16 @@
    "minChaos": 110,
    "supply": 81,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "perfect",
+    0.0053,
+    349.65,
+    false,
+    "perfect",
+    19.3222,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8935,7 +13870,16 @@
    "minChaos": 73.59,
    "supply": 28,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "perfect",
+    0.0053,
+    463.4,
+    false,
+    "perfect",
+    19.8369,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8950,7 +13894,16 @@
    "minChaos": 49.06,
    "supply": 47,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "perfect",
+    0.0053,
+    374.81,
+    false,
+    "perfect",
+    20.1836,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8965,7 +13918,16 @@
    "minChaos": 49.06,
    "supply": 115,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "greater",
+    0.0011,
+    330.46,
+    false,
+    "perfect",
+    20.1836,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8980,7 +13942,16 @@
    "minChaos": 49.06,
    "supply": 107,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "greater",
+    0.0011,
+    330.46,
+    false,
+    "perfect",
+    20.1836,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -8995,7 +13966,16 @@
    "minChaos": 49.06,
    "supply": 23,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "perfect",
+    0.0053,
+    374.81,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9010,7 +13990,16 @@
    "minChaos": 70,
    "supply": 25,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "perfect",
+    0.0053,
+    463.4,
+    false,
+    "perfect",
+    19.8876,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9025,7 +14014,16 @@
    "minChaos": 49.06,
    "supply": 37,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "perfect",
+    0.0053,
+    463.4,
+    false,
+    "perfect",
+    20.1836,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9040,7 +14038,16 @@
    "minChaos": 45,
    "supply": 26,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "perfect",
+    0.0053,
+    399.96,
+    false,
+    "perfect",
+    20.241,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9055,7 +14062,16 @@
    "minChaos": 39,
    "supply": 75,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "greater",
+    0.0011,
+    29.29,
+    true,
+    "perfect",
+    20.3258,
+    true
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9070,7 +14086,16 @@
    "minChaos": 49.06,
    "supply": 56,
    "thin": false,
-   "catFloorChaos": 45
+   "catFloorChaos": 45,
+   "adv": [
+    "perfect",
+    0.0053,
+    462.84,
+    false,
+    "perfect",
+    20.1836,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9085,7 +14110,16 @@
    "minChaos": 147.18,
    "supply": 172,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0022,
+    15420.04,
+    false,
+    "greater",
+    0.3698,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9100,7 +14134,16 @@
    "minChaos": 20,
    "supply": 38,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0022,
+    165.23,
+    false,
+    "greater",
+    0.1435,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9115,7 +14158,16 @@
    "minChaos": 30,
    "supply": 40,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0022,
+    195.35,
+    false,
+    "greater",
+    0.0304,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9130,7 +14182,16 @@
    "minChaos": 35,
    "supply": 98,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0022,
+    165.23,
+    false,
+    "greater",
+    0.014,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9145,7 +14206,16 @@
    "minChaos": 24.53,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0022,
+    467.74,
+    false,
+    "greater",
+    0.0483,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9160,7 +14230,16 @@
    "minChaos": 20,
    "supply": 25,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0022,
+    315.81,
+    false,
+    "greater",
+    0.1435,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9175,7 +14254,16 @@
    "minChaos": 20,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0022,
+    467.74,
+    false,
+    "greater",
+    0.1435,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9190,7 +14278,16 @@
    "minChaos": 10,
    "supply": 28,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0022,
+    466.4,
+    false,
+    "greater",
+    0.0959,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9205,7 +14302,16 @@
    "minChaos": 24.53,
    "supply": 31,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0022,
+    255.58,
+    false,
+    "greater",
+    0.1287,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9220,7 +14326,16 @@
    "minChaos": 15,
    "supply": 55,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0022,
+    165.23,
+    false,
+    "greater",
+    0.0796,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9235,7 +14350,16 @@
    "minChaos": 10,
    "supply": 45,
    "thin": false,
-   "catFloorChaos": 10
+   "catFloorChaos": 10,
+   "adv": [
+    "greater",
+    0.0022,
+    14.64,
+    false,
+    "greater",
+    0.0959,
+    true
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9250,7 +14374,16 @@
    "minChaos": 24.53,
    "supply": 306,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0044,
+    7710.02,
+    false,
+    "greater",
+    0.7716,
+    false
+   ]
   },
   {
    "category": "Двуручные мечи",
@@ -9265,7 +14398,16 @@
    "minChaos": 4.30356,
    "supply": 20,
    "thin": false,
-   "catFloorChaos": 2
+   "catFloorChaos": 2,
+   "adv": [
+    "greater",
+    0.0044,
+    233.87,
+    false,
+    "greater",
+    0.195,
+    false
+   ]
   },
   {
    "category": "Жезлы",
@@ -9280,7 +14422,16 @@
    "minChaos": 24.53,
    "supply": 105,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0021,
+    15.63,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Жезлы",
@@ -9295,7 +14446,16 @@
    "minChaos": 4,
    "supply": 114,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0021,
+    15.63,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Жезлы",
@@ -9310,7 +14470,16 @@
    "minChaos": 1,
    "supply": 198,
    "thin": false,
-   "catFloorChaos": 5
+   "catFloorChaos": 5,
+   "adv": [
+    "greater",
+    0.0021,
+    15.63,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Жезлы",
@@ -9325,7 +14494,16 @@
    "minChaos": 5,
    "supply": 108,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0021,
+    15.63,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Жезлы",
@@ -9340,7 +14518,16 @@
    "minChaos": 1,
    "supply": 113,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0025,
+    13.07,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Жезлы",
@@ -9355,7 +14542,16 @@
    "minChaos": 2,
    "supply": 55,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0025,
+    147.51,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Жезлы",
@@ -9370,7 +14566,16 @@
    "minChaos": 8,
    "supply": 36,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0025,
+    147.51,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Жезлы",
@@ -9385,7 +14590,16 @@
    "minChaos": 13,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0027,
+    86.78,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Жезлы",
@@ -9400,7 +14614,16 @@
    "minChaos": 4,
    "supply": 157,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "greater",
+    0.0021,
+    15.63,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9415,7 +14638,16 @@
    "minChaos": 392.48,
    "supply": 30,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0161,
+    339.49,
+    true,
+    "perfect",
+    32.323,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9430,7 +14662,16 @@
    "minChaos": 220.77,
    "supply": 30,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0161,
+    127.56,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9445,7 +14686,16 @@
    "minChaos": 245.3,
    "supply": 99,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0161,
+    152.59,
+    true,
+    "perfect",
+    52.3568,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9460,7 +14710,16 @@
    "minChaos": 122.65,
    "supply": 42,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0161,
+    214.89,
+    false,
+    "perfect",
+    38.9819,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9475,7 +14734,16 @@
    "minChaos": 147.18,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0026,
+    12.63,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9490,7 +14758,16 @@
    "minChaos": 73.59,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "perfect",
+    0.0161,
+    152.59,
+    false,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9505,7 +14782,16 @@
    "minChaos": 73.59,
    "supply": 50,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0026,
+    64.58,
+    true,
+    "perfect",
+    31.014,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9520,7 +14806,16 @@
    "minChaos": 73.59,
    "supply": 25,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0026,
+    12.63,
+    true,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9535,7 +14830,16 @@
    "minChaos": 73.59,
    "supply": 33,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0026,
+    38.61,
+    true,
+    "perfect",
+    31.014,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9550,7 +14854,16 @@
    "minChaos": 73.59,
    "supply": 61,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0026,
+    12.63,
+    true,
+    "perfect",
+    31.014,
+    true
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9565,7 +14878,16 @@
    "minChaos": 49.06,
    "supply": 28,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0026,
+    12.63,
+    true,
+    "perfect",
+    31.2985,
+    true
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9580,7 +14902,16 @@
    "minChaos": 49.06,
    "supply": 36,
    "thin": false,
-   "catFloorChaos": 49.06
+   "catFloorChaos": 49.06,
+   "adv": [
+    "greater",
+    0.0026,
+    12.63,
+    true,
+    "perfect",
+    31.2985,
+    true
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9595,7 +14926,16 @@
    "minChaos": 196.24,
    "supply": 8,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.004,
+    859.55,
+    false,
+    "perfect",
+    68.313,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9610,7 +14950,16 @@
    "minChaos": 122.65,
    "supply": 35,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.004,
+    610.35,
+    false,
+    "perfect",
+    341.0023,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9625,7 +14974,16 @@
    "minChaos": 73.59,
    "supply": 13,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0006,
+    154.42,
+    false,
+    "perfect",
+    345.2161,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9640,7 +14998,16 @@
    "minChaos": 24.53,
    "supply": 11,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0006,
+    258.33,
+    false,
+    "perfect",
+    72.5267,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9655,7 +15022,16 @@
    "minChaos": 73.59,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0006,
+    50.52,
+    true,
+    "perfect",
+    71.3228,
+    true
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9670,7 +15046,16 @@
    "minChaos": 24.53,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0006,
+    50.52,
+    false,
+    "perfect",
+    72.5267,
+    true
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9685,7 +15070,16 @@
    "minChaos": 30,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "perfect",
+    0.004,
+    1357.95,
+    false,
+    "perfect",
+    352.4375,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9700,7 +15094,16 @@
    "minChaos": 0.71726,
    "supply": 12,
    "thin": false,
-   "catFloorChaos": 24.53
+   "catFloorChaos": 24.53,
+   "adv": [
+    "greater",
+    0.0006,
+    50.52,
+    false,
+    "perfect",
+    77.3072,
+    true
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9715,7 +15118,16 @@
    "minChaos": 24.53,
    "supply": 18,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0128,
+    424.36,
+    false,
+    "perfect",
+    37.9138,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9730,7 +15142,16 @@
    "minChaos": 15,
    "supply": 32,
    "thin": false,
-   "catFloorChaos": 1
+   "catFloorChaos": 1,
+   "adv": [
+    "perfect",
+    0.0128,
+    190.74,
+    false,
+    "perfect",
+    1.1097,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9745,7 +15166,16 @@
    "minChaos": 24.53,
    "supply": 9,
    "thin": false,
-   "catFloorChaos": 0.788986
+   "catFloorChaos": 0.788986,
+   "adv": [
+    "greater",
+    0.0026,
+    12.63,
+    true,
+    "greater",
+    0.1902,
+    true
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9760,7 +15190,16 @@
    "minChaos": 1,
    "supply": 33,
    "thin": false,
-   "catFloorChaos": 0.788986
+   "catFloorChaos": 0.788986,
+   "adv": [
+    "perfect",
+    0.0161,
+    339.49,
+    false,
+    "perfect",
+    11.8631,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9775,7 +15214,16 @@
    "minChaos": 24.53,
    "supply": 68,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.008,
+    429.78,
+    false,
+    "perfect",
+    6.3108,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9790,7 +15238,16 @@
    "minChaos": 24.53,
    "supply": 5,
    "thin": true,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "greater",
+    0.0013,
+    25.26,
+    false,
+    null,
+    null,
+    true
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9805,7 +15262,16 @@
    "minChaos": 3,
    "supply": 97,
    "thin": false,
-   "catFloorChaos": 0.71726
+   "catFloorChaos": 0.71726,
+   "adv": [
+    "perfect",
+    0.008,
+    305.18,
+    false,
+    "perfect",
+    74.3759,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9820,7 +15286,16 @@
    "minChaos": 20,
    "supply": 40,
    "thin": false,
-   "catFloorChaos": 0.6455339999999999
+   "catFloorChaos": 0.6455339999999999,
+   "adv": [
+    "perfect",
+    0.0177,
+    308.63,
+    false,
+    "perfect",
+    37.2102,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9835,7 +15310,16 @@
    "minChaos": 10,
    "supply": 63,
    "thin": false,
-   "catFloorChaos": 0.6455339999999999
+   "catFloorChaos": 0.6455339999999999,
+   "adv": [
+    "perfect",
+    0.0177,
+    138.72,
+    false,
+    "perfect",
+    21.1029,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9850,7 +15334,16 @@
    "minChaos": 24.53,
    "supply": 14,
    "thin": false,
-   "catFloorChaos": 0.573808
+   "catFloorChaos": 0.573808,
+   "adv": [
+    "perfect",
+    0.0144,
+    377.21,
+    false,
+    "perfect",
+    32.4962,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9865,7 +15358,16 @@
    "minChaos": 0.71726,
    "supply": 27,
    "thin": false,
-   "catFloorChaos": 0.573808
+   "catFloorChaos": 0.573808,
+   "adv": [
+    "perfect",
+    0.0144,
+    169.54,
+    false,
+    "perfect",
+    5.3462,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9880,7 +15382,16 @@
    "minChaos": 490.6,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "perfect",
+    0.0401,
+    135.8,
+    true,
+    "perfect",
+    41.8277,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9895,7 +15406,16 @@
    "minChaos": 98.12,
    "supply": 6,
    "thin": true,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "perfect",
+    0.0401,
+    61.04,
+    true,
+    null,
+    null,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9910,7 +15430,16 @@
    "minChaos": 24.53,
    "supply": 97,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "perfect",
+    0.0401,
+    61.04,
+    false,
+    "perfect",
+    83.5457,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9925,7 +15454,16 @@
    "minChaos": 8,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0064,
+    15.44,
+    false,
+    "perfect",
+    47.4263,
+    false
+   ]
   },
   {
    "category": "Боевые посохи",
@@ -9940,7 +15478,16 @@
    "minChaos": 1,
    "supply": 16,
    "thin": false,
-   "catFloorChaos": 0.35863
+   "catFloorChaos": 0.35863,
+   "adv": [
+    "greater",
+    0.0064,
+    5.05,
+    false,
+    null,
+    null,
+    true
+   ]
   }
  ],
  "pairs": [
@@ -17255,7 +22802,7 @@
  ],
  "ev": {
   "ilvl": 82,
-  "generatedAt": "2026-12-27T05:56:18.542Z",
+  "generatedAt": "2026-12-27T06:03:25.996Z",
   "weightsAt": "2026-12-27T05:50:21.534Z",
   "ratesAt": "2026-12-26T22:41:33.785Z",
   "orbs": {
