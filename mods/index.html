@@ -35,6 +35,10 @@
   input.bin:hover, input.bin:focus { border-color: #8cf; background: #222; }
   td.own input.bin { color: #fc6; border-color: #a83; background: #2a2410; }
   .bx { color: #e96; cursor: pointer; margin-left: 3px; }
+  .stash { margin: 2px 0 2px 18px; }
+  .stash .sl { display: inline-block; min-width: 13em; }
+  input.ss { background: #1a1a1a; color: #fc6; border: 1px solid #555; }
+  .cp { color: #8cf; cursor: pointer; border-bottom: 1px dashed #8cf; }
 </style>
 </head>
 <body>
@@ -219,7 +223,7 @@
     } else {
       steps += '<li>Ауг не кидать: вслепую он здесь не окупается. Ценный мод продать, мусор выкинуть.</li>';
     }
-    steps += '<li>Продать результат из таблицы ниже.</li></ol>';
+    steps += '<li>Продать результат из таблицы ниже.</li></ol>' + stashHtml(x);
     var sum = 'Одна база: расход ≈ ' + cur(x.spend) + ' (база + сферы), средняя выручка ' + cur(x.ev) + ', <b>чистая прибыль ' + signed(x.net) + ' с базы</b>' + (x.bm ? ' (без цены базы — завышена)' : '') + '; что-то ценное выпадает с шансом ' + pctf(x.pAny) + '.';
     if (x.day) {
       sum += '<br><b>С учётом спроса: ≈ ' + x.day[0] + ' попыток в сутки, расход ' + cur(x.day[2]) + ', прибыль ' + signed(x.day[1]) + ' в сутки</b> (продаётся ≈ ' + x.day[3] + ' предметов). ' +
@@ -238,6 +242,51 @@
     return '<div style="padding:4px 2px 8px"><b>' + esc(x.base) + ', item level ' + x.il + ': ' + esc(recipeName(x)) + '</b>' + pickedNote + steps + '<div class="note" style="margin-bottom:4px">' + sum + '</div>' + cmpHtml(x) + '<div style="margin:8px 0 4px"><b>Все ценные результаты выбранного рецепта</b></div>' +
       '<table><thead><tr><th>Результат (ценен самый дорогой мод, второй мод не добавляет)</th><th class="num">шанс</th><th class="num">цена</th><th class="num">вклад</th><th class="num" title="сколько таких предметов выставлено за 12 ч: мера спроса">выставлено за 12 ч</th></tr></thead><tbody>' + rows + '</tbody></table>' + luckyHtml(x) + '</div>';
   }
+  // Stash search strings (Ctrl+F in a stash tab: "a|b" = any of, "!a" = not, groups separated by a
+  // space must all match). A magic item's name shows its affixes: "Prefix Base of Suffix". The side
+  // rule lists every mod of one side, so "augment / do not" is "has a suffix / has none":
+  // "<Base> of" vs "<Base>" "!<Base> of". Valuable results: their affix names.
+  var escA = function (v) { return esc(v).replace(/"/g, '&quot;'); };
+  var reEsc = function (s) { return String(s).replace(/[.*+?^$()[\]{}|\\]/g, '\\$&'); };
+  function stashBox(label, str, tip) {
+    var long = str.length > 250 ? ' <span style="color:#e96">(' + str.length + ' символов — длиннее лимита 250, разбейте)</span>' : '';
+    return '<div class="stash"><span class="sl" title="' + escA(tip || '') + '">' + label + '</span> <input class="ss" readonly value="' + escA(str) + '" size="' + Math.min(60, Math.max(18, str.length + 2)) + '"> <span class="cp" data-copy="' + escA(str) + '">копировать</span>' + long + '</div>';
+  }
+  function stashHtml(x) {
+    var b = reEsc(x.base);
+    var out = '';
+    if (x.u && (x.on === 'P' || x.on === 'S')) {
+      var suf = '"' + b + ' of"', pre = '"' + b + '" "!' + b + ' of"';
+      out += stashBox('кидать ауг:', x.on === 'S' ? suf : pre, x.on === 'S' ? 'подсветит предметы с суффиксом (в названии «… of …»)' : 'подсветит предметы без суффикса — значит, с префиксом');
+      out += stashBox('не кидать:', x.on === 'S' ? pre : suf, x.on === 'S' ? 'подсветит предметы без суффикса — значит, с префиксом' : 'подсветит предметы с суффиксом (в названии «… of …»)');
+    }
+    var names = [];
+    (x.res || []).forEach(function (y) { y[0].split(' + ').forEach(function (m) { var n = m.replace(/^[PS]\d+ /, ''); if (names.indexOf(n) < 0) names.push(n); }); });
+    // Split into strings of at most 250 characters (search box limit); results go by value, so part 1 holds the dearest.
+    var parts = [], curP = [];
+    names.map(reEsc).forEach(function (n) {
+      if (curP.length && ('"' + curP.concat(n).join('|') + '"').length > 250) { parts.push(curP); curP = []; }
+      curP.push(n);
+    });
+    if (curP.length) parts.push(curP);
+    parts.forEach(function (p, j) {
+      out += stashBox('ценные (продавать)' + (parts.length > 1 ? ' ' + (j + 1) + '/' + parts.length : '') + ':', '"' + p.join('|') + '"',
+        'подсветит предметы с ценным модом из таблицы ниже (по названию мода, без учёта тира)' + (parts.length > 1 ? '; строк несколько — лимит поиска 250 символов, первая — самые ценные' : ''));
+    });
+    if (!out) return '';
+    return '<div style="margin:2px 0 6px"><b>Поиск в тайнике</b> <span class="note">(Ctrl+F во вкладке, вставить строку; для предметов этой базы с одним модом после трансмутки)</span>' + out + '</div>';
+  }
+  document.addEventListener('click', function (e) {
+    var cp = e.target.closest('.cp');
+    if (cp) {
+      var s = cp.getAttribute('data-copy');
+      var done = function () { cp.textContent = 'скопировано ✓'; setTimeout(function () { cp.textContent = 'копировать'; }, 1500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(s).then(done, function () { cp.previousElementSibling.select(); });
+      else { cp.previousElementSibling.select(); document.execCommand('copy'); done(); }
+      e.stopPropagation(); return;
+    }
+    if (e.target.matches('input.ss')) { e.target.select(); e.stopPropagation(); }
+  }, true);
   // Rare two-good-mod items: listed pair floor, 4-5 lots. Shown for information only.
   function luckyHtml(x) {
     if (!x.lucky || !x.lucky.length) return '';
