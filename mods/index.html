@@ -14,6 +14,12 @@
   th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
   td.mod { max-width: 360px; }
   tr.thin td { color: #888; }
+  tr.clk { cursor: pointer; }
+  tr.clk:hover > td { background: #1d2a35; }
+  tr.clk .arr { color: #8cf; display: inline-block; width: 1.1em; }
+  tr.clk .bname { color: #8cf; border-bottom: 1px dashed #8cf; }
+  tr.open > td { background: #18232c; }
+  .hint { color: #8cf; }
   .filters { margin: 8px 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   input, select { font: inherit; background: #222; color: #eee; border: 1px solid #555; }
   .note { color: #999; max-width: 1100px; }
@@ -36,13 +42,14 @@
   <label>Поиск <input id="rq" type="text" placeholder="база / мод"></label>
   <label><input id="onlyPlus" type="checkbox" checked> только в плюсе</label>
   <span id="evCount"></span>
+  <span class="hint">▸ нажмите на строку — откроется пошаговый рецепт и все ценные результаты с шансами и ценами</span>
 </div>
 <table><thead><tr id="rhead"></tr></thead><tbody id="rrows"></tbody></table>
 </div>
 <h2>Моды по базам</h2>
 <div class="note" id="advNote" style="display:none"><b>Рецепт базы</b> — лучший рецепт для этой базы (трансмутка → ауг) и средний итог за попытку;
 «не крафтить» — любой рецепт в минусе. <b>Шанс мода</b> — с каким шансом рецепт базы даёт предмет с этим модом (сразу трансмуткой или аугом).
-Клик по строке раскрывает рецепт и все ценные результаты.</div>
+<span class="hint">▸ у названия базы — нажмите на строку, чтобы раскрыть рецепт и все ценные результаты.</span></div>
 <div class="filters">
   <label>Поиск <input id="q" type="text" placeholder="база / мод"></label>
   <label>Категория <select id="cat"><option value="">все</option></select></label>
@@ -77,7 +84,7 @@
     return v >= 100 ? v.toFixed(0) : (v >= 10 ? v.toFixed(1) : v.toFixed(2)).replace(/\.?0+$/, '');
   };
   var cols = [
-    { key: 'category', label: 'Категория', type: 'text' }, { key: 'base', label: 'База', type: 'text' },
+    { key: 'base', label: 'База', type: 'text' },
     { key: 'tier', label: 'Тир', type: 'text' }, { key: 'name', label: 'Аффикс', type: 'text' },
     { key: 'text', label: 'Мод', type: 'text' }, { key: 'level', label: 'ilvl', type: 'num' },
     { key: 'p4Chaos', label: 'p4', type: 'price' }, { key: 'minChaos', label: 'min', type: 'price' },
@@ -141,13 +148,21 @@
   // Click a row with data-rc: show / hide the recipe under it.
   function toggleRecipe(tr, mark) {
     var next = tr.nextElementSibling;
-    if (next && next.className === 'det') { next.remove(); return; }
+    var arr = tr.querySelector('.arr');
+    if (next && next.className === 'det') {
+      next.remove();
+      tr.classList.remove('open');
+      if (arr) arr.textContent = '▸';
+      return;
+    }
     var i = Number(tr.getAttribute('data-rc'));
     if (!(i >= 0) || !R[i]) return;
     var det = document.createElement('tr');
     det.className = 'det';
     det.innerHTML = '<td colspan="' + tr.children.length + '">' + recipeHtml(i, mark) + '</td>';
     tr.parentNode.insertBefore(det, next);
+    tr.classList.add('open');
+    if (arr) arr.textContent = '▾';
   }
   var pcols = [
     { key: 'category', label: 'Категория', type: 'text' }, { key: 'pair', label: 'Пара', type: 'text' },
@@ -156,7 +171,7 @@
     { key: 'bases', label: 'Базы', type: 'text' }
   ];
   var rcols = [
-    { key: 'category', label: 'Категория', type: 'text' }, { key: 'base', label: 'База', type: 'text' },
+    { key: 'base', label: 'База', type: 'text' },
     { key: 'tName', label: 'трансмутка', type: 'text' }, { key: 'uName', label: 'потом ауг', type: 'text' },
     { key: 'pAny', label: 'шанс ценного', type: 'num' }, { key: 'spend', label: 'расход', type: 'price' },
     { key: 'ev', label: 'выручка', type: 'price' }, { key: 'net', label: 'итог', type: 'price' }
@@ -168,7 +183,7 @@
     var o = E.orbs || { transmute: {}, augment: {} };
     var c3 = function (x) { return Number.isFinite(x) ? x.toFixed(3) + 'c' : '?'; };
     $('evNote').textContent = 'Для каждой базы (ilvl ' + E.ilvl + ') перебраны все пары «трансмутка → ауг» (обычная / greater / perfect, ауг или без него); показан лучший рецепт. ' +
-      'Ауг кидается только на те исходы трансмутки, где он окупается, остальное продаётся сразу или выкидывается. Клик по строке — пошаговый рецепт и все ценные результаты с шансами и ценами. ' +
+      'Ауг кидается только на те исходы трансмутки, где он окупается, остальное продаётся сразу или выкидывается. ' +
       'Шансы: пул модов базы из клиента × веса poe2db (' + String(E.weightsAt || '').slice(0, 10) + '), недостающие веса — по аналогии с похожими модами. Цены результатов — min magic-предметов на этой базе ' +
       '(пара — пол пары категории); моды дешевле порога = 0. Расход = трансмутка + обычная база (min, ilvl ' + E.ilvl + ') + ауг на долю исходов. Сферы (poe.ninja ' + String(E.ratesAt || '').slice(0, 16) + '): transmute ' +
       c3(o.transmute.normal) + ' / ' + c3(o.transmute.greater) + ' / ' + c3(o.transmute.perfect) + ', aug ' + c3(o.augment.normal) + ' / ' + c3(o.augment.greater) + ' / ' + c3(o.augment.perfect) +
@@ -185,7 +200,7 @@
     });
     sorter(list, rcols, state.rsortKey, state.rsortDir);
     $('rrows').innerHTML = list.map(function (x) {
-      return '<tr data-rc="' + x.i + '" style="cursor:pointer"><td>' + esc(x.category) + '</td><td>' + esc(x.base) + '</td><td>' + esc(x.tName) + '</td><td>' + esc(x.uName) +
+      return '<tr class="clk" data-rc="' + x.i + '"><td><span class="arr">▸</span><span class="bname">' + esc(x.base) + '</span></td><td>' + esc(x.tName) + '</td><td>' + esc(x.uName) +
         '</td><td class="num">' + pctf(x.pAny) + '</td><td class="num">' + price(x.spend) + '</td><td class="num">' + price(x.ev) + '</td><td class="num">' + price(x.net) + '</td></tr>';
     }).join('');
     $('evCount').textContent = 'баз: ' + list.length + ' из ' + R.length;
@@ -243,7 +258,7 @@
     });
     sorter(list, cols, state.sortKey, state.sortDir);
     $('rows').innerHTML = list.map(function (r) {
-      return '<tr' + (r.thin ? ' class="thin"' : '') + (r.rc >= 0 ? ' data-rc="' + r.rc + '" data-mod="' + esc(r.tier + ' ' + r.name) + '" style="cursor:pointer"' : '') + '><td>' + esc(r.category) + '</td><td>' + (r.ours ? '*' : '') + esc(r.base) +
+      return '<tr class="' + (r.thin ? 'thin' : '') + (r.rc >= 0 ? ' clk' : '') + '"' + (r.rc >= 0 ? ' data-rc="' + r.rc + '" data-mod="' + esc(r.tier + ' ' + r.name) + '"' : '') + '><td>' + (r.rc >= 0 ? '<span class="arr">▸</span><span class="bname">' + (r.ours ? '*' : '') + esc(r.base) + '</span>' : (r.ours ? '*' : '') + esc(r.base)) +
         '</td><td>' + esc(r.tier) + '</td><td>' + esc(r.name) + '</td><td class="mod">' + esc(r.text) + '</td><td class="num">' + esc(r.level == null ? '—' : r.level) +
         '</td><td class="num">' + price(r.p4Chaos) + '</td><td class="num">' + price(r.minChaos) + '</td><td class="num">' + esc(r.supply == null ? '—' : r.supply) +
         '</td><td class="num">' + price(r.catFloorChaos) + '</td><td class="num">' + esc(r.chars || '—') + '</td>' + trCell(r) + augCell(r) + '</tr>';
