@@ -44,6 +44,7 @@
   <label title="какой трансмуткой хотите крафтить">трансмутка <select id="selT"><option value="">лучшая</option><option value="normal">обычная</option><option value="greater">greater</option><option value="perfect">perfect</option></select></label>
   <label title="какой ауг хотите кидать">ауг <select id="selU"><option value="">лучший</option><option value="none">без ауга</option><option value="normal">обычный</option><option value="greater">greater</option><option value="perfect">perfect</option></select></label>
   <label title="в какой валюте показывать цены и прибыль (общая для всей страницы)">валюта <select id="rcur"><option value="chaos" selected>chaos</option><option value="divine">divine</option><option value="exalted">exalted</option></select></label>
+  <label title="главный результат рецепта (тот, что даёт больше всего выручки): сколько таких magic-предметов выставлено за 12 ч. Мало лотов — товар неходовой, накрафченное может не продаться">ликвидность <select id="rliq"><option value="">любая</option><option value="10">от 10 лотов</option><option value="20">от 20 лотов</option><option value="50">от 50 лотов</option><option value="100">от 100 лотов</option></select></label>
   <label><input id="onlyPlus" type="checkbox" checked> только в плюсе</label>
   <span id="evCount"></span>
   <span class="hint">▸ нажмите на строку — откроется пошаговый рецепт и все ценные результаты с шансами и ценами</span>
@@ -81,7 +82,7 @@
   var esc = function (v) { return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
   var tierN = function (t) { var m = /(\d+)$/.exec(t || ''); return m ? Number(m[1]) : 99; };
   var state = { q: '', cat: '', tier: '', currency: 'chaos', priceMin: null, hideThin: true, onlyOurs: false, sortKey: 'p4Chaos', sortDir: -1, psortKey: 'p4Chaos', psortDir: -1,
-    onlyPlus: true, rq: '', ril: '', selT: '', selU: '', rsortKey: 'netS', rsortDir: -1 };
+    onlyPlus: true, rq: '', ril: '', selT: '', selU: '', rliq: '', rsortKey: 'netS', rsortDir: -1 };
   var pctf = function (x) { return Number.isFinite(x) ? (x * 100).toFixed(x > 0 && x < 0.01 ? 2 : 1) + '%' : '—'; };
   var price = function (c) {
     if (!Number.isFinite(c)) return '—';
@@ -237,6 +238,7 @@
     { key: 'tName', label: 'трансмутка', type: 'text' }, { key: 'uName', label: 'потом ауг', type: 'text' },
     { key: 'netS', label: 'с 1 базы', type: 'price', title: 'чистая прибыль с одной обычной базы: средняя выручка − база − сферы. По ней выбирается рецепт: баз и времени мало, поэтому важно, сколько приносит каждая база' },
     { key: 'gNet', label: 'greater: с 1 базы', type: 'price', title: 'лучший рецепт с greater-трансмуткой' }, { key: 'pNet', label: 'perfect: с 1 базы', type: 'price', title: 'лучший рецепт с perfect-трансмуткой' },
+    { key: 'liqV', label: 'ликвидность', type: 'num', title: 'главный результат рецепта (больше всего выручки): сколько таких magic-предметов выставлено за 12 ч. Это поток лотов, а не продаж; мало — товар неходовой' },
     { key: 'dayP', label: 'в день', type: 'price', title: 'прибыль в сутки с учётом спроса: сколько обычных баз можно купить и сколько результатов продать' }, { key: 'pAnyV', label: 'шанс ценного', type: 'num' }
   ];
   R.forEach(function (x, i) { x.i = i; });
@@ -248,6 +250,9 @@
       x.dayP = v.day && v.net > 0 ? v.day[1] : null;
       x.baseC = Number.isFinite(x.costs[1]) ? x.costs[1] : null;
       x.netV = v.net; x.pAnyV = v.pAny;
+      // Liquidity: listings per 12 h of the main result (res sorted by p x chaos).
+      var main = v.res && v.res.length ? v.res[0] : null;
+      x.liqV = main && main[4] != null ? main[4] : null; x.liqMain = main ? main[0] : null;
       // Sort key: priced bases by profit per base; no base price (net inflated) -> after them, minus last.
       x.netS = v.net > 0 ? (x.bm ? -1e-9 : v.net) : v.net - 1e6;
       x.gNet = x.cmp && x.cmp.greater ? x.cmp.greater[3] : null;
@@ -263,7 +268,7 @@
     $('advNote').style.display = '';
     var o = E.orbs || { transmute: {}, augment: {} };
     var c3 = function (x) { return Number.isFinite(x) ? x.toFixed(3) + 'c' : '?'; };
-    $('evNote').textContent = 'Для каждой базы и каждого item level (' + (E.ilvls || [E.ilvl]).join(', ') + ') свой рецепт: от item level зависят цена обычной базы и какие моды могут выпасть (уровень мода ≤ item level), а цена мода от item level почти не зависит — поэтому база ниже уровнем часто выгоднее. Перебраны все пары «трансмутка → ауг» (обычная / greater / perfect, ауг или без него); показан тот, что приносит больше всего чистой прибыли с одной обычной базы («с 1 базы» = средняя выручка − база − сферы): ограничены базы и время, а не деньги — 100 баз ради +2c не стоят потраченного времени. Колонки greater / perfect — лучший рецепт с каждой трансмуткой. ' +
+    $('evNote').textContent = 'Для каждой базы и каждого item level (' + (E.ilvls || [E.ilvl]).join(', ') + ') свой рецепт: от item level зависят цена обычной базы и какие моды могут выпасть (уровень мода ≤ item level), а цена мода от item level почти не зависит — поэтому база ниже уровнем часто выгоднее. Перебраны все пары «трансмутка → ауг» (обычная / greater / perfect, ауг или без него); показан тот, что приносит больше всего чистой прибыли с одной обычной базы («с 1 базы» = средняя выручка − база − сферы): ограничены базы и время, а не деньги — 100 баз ради +2c не стоят потраченного времени. Колонки greater / perfect — лучший рецепт с каждой трансмуткой. «Ликвидность» — сколько предметов с главным результатом рецепта выставлено за 12 ч (поток лотов, не продаж; меньше 20 — оранжевым, товар неходовой); фильтр «ликвидность» оставляет только ходовые результаты. ' +
       'Всё вслепую по ценности: ауг (если он в рецепте) кидается на любой исход трансмутки, без выбора «удачных» модов. Единственное исключение — «ауг не на все моды»: дорогой ауг иногда стоит кидать только после определённых модов трансмутки (список — в раскрытии рецепта), потому что ценные моды базы — только на одной стороне (префикс / суффикс); правило берётся, только если даёт реальный выигрыш. Если не окупается — не крафтить. ' +
       'Шансы: пул модов базы из клиента × веса poe2db (' + String(E.weightsAt || '').slice(0, 10) + ')' + (E.coeAt ? ', где poe2db их скрывает — Craft of Exile (' + String(E.coeAt).slice(0, 10) + ')' : '') + ', остальные — по аналогии с похожими модами. Цены результатов — min magic-предметов на этой базе' +
       '; предмет с двумя модами стоит как его самый дорогой мод — дорогие пары считаются редкой удачей и в итог не входят; моды дешевле порога = 0. Расход = трансмутка + обычная база (min, своего item level) + ауг. Сферы (poe.ninja ' + String(E.ratesAt || '').slice(0, 16) + '): transmute ' +
@@ -277,6 +282,7 @@
     var list = R.filter(function (x) {
       if (state.onlyPlus && !(x.netV > 0)) return false;
       if (state.ril && String(x.il) !== state.ril) return false;
+      if (state.rliq && !(x.liqV >= Number(state.rliq))) return false;
       if (needle && (x.base + ' ' + x.category + ' ' + x.res.map(function (y) { return y[0]; }).join(' ')).toLowerCase().indexOf(needle) < 0) return false;
       return true;
     });
@@ -286,6 +292,7 @@
       return '<tr class="clk" data-rc="' + x.i + '"><td><span class="arr">▸</span><span class="bname">' + esc(x.base) + '</span></td><td class="num">' + x.il + '</td><td class="num">' + (x.baseC == null ? '—' : price(x.baseC)) + '</td><td>' + esc(x.tName) + '</td><td>' + esc(x.uName) +
         '</td>' + (x.bm ? '<td class="num" style="color:#888" title="нет цены обычной базы этого item level: прибыль без цены базы завышена">' + (v.net > 0 ? price(v.net) + '*' : 'минус') + '</td>' : netCell(v.net)) +
         netCell(x.gNet) + netCell(x.pNet) +
+        (x.liqV == null ? '<td class="num">—</td>' : '<td class="num"' + (x.liqV < 20 ? ' style="color:#e96"' : '') + ' title="' + esc(x.liqMain + ': выставлено за 12 ч — ' + x.liqV + (x.liqV < 20 ? ' (мало: товар неходовой)' : '')) + '">' + x.liqV + '</td>') +
         '<td class="num"' + (v.day ? ' title="' + esc('≈ ' + v.day[0] + ' попыток в сутки, расход ' + cur(v.day[2]) + ', продаётся ≈ ' + v.day[3] + ' предметов; предел — ' + (v.day[4] === 'база' ? 'покупка баз' : v.day[4] === 'время' ? 'время (~300 попыток в сутки)' : v.day[4] || '—')) + '"' : '') + '>' +
         (x.dayP == null ? '—' : price(x.dayP) + (x.bm ? '*' : '')) + '</td><td class="num">' + pctf(v.pAny) + '</td></tr>';
     }).join('');
@@ -297,6 +304,7 @@
     (E.ilvls || [E.ilvl]).forEach(function (l) { var o = document.createElement('option'); o.value = String(l); o.textContent = String(l); $('ril').appendChild(o); });
     $('ril').onchange = function (e) { state.ril = e.target.value; render(); };
     $('selT').onchange = function (e) { state.selT = e.target.value; derive(); render(); };
+    $('rliq').onchange = function (e) { state.rliq = e.target.value; render(); };
     $('selU').onchange = function (e) { state.selU = e.target.value; derive(); render(); };
   }
   $('rrows').onclick = function (e) { var tr = e.target.closest('tr[data-rc]'); if (tr) toggleRecipe(tr, null); };
