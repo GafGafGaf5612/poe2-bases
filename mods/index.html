@@ -31,12 +31,12 @@
 <div class="note">
   <a href="../">← цены баз</a> · Magic, не corrupted, instant buyout, <b id="age"></b>. <b>p4</b> — 4-й самый дешёвый лот magic-предмета
   с этим модом (точный тир, натуральный explicit) на этой базе; chaos/exalted/divine искались отдельно и пересчитаны по курсу.
-  <b>ilvl</b> — уровень мода (база должна быть не ниже; greater / perfect отрезают моды ниже 44 / 70, но верхний тир каждого семейства оставляют всегда). <b>Лотов</b> — сколько таких предметов
+  <b>ур. мода</b> — уровень мода (item level базы должен быть не ниже; greater / perfect отрезают моды ниже 44 / 70, но верхний тир каждого семейства оставляют всегда). <b>Лотов</b> — сколько таких предметов
   выставлено; меньше <span id="thinN"></span> — тонкий рынок (серым). Это цены выставления, не продаж.
   * — база из списка poe.ninja ≥100 персонажей. Моды дешевле <span id="minChaos"></span>c не показываются.
 </div>
 <div id="evBlock" style="display:none">
-<h2>Рецепты крафта: какую трансмутку, потом какой ауг</h2>
+<h2>Рецепты крафта: какую трансмутку, потом какой ауг <span id="evIlvl" style="color:#fc6"></span></h2>
 <div class="note" id="evNote"></div>
 <div class="filters">
   <label>Поиск <input id="rq" type="text" placeholder="база / мод"></label>
@@ -89,7 +89,7 @@
   var cols = [
     { key: 'base', label: 'База', type: 'text' },
     { key: 'tier', label: 'Тир', type: 'text' }, { key: 'name', label: 'Аффикс', type: 'text' },
-    { key: 'text', label: 'Мод', type: 'text' }, { key: 'level', label: 'ilvl', type: 'num' },
+    { key: 'text', label: 'Мод', type: 'text' }, { key: 'level', label: 'ур. мода', type: 'num' },
     { key: 'p4Chaos', label: 'p4', type: 'price' }, { key: 'minChaos', label: 'min', type: 'price' },
     { key: 'supply', label: 'Лотов', type: 'num' }, { key: 'catFloorChaos', label: 'пол категории', type: 'price' },
     { key: 'chars', label: 'ninja', type: 'num' },
@@ -97,6 +97,7 @@
   ];
   var orbRu = { normal: 'обычная', greater: 'greater', perfect: 'perfect' };
   var E = P.ev;
+  if (E) cols.forEach(function (c) { if (c.key === 'rcNet') c.label = 'Рецепт базы (item level ' + E.ilvl + ')'; });
   var R = E ? E.recipes : [];
   var cur = function (c) { return price(c) + ' ' + short[state.currency]; };
   var signed = function (c) { return (c >= 0 ? '+' : '') + cur(c); };
@@ -144,7 +145,7 @@
   function recipeHtml(i, mark) {
     var x = R[i];
     var steps = '<ol style="margin:4px 0 6px 18px;padding:0">';
-    steps += '<li>Обычная база (' + (Number.isFinite(x.costs[1]) ? cur(x.costs[1]) : 'цены нет') + ') → <b>' + orbRu[x.t] + ' трансмутка</b> (' + cur(x.costs[0]) + ').</li>';
+    steps += '<li>Обычная база <b>item level ' + E.ilvl + '</b> (' + (Number.isFinite(x.costs[1]) ? cur(x.costs[1]) : 'цены нет') + ') → <b>' + orbRu[x.t] + ' трансмутка</b> (' + cur(x.costs[0]) + ').</li>';
     if (x.u && x.sm) {
       var list = '<ul style="margin:2px 0 2px 18px;padding:0">' + x.sm[1].map(function (m) {
         return '<li>' + (m[0] ? esc(m[0]) + ' <span style="color:#999">(' + esc(m[1].join(', ')) + ')</span>' : esc(m[1].join(', '))) + '</li>';
@@ -227,10 +228,11 @@
   var roiCell = function (v, minus) { return '<td class="num"' + (minus ? ' style="color:#888"' : '') + '>' + (minus ? 'минус' : ratio(v)) + '</td>'; };
   if (E) {
     $('evBlock').style.display = '';
+    $('evIlvl').textContent = '— обычная база item level ' + E.ilvl + ' (цены баз других item level — на странице баз)';
     $('advNote').style.display = '';
     var o = E.orbs || { transmute: {}, augment: {} };
     var c3 = function (x) { return Number.isFinite(x) ? x.toFixed(3) + 'c' : '?'; };
-    $('evNote').textContent = 'Для каждой базы (ilvl ' + E.ilvl + ') перебраны все пары «трансмутка → ауг» (обычная / greater / perfect, ауг или без него); показан лучший по отдаче на 1 вложенный chaos (среди рецептов в плюсе): на тот же бюджет greater даёт в десятки раз больше попыток, поэтому он выигрывает почти везде, кроме дорогих баз. Колонки greater / perfect — лучший рецепт с каждой трансмуткой. ' +
+    $('evNote').textContent = 'Для каждой базы (обычная база item level ' + E.ilvl + ') перебраны все пары «трансмутка → ауг» (обычная / greater / perfect, ауг или без него); показан лучший по отдаче на 1 вложенный chaos (среди рецептов в плюсе): на тот же бюджет greater даёт в десятки раз больше попыток, поэтому он выигрывает почти везде, кроме дорогих баз. Колонки greater / perfect — лучший рецепт с каждой трансмуткой. ' +
       'Всё вслепую по ценности: ауг (если он в рецепте) кидается на любой исход трансмутки, без выбора «удачных» модов. Единственное исключение — «ауг не на все моды»: дорогой ауг иногда стоит кидать только после определённых модов трансмутки (список — в раскрытии рецепта), потому что ценные моды базы — только на одной стороне (префикс / суффикс); правило берётся, только если даёт реальный выигрыш. Если не окупается — не крафтить. ' +
       'Шансы: пул модов базы из клиента × веса poe2db (' + String(E.weightsAt || '').slice(0, 10) + ')' + (E.coeAt ? ', где poe2db их скрывает — Craft of Exile (' + String(E.coeAt).slice(0, 10) + ')' : '') + ', остальные — по аналогии с похожими модами. Цены результатов — min magic-предметов на этой базе' +
       '; предмет с двумя модами стоит как его самый дорогой мод — дорогие пары считаются редкой удачей и в итог не входят; моды дешевле порога = 0. Расход = трансмутка + обычная база (min, ilvl ' + E.ilvl + ') + ауг. Сферы (poe.ninja ' + String(E.ratesAt || '').slice(0, 16) + '): transmute ' +
