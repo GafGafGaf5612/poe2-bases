@@ -43,6 +43,7 @@
   <label>item level <select id="ril"><option value="">все</option></select></label>
   <label title="какой трансмуткой хотите крафтить">трансмутка <select id="selT"><option value="">лучшая</option><option value="normal">обычная</option><option value="greater">greater</option><option value="perfect">perfect</option></select></label>
   <label title="какой ауг хотите кидать">ауг <select id="selU"><option value="">лучший</option><option value="none">без ауга</option><option value="normal">обычный</option><option value="greater">greater</option><option value="perfect">perfect</option></select></label>
+  <label title="в какой валюте показывать цены и прибыль (общая для всей страницы)">валюта <select id="rcur"><option value="chaos" selected>chaos</option><option value="divine">divine</option><option value="exalted">exalted</option></select></label>
   <label><input id="onlyPlus" type="checkbox" checked> только в плюсе</label>
   <span id="evCount"></span>
   <span class="hint">▸ нажмите на строку — откроется пошаговый рецепт и все ценные результаты с шансами и ценами</span>
@@ -57,7 +58,7 @@
   <label>Поиск <input id="q" type="text" placeholder="база / мод"></label>
   <label>Категория <select id="cat"><option value="">все</option></select></label>
   <label>Тир <select id="tier"><option value="">любой</option><option value="1">T1</option><option value="2">≤T2</option><option value="3">≤T3</option></select></label>
-  <label>Валюта <select id="currency"><option value="divine" selected>divine</option><option value="chaos">chaos</option><option value="exalted">exalted</option></select></label>
+  <label>Валюта <select id="currency"><option value="chaos" selected>chaos</option><option value="divine">divine</option><option value="exalted">exalted</option></select></label>
   <label>p4 от <input id="priceMin" type="number" step="0.1" min="0" style="width:80px"></label>
   <label><input id="hideThin" type="checkbox" checked> скрыть тонкие</label>
   <label><input id="onlyOurs" type="checkbox"> только базы *</label>
@@ -79,7 +80,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (v) { return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
   var tierN = function (t) { var m = /(\d+)$/.exec(t || ''); return m ? Number(m[1]) : 99; };
-  var state = { q: '', cat: '', tier: '', currency: 'divine', priceMin: null, hideThin: true, onlyOurs: false, sortKey: 'p4Chaos', sortDir: -1, psortKey: 'p4Chaos', psortDir: -1,
+  var state = { q: '', cat: '', tier: '', currency: 'chaos', priceMin: null, hideThin: true, onlyOurs: false, sortKey: 'p4Chaos', sortDir: -1, psortKey: 'p4Chaos', psortDir: -1,
     onlyPlus: true, rq: '', ril: '', selT: '', selU: '', rsortKey: 'netS', rsortDir: -1 };
   var pctf = function (x) { return Number.isFinite(x) ? (x * 100).toFixed(x > 0 && x < 0.01 ? 2 : 1) + '%' : '—'; };
   var price = function (c) {
@@ -371,7 +372,10 @@
   $('q').oninput = function (e) { state.q = e.target.value; render(); };
   $('cat').onchange = function (e) { state.cat = e.target.value; render(); };
   $('tier').onchange = function (e) { state.tier = e.target.value; render(); };
-  $('currency').onchange = function (e) { state.currency = e.target.value; render(); };
+  // One currency for the whole page: the recipes and the mods selectors stay in sync.
+  var setCurrency = function (v) { state.currency = v; $('currency').value = v; $('rcur').value = v; render(); };
+  $('currency').onchange = function (e) { setCurrency(e.target.value); };
+  $('rcur').onchange = function (e) { setCurrency(e.target.value); };
   $('priceMin').oninput = function (e) { var v = parseFloat(e.target.value); state.priceMin = Number.isFinite(v) ? v : null; render(); };
   $('hideThin').onchange = function (e) { state.hideThin = e.target.checked; render(); };
   $('onlyOurs').onchange = function (e) { state.onlyOurs = e.target.checked; render(); };
