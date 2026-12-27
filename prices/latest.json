@@ -10,7 +10,7 @@
     "exaltedChaos": 0.066469
   },
   "craft": {
-    "generatedAt": "2026-12-27T10:18:49.856Z",
+    "generatedAt": "2026-12-27T15:29:02.694Z",
     "reportGeneratedAt": "2026-12-26T22:37:13.285Z",
     "ratesAt": "2026-12-26T22:41:33.785Z"
   },
@@ -115,18 +115,18 @@
       "supplyOk": false,
       "craftT": "greater",
       "craftU": null,
-      "craftEv": 0.1008,
+      "craftEv": 0.1025,
       "craftSpend": 0.0323,
-      "craftNet": 0.0685,
-      "craftRatio": 3.121,
+      "craftNet": 0.0702,
+      "craftRatio": 3.173,
       "craftG": [
-        3.121,
-        0.0685,
+        3.173,
+        0.0702,
         null
       ],
       "craftP": [
-        0.243,
-        -1.1217,
+        0.249,
+        -1.1126,
         "greater"
       ]
     },
@@ -160,8 +160,8 @@
         "greater"
       ],
       "craftP": [
-        0.232,
-        -1.1882,
+        0.238,
+        -1.1791,
         "greater"
       ]
     },
@@ -195,8 +195,8 @@
         "greater"
       ],
       "craftP": [
-        0.22,
-        -1.2069,
+        0.225,
+        -1.1988,
         "greater"
       ]
     },
@@ -230,8 +230,8 @@
         "greater"
       ],
       "craftP": [
-        0.169,
-        -1.4518,
+        0.172,
+        -1.446,
         "greater"
       ]
     },
@@ -345,8 +345,8 @@
         "greater"
       ],
       "craftP": [
-        0.182,
-        -1.3203,
+        0.187,
+        -1.3129,
         "greater"
       ]
     },
@@ -380,8 +380,8 @@
         "greater"
       ],
       "craftP": [
-        0.19,
-        -1.2539,
+        0.195,
+        -1.2465,
         "greater"
       ]
     },
@@ -415,8 +415,8 @@
         "greater"
       ],
       "craftP": [
-        0.166,
-        -1.4021,
+        0.17,
+        -1.3956,
         "greater"
       ]
     },
@@ -450,8 +450,8 @@
         "greater"
       ],
       "craftP": [
-        0.097,
-        -2.2399,
+        0.099,
+        -2.2353,
         "greater"
       ]
     },
@@ -485,8 +485,8 @@
         "greater"
       ],
       "craftP": [
-        0.122,
-        -1.3589,
+        0.124,
+        -1.3558,
         "greater"
       ]
     },
@@ -520,8 +520,8 @@
         "greater"
       ],
       "craftP": [
-        0.122,
-        -1.3589,
+        0.124,
+        -1.3558,
         "greater"
       ]
     },
@@ -555,8 +555,8 @@
         "greater"
       ],
       "craftP": [
-        2.244,
-        2.0912,
+        2.313,
+        2.2072,
         "greater"
       ]
     },
@@ -590,8 +590,8 @@
         "greater"
       ],
       "craftP": [
-        1.716,
-        1.6312,
+        1.77,
+        1.7548,
         "greater"
       ]
     },
@@ -625,8 +625,8 @@
         null
       ],
       "craftP": [
-        0.007,
-        -1.5044,
+        0.008,
+        -1.5041,
         null
       ]
     },
@@ -660,8 +660,8 @@
         null
       ],
       "craftP": [
-        0.007,
-        -1.5044,
+        0.008,
+        -1.5041,
         null
       ]
     },
@@ -695,8 +695,8 @@
         "greater"
       ],
       "craftP": [
-        0.251,
-        -1.159,
+        0.26,
+        -1.1461,
         "greater"
       ]
     },
@@ -730,8 +730,8 @@
         "greater"
       ],
       "craftP": [
-        0.495,
-        -0.9153,
+        0.519,
+        -0.8717,
         "greater"
       ]
     },
@@ -755,18 +755,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.9069,
+      "craftEv": 0.9178,
       "craftSpend": 0.1308,
-      "craftNet": 0.7761,
-      "craftRatio": 6.935,
+      "craftNet": 0.787,
+      "craftRatio": 7.018,
       "craftG": [
-        6.935,
-        0.7761,
+        7.018,
+        0.787,
         "greater"
       ],
       "craftP": [
-        1.149,
-        0.2311,
+        1.295,
+        0.4563,
         "greater"
       ]
     },
@@ -790,18 +790,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8797,
+      "craftEv": 0.89,
       "craftSpend": 0.1308,
-      "craftNet": 0.7489,
-      "craftRatio": 6.727,
+      "craftNet": 0.7592,
+      "craftRatio": 6.806,
       "craftG": [
-        6.727,
-        0.7489,
+        6.806,
+        0.7592,
         "greater"
       ],
       "craftP": [
-        1.122,
-        0.1883,
+        1.258,
+        0.3996,
         "greater"
       ]
     },
@@ -825,18 +825,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8747,
+      "craftEv": 0.8848,
       "craftSpend": 0.1972,
-      "craftNet": 0.6775,
-      "craftRatio": 4.435,
+      "craftNet": 0.6876,
+      "craftRatio": 4.486,
       "craftG": [
-        4.435,
-        0.6775,
+        4.486,
+        0.6876,
         "greater"
       ],
       "craftP": [
-        1.074,
-        0.1197,
+        1.205,
+        0.3307,
         "greater"
       ]
     },
@@ -860,18 +860,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8046,
+      "craftEv": 0.8131,
       "craftSpend": 0.7955,
-      "craftNet": 0.0091,
-      "craftRatio": 1.011,
+      "craftNet": 0.0176,
+      "craftRatio": 1.022,
       "craftG": [
-        1.011,
-        0.0091,
+        1.022,
+        0.0176,
         "greater"
       ],
       "craftP": [
-        0.669,
-        -0.7324,
+        0.738,
+        -0.5808,
         "greater"
       ]
     },
@@ -1160,18 +1160,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.3475,
+      "craftEv": 0.3708,
       "craftSpend": 0.3302,
-      "craftNet": 0.0173,
-      "craftRatio": 1.052,
+      "craftNet": 0.0406,
+      "craftRatio": 1.123,
       "craftG": [
-        1.052,
-        0.0173,
+        1.123,
+        0.0406,
         "greater"
       ],
       "craftP": [
-        0.368,
-        -1.1049,
+        0.415,
+        -1.0216,
         "greater"
       ]
     },
@@ -1275,18 +1275,18 @@
       "supplyOk": false,
       "craftT": "greater",
       "craftU": null,
-      "craftEv": 0.1008,
+      "craftEv": 0.1025,
       "craftSpend": 0.0988,
-      "craftNet": 0.002,
-      "craftRatio": 1.021,
+      "craftNet": 0.0037,
+      "craftRatio": 1.038,
       "craftG": [
-        1.021,
-        0.002,
+        1.038,
+        0.0037,
         null
       ],
       "craftP": [
-        0.232,
-        -1.1882,
+        0.238,
+        -1.1791,
         "greater"
       ]
     },
@@ -1320,8 +1320,8 @@
         "greater"
       ],
       "craftP": [
-        0.232,
-        -1.1882,
+        0.238,
+        -1.1791,
         "greater"
       ]
     },
@@ -1355,8 +1355,8 @@
         "greater"
       ],
       "craftP": [
-        0.211,
-        -1.2733,
+        0.216,
+        -1.2652,
         "greater"
       ]
     },
@@ -1390,8 +1390,8 @@
         "greater"
       ],
       "craftP": [
-        0.176,
-        -1.3853,
+        0.179,
+        -1.3795,
         "greater"
       ]
     },
@@ -1495,8 +1495,8 @@
         "greater"
       ],
       "craftP": [
-        0.523,
-        -0.801,
+        0.564,
+        -0.7332,
         "greater"
       ]
     },
@@ -1520,18 +1520,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7012,
+      "craftEv": 0.7227,
       "craftSpend": 0.4631,
-      "craftNet": 0.2381,
-      "craftRatio": 1.514,
+      "craftNet": 0.2596,
+      "craftRatio": 1.561,
       "craftG": [
-        1.514,
-        0.2381,
+        1.561,
+        0.2596,
         "greater"
       ],
       "craftP": [
-        0.737,
-        -0.4943,
+        0.823,
+        -0.333,
         "greater"
       ]
     },
@@ -1715,18 +1715,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8813,
+      "craftEv": 1.0012,
       "craftSpend": 0.1308,
-      "craftNet": 0.7505,
-      "craftRatio": 6.739,
+      "craftNet": 0.8704,
+      "craftRatio": 7.656,
       "craftG": [
-        6.739,
-        0.7505,
+        7.656,
+        0.8704,
         "greater"
       ],
       "craftP": [
-        0.863,
-        -0.2119,
+        1.128,
+        0.1978,
         "greater"
       ]
     },
@@ -1750,18 +1750,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.1308,
-      "craftNet": 0.6358,
-      "craftRatio": 5.862,
+      "craftNet": 0.7249,
+      "craftRatio": 6.544,
       "craftG": [
-        5.862,
-        0.6358,
+        6.544,
+        0.7249,
         "greater"
       ],
       "craftP": [
-        0.773,
-        -0.3508,
+        0.985,
+        -0.0227,
         "greater"
       ]
     },
@@ -1785,18 +1785,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.1308,
-      "craftNet": 0.6358,
-      "craftRatio": 5.862,
+      "craftNet": 0.7249,
+      "craftRatio": 6.544,
       "craftG": [
-        5.862,
-        0.6358,
+        6.544,
+        0.7249,
         "greater"
       ],
       "craftP": [
-        0.773,
-        -0.3508,
+        0.985,
+        -0.0227,
         "greater"
       ]
     },
@@ -1820,18 +1820,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.1972,
-      "craftNet": 0.5694,
-      "craftRatio": 3.887,
+      "craftNet": 0.6585,
+      "craftRatio": 4.338,
       "craftG": [
-        3.887,
-        0.5694,
+        4.338,
+        0.6585,
         "greater"
       ],
       "craftP": [
-        0.742,
-        -0.4172,
+        0.945,
+        -0.0891,
         "greater"
       ]
     },
@@ -1945,8 +1945,8 @@
         "greater"
       ],
       "craftP": [
-        0.157,
-        -1.3049,
+        0.174,
+        -1.2783,
         "greater"
       ]
     },
@@ -1980,8 +1980,8 @@
         "greater"
       ],
       "craftP": [
-        0.145,
-        -1.4378,
+        0.16,
+        -1.4112,
         "greater"
       ]
     },
@@ -2015,8 +2015,8 @@
         "greater"
       ],
       "craftP": [
-        0.15,
-        -1.3713,
+        0.167,
+        -1.3447,
         "greater"
       ]
     },
@@ -2050,8 +2050,8 @@
         "greater"
       ],
       "craftP": [
-        0.134,
-        -1.4556,
+        0.146,
+        -1.4361,
         "greater"
       ]
     },
@@ -2075,18 +2075,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5724,
+      "craftEv": 0.6137,
       "craftSpend": 0.1308,
-      "craftNet": 0.4416,
-      "craftRatio": 4.377,
+      "craftNet": 0.4829,
+      "craftRatio": 4.693,
       "craftG": [
-        4.377,
-        0.4416,
+        4.693,
+        0.4829,
         "greater"
       ],
       "craftP": [
-        0.504,
-        -0.7671,
+        0.586,
+        -0.6408,
         "greater"
       ]
     },
@@ -2110,18 +2110,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5724,
+      "craftEv": 0.6137,
       "craftSpend": 0.1308,
-      "craftNet": 0.4416,
-      "craftRatio": 4.377,
+      "craftNet": 0.4829,
+      "craftRatio": 4.693,
       "craftG": [
-        4.377,
-        0.4416,
+        4.693,
+        0.4829,
         "greater"
       ],
       "craftP": [
-        0.504,
-        -0.7671,
+        0.586,
+        -0.6408,
         "greater"
       ]
     },
@@ -2145,18 +2145,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6891,
+      "craftEv": 0.7256,
       "craftSpend": 0.1308,
-      "craftNet": 0.5583,
-      "craftRatio": 5.27,
+      "craftNet": 0.5948,
+      "craftRatio": 5.549,
       "craftG": [
-        5.27,
-        0.5583,
+        5.549,
+        0.5948,
         "greater"
       ],
       "craftP": [
-        0.69,
-        -0.4803,
+        0.777,
+        -0.3453,
         "greater"
       ]
     },
@@ -2180,18 +2180,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.0377,
+      "craftEv": 1.0977,
       "craftSpend": 0.5961,
-      "craftNet": 0.4416,
-      "craftRatio": 1.741,
+      "craftNet": 0.5016,
+      "craftRatio": 1.842,
       "craftG": [
-        1.741,
-        0.4416,
+        1.842,
+        0.5016,
         "greater"
       ],
       "craftP": [
-        0.825,
-        -0.3531,
+        0.935,
+        -0.1313,
         "greater"
       ]
     },
@@ -2225,8 +2225,8 @@
         "greater"
       ],
       "craftP": [
-        0.249,
-        -1.1624,
+        0.255,
+        -1.1525,
         "greater"
       ]
     },
@@ -2260,8 +2260,8 @@
         "greater"
       ],
       "craftP": [
-        0.249,
-        -1.1624,
+        0.255,
+        -1.1525,
         "greater"
       ]
     },
@@ -2295,8 +2295,8 @@
         "greater"
       ],
       "craftP": [
-        0.225,
-        -1.2502,
+        0.231,
+        -1.2415,
         "greater"
       ]
     },
@@ -2330,8 +2330,8 @@
         "greater"
       ],
       "craftP": [
-        0.126,
-        -2.1685,
+        0.128,
+        -2.1625,
         "greater"
       ]
     },
@@ -2690,8 +2690,8 @@
         "greater"
       ],
       "craftP": [
-        0.309,
-        -2.4015,
+        0.314,
+        -2.3832,
         "greater"
       ]
     },
@@ -2875,18 +2875,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8869,
+      "craftEv": 0.8976,
       "craftSpend": 0.1308,
-      "craftNet": 0.7561,
-      "craftRatio": 6.782,
+      "craftNet": 0.7668,
+      "craftRatio": 6.864,
       "craftG": [
-        6.782,
-        0.7561,
+        6.864,
+        0.7668,
         "greater"
       ],
       "craftP": [
-        1.124,
-        0.1919,
+        1.266,
+        0.4121,
         "greater"
       ]
     },
@@ -2910,18 +2910,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8603,
+      "craftEv": 0.8704,
       "craftSpend": 0.1308,
-      "craftNet": 0.7295,
-      "craftRatio": 6.579,
+      "craftNet": 0.7396,
+      "craftRatio": 6.656,
       "craftG": [
-        6.579,
-        0.7295,
+        6.656,
+        0.7396,
         "greater"
       ],
       "craftP": [
-        1.097,
-        0.15,
+        1.23,
+        0.3567,
         "greater"
       ]
     },
@@ -2945,18 +2945,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8554,
+      "craftEv": 0.8653,
       "craftSpend": 0.2637,
-      "craftNet": 0.5917,
-      "craftRatio": 3.244,
+      "craftNet": 0.6016,
+      "craftRatio": 3.281,
       "craftG": [
-        3.244,
-        0.5917,
+        3.281,
+        0.6016,
         "greater"
       ],
       "craftP": [
-        1.009,
-        0.0149,
+        1.132,
+        0.2213,
         "greater"
       ]
     },
@@ -2980,18 +2980,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7868,
+      "craftEv": 0.7952,
       "craftSpend": 0.3302,
-      "craftNet": 0.4566,
-      "craftRatio": 2.383,
+      "craftNet": 0.465,
+      "craftRatio": 2.408,
       "craftG": [
-        2.383,
-        0.4566,
+        2.408,
+        0.465,
         "greater"
       ],
       "craftP": [
-        0.828,
-        -0.2997,
+        0.913,
+        -0.1515,
         "greater"
       ]
     },
@@ -3105,8 +3105,8 @@
         "greater"
       ],
       "craftP": [
-        6.732,
-        8.8722,
+        7.407,
+        9.9158,
         "greater"
       ]
     },
@@ -3140,8 +3140,8 @@
         "greater"
       ],
       "craftP": [
-        5.745,
-        8.6064,
+        6.321,
+        9.65,
         "greater"
       ]
     },
@@ -3165,18 +3165,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 6.9517,
+      "craftEv": 6.9852,
       "craftSpend": 1.0643,
-      "craftNet": 5.8874,
-      "craftRatio": 6.532,
+      "craftNet": 5.9209,
+      "craftRatio": 6.563,
       "craftG": [
-        6.532,
-        5.8874,
+        6.563,
+        5.9209,
         "greater"
       ],
       "craftP": [
-        5.796,
-        11.8993,
+        6.401,
+        13.4007,
         "greater"
       ]
     },
@@ -3200,18 +3200,18 @@
       "supplyOk": true,
       "craftT": "perfect",
       "craftU": "greater",
-      "craftEv": 14.4466,
+      "craftEv": 15.9604,
       "craftSpend": 5.4813,
-      "craftNet": 8.9653,
-      "craftRatio": 2.636,
+      "craftNet": 10.4791,
+      "craftRatio": 2.912,
       "craftG": [
-        1.72,
-        2.9276,
+        1.73,
+        2.965,
         "greater"
       ],
       "craftP": [
-        2.636,
-        8.9653,
+        2.912,
+        10.4791,
         "greater"
       ]
     },
@@ -3245,8 +3245,8 @@
         "greater"
       ],
       "craftP": [
-        0.105,
-        -1.3846,
+        0.106,
+        -1.3832,
         "greater"
       ]
     },
@@ -3280,8 +3280,8 @@
         "greater"
       ],
       "craftP": [
-        0.089,
-        -1.4093,
+        0.09,
+        -1.4081,
         "greater"
       ]
     },
@@ -3315,8 +3315,8 @@
         "greater"
       ],
       "craftP": [
-        0.086,
-        -1.4757,
+        0.087,
+        -1.4745,
         "greater"
       ]
     },
@@ -3350,8 +3350,8 @@
         "greater"
       ],
       "craftP": [
-        0.082,
-        -1.5422,
+        0.083,
+        -1.541,
         "greater"
       ]
     },
@@ -3375,18 +3375,18 @@
       "supplyOk": false,
       "craftT": "greater",
       "craftU": null,
-      "craftEv": 0.2016,
+      "craftEv": 0.2049,
       "craftSpend": 0.0988,
-      "craftNet": 0.1028,
-      "craftRatio": 2.041,
+      "craftNet": 0.1061,
+      "craftRatio": 2.075,
       "craftG": [
-        2.041,
-        0.1028,
+        2.075,
+        0.1061,
         null
       ],
       "craftP": [
-        0.465,
-        -0.8286,
+        0.476,
+        -0.8103,
         "greater"
       ]
     },
@@ -3420,8 +3420,8 @@
         "greater"
       ],
       "craftP": [
-        0.465,
-        -0.8286,
+        0.476,
+        -0.8103,
         "greater"
       ]
     },
@@ -3455,8 +3455,8 @@
         "greater"
       ],
       "craftP": [
-        0.376,
-        -1.1319,
+        0.385,
+        -1.1156,
         "greater"
       ]
     },
@@ -3490,8 +3490,8 @@
         "greater"
       ],
       "craftP": [
-        0.326,
-        -1.2227,
+        0.332,
+        -1.2113,
         "greater"
       ]
     },
@@ -3630,8 +3630,8 @@
         "greater"
       ],
       "craftP": [
-        0.289,
-        -1.4306,
+        0.309,
+        -1.392,
         "greater"
       ]
     },
@@ -3850,8 +3850,8 @@
         "greater"
       ],
       "craftP": [
-        0.775,
-        -0.4818,
+        0.827,
+        -0.3715,
         "greater"
       ]
     },
@@ -4025,8 +4025,8 @@
         "greater"
       ],
       "craftP": [
-        0.19,
-        -1.2544,
+        0.194,
+        -1.2474,
         "greater"
       ]
     },
@@ -4060,8 +4060,8 @@
         "greater"
       ],
       "craftP": [
-        0.182,
-        -1.3208,
+        0.186,
+        -1.3138,
         "greater"
       ]
     },
@@ -4095,8 +4095,8 @@
         "greater"
       ],
       "craftP": [
-        0.215,
-        -1.2668,
+        0.227,
+        -1.2476,
         "greater"
       ]
     },
@@ -4130,8 +4130,8 @@
         "greater"
       ],
       "craftP": [
-        0.721,
-        -0.4325,
+        0.748,
+        -0.3906,
         "greater"
       ]
     },
@@ -4245,8 +4245,8 @@
         "greater"
       ],
       "craftP": [
-        0.522,
-        -0.7405,
+        0.531,
+        -0.7254,
         "greater"
       ]
     },
@@ -4280,8 +4280,8 @@
         "greater"
       ],
       "craftP": [
-        0.522,
-        -0.7405,
+        0.531,
+        -0.7254,
         "greater"
       ]
     },
@@ -4315,8 +4315,8 @@
         "greater"
       ],
       "craftP": [
-        0.759,
-        -0.3728,
+        0.796,
+        -0.316,
         "greater"
       ]
     },
@@ -4350,8 +4350,8 @@
         "greater"
       ],
       "craftP": [
-        0.927,
-        -0.1558,
+        0.978,
+        -0.0477,
         "greater"
       ]
     },
@@ -4465,8 +4465,8 @@
         "greater"
       ],
       "craftP": [
-        0.136,
-        -1.3377,
+        0.139,
+        -1.3327,
         "greater"
       ]
     },
@@ -4500,8 +4500,8 @@
         "greater"
       ],
       "craftP": [
-        0.136,
-        -1.3377,
+        0.139,
+        -1.3327,
         "greater"
       ]
     },
@@ -4535,8 +4535,8 @@
         "greater"
       ],
       "craftP": [
-        0.204,
-        -1.2326,
+        0.214,
+        -1.2167,
         "greater"
       ]
     },
@@ -4570,8 +4570,8 @@
         "greater"
       ],
       "craftP": [
-        0.184,
-        -1.4801,
+        0.19,
+        -1.4696,
         "greater"
       ]
     },
@@ -4595,18 +4595,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.9402,
+      "craftEv": 1.057,
       "craftSpend": 0.1308,
-      "craftNet": 0.8094,
-      "craftRatio": 7.19,
+      "craftNet": 0.9262,
+      "craftRatio": 8.083,
       "craftG": [
-        7.19,
-        0.8094,
+        8.083,
+        0.9262,
         "greater"
       ],
       "craftP": [
-        0.906,
-        -0.1456,
+        1.142,
+        0.2204,
         "greater"
       ]
     },
@@ -4630,18 +4630,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8261,
+      "craftEv": 0.9149,
       "craftSpend": 0.1308,
-      "craftNet": 0.6953,
-      "craftRatio": 6.317,
+      "craftNet": 0.7841,
+      "craftRatio": 6.996,
       "craftG": [
-        6.317,
-        0.6953,
+        6.996,
+        0.7841,
         "greater"
       ],
       "craftP": [
-        0.818,
-        -0.2819,
+        1.011,
+        0.017,
         "greater"
       ]
     },
@@ -4665,18 +4665,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8261,
+      "craftEv": 0.9149,
       "craftSpend": 0.1972,
-      "craftNet": 0.6289,
-      "craftRatio": 4.188,
+      "craftNet": 0.7177,
+      "craftRatio": 4.639,
       "craftG": [
-        4.188,
-        0.6289,
+        4.639,
+        0.7177,
         "greater"
       ],
       "craftP": [
-        0.784,
-        -0.3483,
+        0.969,
+        -0.0494,
         "greater"
       ]
     },
@@ -4700,18 +4700,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8261,
+      "craftEv": 0.9149,
       "craftSpend": 0.2637,
-      "craftNet": 0.5624,
-      "craftRatio": 3.133,
+      "craftNet": 0.6512,
+      "craftRatio": 3.469,
       "craftG": [
-        3.133,
-        0.5624,
+        3.469,
+        0.6512,
         "greater"
       ],
       "craftP": [
-        0.753,
-        -0.4148,
+        0.931,
+        -0.1159,
         "greater"
       ]
     },
@@ -4965,8 +4965,8 @@
         "greater"
       ],
       "craftP": [
-        0.502,
-        -0.7715,
+        0.513,
+        -0.7532,
         "greater"
       ]
     },
@@ -5000,8 +5000,8 @@
         "greater"
       ],
       "craftP": [
-        0.502,
-        -0.7715,
+        0.513,
+        -0.7532,
         "greater"
       ]
     },
@@ -5035,8 +5035,8 @@
         "greater"
       ],
       "craftP": [
-        0.705,
-        -0.4571,
+        0.744,
+        -0.3956,
         "greater"
       ]
     },
@@ -5070,8 +5070,8 @@
         "greater"
       ],
       "craftP": [
-        0.648,
-        -0.8727,
+        0.686,
+        -0.7787,
         "greater"
       ]
     },
@@ -5393,16 +5393,16 @@
       "p4Chaos": 0.332345,
       "medianChaos": 0.332345,
       "supplyOk": false,
-      "craftT": "greater",
+      "craftT": "normal",
       "craftU": "greater",
-      "craftEv": 0.4518,
-      "craftSpend": 0.1308,
-      "craftNet": 0.321,
-      "craftRatio": 3.455,
+      "craftEv": 0.3079,
+      "craftSpend": 0.1159,
+      "craftNet": 0.192,
+      "craftRatio": 2.657,
       "craftG": [
-        3.455,
-        0.321,
-        "greater"
+        2.56,
+        0.154,
+        null
       ],
       "craftP": [
         0.592,
@@ -5546,7 +5546,7 @@
       ],
       "craftP": [
         0.002,
-        -1.5788,
+        -1.5787,
         null
       ]
     },
@@ -5581,7 +5581,7 @@
       ],
       "craftP": [
         0.002,
-        -1.7118,
+        -1.7117,
         null
       ]
     },
@@ -5615,8 +5615,8 @@
         null
       ],
       "craftP": [
-        0.089,
-        -1.6234,
+        0.094,
+        -1.6139,
         null
       ]
     },
@@ -5650,8 +5650,8 @@
         "greater"
       ],
       "craftP": [
-        0.071,
-        -2.2756,
+        0.075,
+        -2.2652,
         null
       ]
     },
@@ -5785,13 +5785,13 @@
       "craftNet": -0.2123,
       "craftRatio": 0.021,
       "craftG": [
-        0.047,
-        -0.2209,
+        0.048,
+        -0.2206,
         null
       ],
       "craftP": [
-        0.019,
-        -1.6172,
+        0.022,
+        -1.6125,
         null
       ]
     },
@@ -5985,8 +5985,8 @@
         "greater"
       ],
       "craftP": [
-        1.901,
-        1.5137,
+        1.933,
+        1.5685,
         "greater"
       ]
     },
@@ -6020,8 +6020,8 @@
         "greater"
       ],
       "craftP": [
-        2.064,
-        1.6466,
+        2.099,
+        1.7014,
         "greater"
       ]
     },
@@ -6055,8 +6055,8 @@
         "greater"
       ],
       "craftP": [
-        2.616,
-        2.5019,
+        2.73,
+        2.6783,
         "greater"
       ]
     },
@@ -6090,8 +6090,8 @@
         "greater"
       ],
       "craftP": [
-        2.637,
-        2.9681,
+        2.759,
+        3.1903,
         "greater"
       ]
     },
@@ -6115,18 +6115,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8869,
+      "craftEv": 0.8976,
       "craftSpend": 0.1308,
-      "craftNet": 0.7561,
-      "craftRatio": 6.782,
+      "craftNet": 0.7668,
+      "craftRatio": 6.864,
       "craftG": [
-        6.782,
-        0.7561,
+        6.864,
+        0.7668,
         "greater"
       ],
       "craftP": [
-        1.124,
-        0.1919,
+        1.266,
+        0.4121,
         "greater"
       ]
     },
@@ -6150,18 +6150,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8603,
+      "craftEv": 0.8704,
       "craftSpend": 0.1308,
-      "craftNet": 0.7295,
-      "craftRatio": 6.579,
+      "craftNet": 0.7396,
+      "craftRatio": 6.656,
       "craftG": [
-        6.579,
-        0.7295,
+        6.656,
+        0.7396,
         "greater"
       ],
       "craftP": [
-        1.097,
-        0.15,
+        1.23,
+        0.3567,
         "greater"
       ]
     },
@@ -6185,18 +6185,18 @@
       "supplyOk": false,
       "craftT": "greater",
       "craftU": null,
-      "craftEv": 0.48,
+      "craftEv": 0.4831,
       "craftSpend": 0.1652,
-      "craftNet": 0.3148,
-      "craftRatio": 2.905,
+      "craftNet": 0.3179,
+      "craftRatio": 2.924,
       "craftG": [
-        2.905,
-        0.3148,
+        2.924,
+        0.3179,
         null
       ],
       "craftP": [
-        1.05,
-        0.0814,
+        1.178,
+        0.2878,
         "greater"
       ]
     },
@@ -6219,19 +6219,19 @@
       "medianChaos": 1,
       "supplyOk": true,
       "craftT": "greater",
-      "craftU": null,
-      "craftEv": 0.4521,
-      "craftSpend": 0.6305,
-      "craftNet": -0.1784,
-      "craftRatio": 0.717,
+      "craftU": "greater",
+      "craftEv": 0.7952,
+      "craftSpend": 0.6625,
+      "craftNet": 0.1327,
+      "craftRatio": 1.2,
       "craftG": [
-        0.717,
-        -0.1784,
-        null
+        1.2,
+        0.1327,
+        "greater"
       ],
       "craftP": [
-        0.696,
-        -0.632,
+        0.767,
+        -0.4838,
         "greater"
       ]
     },
@@ -6265,8 +6265,8 @@
         "greater"
       ],
       "craftP": [
-        0.066,
-        -1.5079,
+        0.067,
+        -1.5058,
         "greater"
       ]
     },
@@ -6300,8 +6300,8 @@
         "greater"
       ],
       "craftP": [
-        0.069,
-        -1.4415,
+        0.07,
+        -1.4394,
         "greater"
       ]
     },
@@ -6335,8 +6335,8 @@
         "greater"
       ],
       "craftP": [
-        2.19,
-        1.8414,
+        2.258,
+        1.9473,
         "greater"
       ]
     },
@@ -6370,8 +6370,8 @@
         "greater"
       ],
       "craftP": [
-        1.605,
-        1.2978,
+        1.655,
+        1.4066,
         "greater"
       ]
     },
@@ -6695,8 +6695,8 @@
         null
       ],
       "craftP": [
-        0.05,
-        -1.4399,
+        0.053,
+        -1.4354,
         null
       ]
     },
@@ -6730,8 +6730,8 @@
         "greater"
       ],
       "craftP": [
-        0.184,
-        -1.3164,
+        0.194,
+        -1.3007,
         "greater"
       ]
     },
@@ -7080,13 +7080,13 @@
       "craftNet": -0.0789,
       "craftRatio": 0.06,
       "craftG": [
-        0.124,
-        -0.0866,
+        0.129,
+        -0.0861,
         null
       ],
       "craftP": [
-        0.022,
-        -1.4817,
+        0.026,
+        -1.4758,
         null
       ]
     },
@@ -7115,13 +7115,13 @@
       "craftNet": -0.0789,
       "craftRatio": 0.06,
       "craftG": [
-        0.124,
-        -0.0866,
+        0.129,
+        -0.0861,
         null
       ],
       "craftP": [
-        0.022,
-        -1.4817,
+        0.026,
+        -1.4758,
         null
       ]
     },
@@ -7145,18 +7145,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1304,
+      "craftEv": 0.1329,
       "craftSpend": 0.1308,
-      "craftNet": -0.0004,
-      "craftRatio": 0.997,
+      "craftNet": 0.0021,
+      "craftRatio": 1.016,
       "craftG": [
-        0.997,
-        -0.0004,
+        1.016,
+        0.0021,
         "greater"
       ],
       "craftP": [
-        0.159,
-        -1.3012,
+        0.177,
+        -1.2743,
         "greater"
       ]
     },
@@ -7180,18 +7180,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.4335,
+      "craftEv": 0.4633,
       "craftSpend": 0.3966,
-      "craftNet": 0.0369,
-      "craftRatio": 1.093,
+      "craftNet": 0.0667,
+      "craftRatio": 1.168,
       "craftG": [
-        1.093,
-        0.0369,
+        1.168,
+        0.0667,
         "greater"
       ],
       "craftP": [
-        0.465,
-        -0.9697,
+        0.54,
+        -0.8347,
         "greater"
       ]
     },
@@ -7225,8 +7225,8 @@
         "greater"
       ],
       "craftP": [
-        0.927,
-        -0.1131,
+        0.951,
+        -0.0761,
         "greater"
       ]
     },
@@ -7260,8 +7260,8 @@
         "greater"
       ],
       "craftP": [
-        0.889,
-        -0.1795,
+        0.912,
+        -0.1425,
         "greater"
       ]
     },
@@ -7295,8 +7295,8 @@
         "greater"
       ],
       "craftP": [
-        0.548,
-        -1.121,
+        0.561,
+        -1.0883,
         "greater"
       ]
     },
@@ -7330,8 +7330,8 @@
         "greater"
       ],
       "craftP": [
-        0.339,
-        -2.302,
+        0.345,
+        -2.2788,
         "greater"
       ]
     },
@@ -7365,8 +7365,8 @@
         null
       ],
       "craftP": [
-        0.879,
-        -0.2278,
+        0.901,
+        -0.1852,
         "greater"
       ]
     },
@@ -7400,8 +7400,8 @@
         null
       ],
       "craftP": [
-        0.77,
-        -0.4937,
+        0.79,
+        -0.4511,
         "greater"
       ]
     },
@@ -7424,19 +7424,19 @@
       "medianChaos": 17,
       "supplyOk": true,
       "craftT": "greater",
-      "craftU": null,
-      "craftEv": 0.4513,
-      "craftSpend": 1.0323,
-      "craftNet": -0.581,
-      "craftRatio": 0.437,
+      "craftU": "greater",
+      "craftEv": 0.7869,
+      "craftSpend": 1.0643,
+      "craftNet": -0.2774,
+      "craftRatio": 0.739,
       "craftG": [
-        0.437,
-        -0.581,
-        null
+        0.739,
+        -0.2774,
+        "greater"
       ],
       "craftP": [
-        0.631,
-        -0.9148,
+        0.647,
+        -0.877,
         "greater"
       ]
     },
@@ -7470,8 +7470,8 @@
         null
       ],
       "craftP": [
-        0.39,
-        -2.1231,
+        0.398,
+        -2.0964,
         "greater"
       ]
     },
@@ -7655,18 +7655,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2862,
+      "craftEv": 0.3069,
       "craftSpend": 0.1972,
-      "craftNet": 0.089,
-      "craftRatio": 1.451,
+      "craftNet": 0.1097,
+      "craftRatio": 1.556,
       "craftG": [
-        1.451,
-        0.089,
+        1.556,
+        0.1097,
         "greater"
       ],
       "craftP": [
-        0.223,
-        -1.2544,
+        0.26,
+        -1.1948,
         "greater"
       ]
     },
@@ -7690,18 +7690,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2862,
+      "craftEv": 0.3069,
       "craftSpend": 0.1308,
-      "craftNet": 0.1554,
-      "craftRatio": 2.189,
+      "craftNet": 0.1761,
+      "craftRatio": 2.347,
       "craftG": [
-        2.189,
-        0.1554,
+        2.347,
+        0.1761,
         "greater"
       ],
       "craftP": [
-        0.232,
-        -1.188,
+        0.271,
+        -1.1284,
         "greater"
       ]
     },
@@ -7725,18 +7725,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.4951,
+      "craftEv": 0.5133,
       "craftSpend": 0.1308,
-      "craftNet": 0.3643,
-      "craftRatio": 3.786,
+      "craftNet": 0.3825,
+      "craftRatio": 3.925,
       "craftG": [
-        3.786,
-        0.3643,
+        3.925,
+        0.3825,
         "greater"
       ],
       "craftP": [
-        0.539,
-        -0.7131,
+        0.594,
+        -0.6286,
         "greater"
       ]
     },
@@ -7760,18 +7760,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.4947,
+      "craftEv": 0.5128,
       "craftSpend": 0.4631,
-      "craftNet": 0.0316,
-      "craftRatio": 1.068,
+      "craftNet": 0.0497,
+      "craftRatio": 1.107,
       "craftG": [
-        1.068,
-        0.0316,
+        1.107,
+        0.0497,
         "greater"
       ],
       "craftP": [
-        0.443,
-        -1.0467,
+        0.488,
+        -0.9625,
         "greater"
       ]
     },
@@ -7795,18 +7795,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.0711,
+      "craftEv": 0.0784,
       "craftSpend": 0.1972,
-      "craftNet": -0.1261,
-      "craftRatio": 0.36,
+      "craftNet": -0.1188,
+      "craftRatio": 0.397,
       "craftG": [
-        0.36,
-        -0.1261,
+        0.397,
+        -0.1188,
         "greater"
       ],
       "craftP": [
-        0.087,
-        -1.4742,
+        0.107,
+        -1.4409,
         "greater"
       ]
     },
@@ -7830,18 +7830,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.0711,
+      "craftEv": 0.0784,
       "craftSpend": 0.1972,
-      "craftNet": -0.1261,
-      "craftRatio": 0.36,
+      "craftNet": -0.1188,
+      "craftRatio": 0.397,
       "craftG": [
-        0.36,
-        -0.1261,
+        0.397,
+        -0.1188,
         "greater"
       ],
       "craftP": [
-        0.087,
-        -1.4742,
+        0.107,
+        -1.4409,
         "greater"
       ]
     },
@@ -7865,18 +7865,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5675,
+      "craftEv": 0.574,
       "craftSpend": 0.3302,
-      "craftNet": 0.2373,
-      "craftRatio": 1.719,
+      "craftNet": 0.2438,
+      "craftRatio": 1.738,
       "craftG": [
-        1.719,
-        0.2373,
+        1.738,
+        0.2438,
         "greater"
       ],
       "craftP": [
-        0.67,
-        -0.5764,
+        0.746,
+        -0.4439,
         "greater"
       ]
     },
@@ -7900,18 +7900,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8369,
+      "craftEv": 0.8695,
       "craftSpend": 1.0643,
-      "craftNet": -0.2274,
-      "craftRatio": 0.786,
+      "craftNet": -0.1948,
+      "craftRatio": 0.817,
       "craftG": [
-        0.786,
-        -0.2274,
+        0.817,
+        -0.1948,
         "greater"
       ],
       "craftP": [
-        0.687,
-        -0.7767,
+        0.79,
+        -0.5223,
         "greater"
       ]
     },
@@ -7945,8 +7945,8 @@
         "greater"
       ],
       "craftP": [
-        0.145,
-        -1.4378,
+        0.16,
+        -1.4112,
         "greater"
       ]
     },
@@ -7980,8 +7980,8 @@
         "greater"
       ],
       "craftP": [
-        0.157,
-        -1.3049,
+        0.174,
+        -1.2783,
         "greater"
       ]
     },
@@ -8015,8 +8015,8 @@
         "greater"
       ],
       "craftP": [
-        0.15,
-        -1.3713,
+        0.167,
+        -1.3447,
         "greater"
       ]
     },
@@ -8050,8 +8050,8 @@
         "greater"
       ],
       "craftP": [
-        0.134,
-        -1.4556,
+        0.146,
+        -1.4361,
         "greater"
       ]
     },
@@ -8075,18 +8075,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8813,
+      "craftEv": 1.0012,
       "craftSpend": 0.1972,
-      "craftNet": 0.6841,
-      "craftRatio": 4.468,
+      "craftNet": 0.804,
+      "craftRatio": 5.076,
       "craftG": [
-        4.468,
-        0.6841,
+        5.076,
+        0.804,
         "greater"
       ],
       "craftP": [
-        0.845,
-        -0.2507,
+        1.118,
+        0.1912,
         "greater"
       ]
     },
@@ -8110,18 +8110,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.1972,
-      "craftNet": 0.5694,
-      "craftRatio": 3.887,
+      "craftNet": 0.6585,
+      "craftRatio": 4.338,
       "craftG": [
-        3.887,
-        0.5694,
+        4.338,
+        0.6585,
         "greater"
       ],
       "craftP": [
-        0.757,
-        -0.3929,
+        0.975,
+        -0.0402,
         "greater"
       ]
     },
@@ -8145,18 +8145,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.2637,
-      "craftNet": 0.5029,
-      "craftRatio": 2.907,
+      "craftNet": 0.592,
+      "craftRatio": 3.245,
       "craftG": [
-        2.907,
-        0.5029,
+        3.245,
+        0.592,
         "greater"
       ],
       "craftP": [
-        0.727,
-        -0.4594,
+        0.937,
+        -0.1067,
         "greater"
       ]
     },
@@ -8180,18 +8180,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.3966,
-      "craftNet": 0.37,
-      "craftRatio": 1.933,
+      "craftNet": 0.4591,
+      "craftRatio": 2.157,
       "craftG": [
-        1.933,
-        0.37,
+        2.157,
+        0.4591,
         "greater"
       ],
       "craftP": [
-        0.673,
-        -0.5923,
+        0.868,
+        -0.2396,
         "greater"
       ]
     },
@@ -8365,18 +8365,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": null,
-      "craftEv": 0.0334,
+      "craftEv": 0.0346,
       "craftSpend": 0.0988,
-      "craftNet": -0.0654,
-      "craftRatio": 0.338,
+      "craftNet": -0.0642,
+      "craftRatio": 0.35,
       "craftG": [
-        0.338,
-        -0.0654,
+        0.35,
+        -0.0642,
         null
       ],
       "craftP": [
-        0.062,
-        -1.4221,
+        0.072,
+        -1.4059,
         null
       ]
     },
@@ -8400,18 +8400,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2271,
+      "craftEv": 0.2423,
       "craftSpend": 0.5961,
-      "craftNet": -0.369,
-      "craftRatio": 0.381,
+      "craftNet": -0.3538,
+      "craftRatio": 0.407,
       "craftG": [
-        0.381,
-        -0.369,
+        0.407,
+        -0.3538,
         "greater"
       ],
       "craftP": [
-        0.22,
-        -1.571,
+        0.254,
+        -1.5014,
         "greater"
       ]
     },
@@ -8433,20 +8433,20 @@
       "p4Chaos": 0.265876,
       "medianChaos": 0.666173,
       "supplyOk": true,
-      "craftT": "normal",
+      "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.0963,
-      "craftSpend": 0.1159,
-      "craftNet": -0.0196,
-      "craftRatio": 0.831,
+      "craftEv": 0.14,
+      "craftSpend": 0.1308,
+      "craftNet": 0.0092,
+      "craftRatio": 1.071,
       "craftG": [
-        0.788,
-        -0.021,
-        null
+        1.071,
+        0.0092,
+        "greater"
       ],
       "craftP": [
-        0.177,
-        -1.2745,
+        0.181,
+        -1.2675,
         "greater"
       ]
     },
@@ -8480,8 +8480,8 @@
         "greater"
       ],
       "craftP": [
-        0.177,
-        -1.2745,
+        0.181,
+        -1.2675,
         "greater"
       ]
     },
@@ -8515,8 +8515,8 @@
         "greater"
       ],
       "craftP": [
-        0.167,
-        -1.2892,
+        0.171,
+        -1.283,
         "greater"
       ]
     },
@@ -8550,8 +8550,8 @@
         "greater"
       ],
       "craftP": [
-        0.104,
-        -1.9228,
+        0.106,
+        -1.9185,
         "greater"
       ]
     },
@@ -8733,20 +8733,20 @@
       "p4Chaos": 0.199407,
       "medianChaos": 0.765876,
       "supplyOk": true,
-      "craftT": "normal",
+      "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1389,
-      "craftSpend": 0.1823,
-      "craftNet": -0.0434,
-      "craftRatio": 0.762,
+      "craftEv": 0.2001,
+      "craftSpend": 0.1972,
+      "craftNet": 0.0029,
+      "craftRatio": 1.015,
       "craftG": [
-        0.647,
-        -0.0583,
-        null
+        1.015,
+        0.0029,
+        "greater"
       ],
       "craftP": [
-        0.239,
-        -1.2288,
+        0.245,
+        -1.2189,
         "greater"
       ]
     },
@@ -8780,8 +8780,8 @@
         "greater"
       ],
       "craftP": [
-        0.249,
-        -1.1624,
+        0.255,
+        -1.1525,
         "greater"
       ]
     },
@@ -8815,8 +8815,8 @@
         "greater"
       ],
       "craftP": [
-        0.217,
-        -1.3167,
+        0.222,
+        -1.308,
         "greater"
       ]
     },
@@ -8850,8 +8850,8 @@
         "greater"
       ],
       "craftP": [
-        0.161,
-        -1.6338,
+        0.164,
+        -1.6278,
         "greater"
       ]
     },
@@ -8880,14 +8880,14 @@
       "craftNet": -0.0764,
       "craftRatio": 0.089,
       "craftG": [
-        0.185,
-        -0.0805,
+        0.192,
+        -0.0798,
         null
       ],
       "craftP": [
-        0.034,
-        -1.4648,
-        null
+        0.065,
+        -1.4467,
+        "greater"
       ]
     },
     {
@@ -8915,14 +8915,14 @@
       "craftNet": -0.0764,
       "craftRatio": 0.089,
       "craftG": [
-        0.185,
-        -0.0805,
+        0.192,
+        -0.0798,
         null
       ],
       "craftP": [
-        0.034,
-        -1.4648,
-        null
+        0.065,
+        -1.4467,
+        "greater"
       ]
     },
     {
@@ -8945,18 +8945,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1442,
+      "craftEv": 0.1479,
       "craftSpend": 0.2637,
-      "craftNet": -0.1195,
-      "craftRatio": 0.547,
+      "craftNet": -0.1158,
+      "craftRatio": 0.561,
       "craftG": [
-        0.547,
-        -0.1195,
+        0.561,
+        -0.1158,
         "greater"
       ],
       "craftP": [
-        0.162,
-        -1.4077,
+        0.182,
+        -1.3752,
         "greater"
       ]
     },
@@ -8980,18 +8980,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.4497,
+      "craftEv": 0.4716,
       "craftSpend": 0.8619,
-      "craftNet": -0.4122,
-      "craftRatio": 0.522,
+      "craftNet": -0.3903,
+      "craftRatio": 0.547,
       "craftG": [
-        0.522,
-        -0.4122,
+        0.547,
+        -0.3903,
         "greater"
       ],
       "craftP": [
-        0.382,
-        -1.4073,
+        0.434,
+        -1.2902,
         "greater"
       ]
     },
@@ -9175,8 +9175,8 @@
         "greater"
       ],
       "craftP": [
-        0.25,
-        -1.1603,
+        0.271,
+        -1.1289,
         "greater"
       ]
     },
@@ -9210,8 +9210,8 @@
         "greater"
       ],
       "craftP": [
-        0.254,
-        -1.1551,
+        0.272,
+        -1.127,
         "greater"
       ]
     },
@@ -9245,8 +9245,8 @@
         null
       ],
       "craftP": [
-        0.739,
-        -0.4045,
+        0.748,
+        -0.3904,
         "greater"
       ]
     },
@@ -9280,8 +9280,8 @@
         "greater"
       ],
       "craftP": [
-        0.739,
-        -0.4045,
+        0.748,
+        -0.3904,
         "greater"
       ]
     },
@@ -9315,8 +9315,8 @@
         "greater"
       ],
       "craftP": [
-        3.296,
-        4.0112,
+        3.396,
+        4.1862,
         "greater"
       ]
     },
@@ -9350,8 +9350,8 @@
         "greater"
       ],
       "craftP": [
-        2.319,
-        3.2719,
+        2.389,
+        3.4463,
         "greater"
       ]
     },
@@ -9380,14 +9380,14 @@
       "craftNet": -0.0764,
       "craftRatio": 0.089,
       "craftG": [
-        0.185,
-        -0.0805,
+        0.192,
+        -0.0798,
         null
       ],
       "craftP": [
-        0.034,
-        -1.4648,
-        null
+        0.065,
+        -1.4467,
+        "greater"
       ]
     },
     {
@@ -9415,14 +9415,14 @@
       "craftNet": -0.0764,
       "craftRatio": 0.089,
       "craftG": [
-        0.185,
-        -0.0805,
+        0.192,
+        -0.0798,
         null
       ],
       "craftP": [
-        0.034,
-        -1.4648,
-        null
+        0.065,
+        -1.4467,
+        "greater"
       ]
     },
     {
@@ -9445,18 +9445,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1043,
+      "craftEv": 0.108,
       "craftSpend": 0.1308,
-      "craftNet": -0.0265,
-      "craftRatio": 0.798,
+      "craftNet": -0.0228,
+      "craftRatio": 0.826,
       "craftG": [
-        0.798,
-        -0.0265,
+        0.826,
+        -0.0228,
         "greater"
       ],
       "craftP": [
-        0.128,
-        -1.3501,
+        0.145,
+        -1.3237,
         "greater"
       ]
     },
@@ -9480,18 +9480,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2387,
+      "craftEv": 0.2545,
       "craftSpend": 0.729,
-      "craftNet": -0.4903,
-      "craftRatio": 0.327,
+      "craftNet": -0.4745,
+      "craftRatio": 0.349,
       "craftG": [
-        0.327,
-        -0.4903,
+        0.349,
+        -0.4745,
         "greater"
       ],
       "craftP": [
-        0.216,
-        -1.6817,
+        0.25,
+        -1.6088,
         "greater"
       ]
     },
@@ -9685,8 +9685,8 @@
         "greater"
       ],
       "craftP": [
-        0.231,
-        -1.2414,
+        0.237,
+        -1.2324,
         "greater"
       ]
     },
@@ -9720,8 +9720,8 @@
         "greater"
       ],
       "craftP": [
-        0.231,
-        -1.2414,
+        0.237,
+        -1.2324,
         "greater"
       ]
     },
@@ -9755,8 +9755,8 @@
         "greater"
       ],
       "craftP": [
-        0.262,
-        -1.1906,
+        0.277,
+        -1.1666,
         "greater"
       ]
     },
@@ -9790,8 +9790,8 @@
         "greater"
       ],
       "craftP": [
-        0.584,
-        -0.8657,
+        0.605,
+        -0.8204,
         "greater"
       ]
     },
@@ -9895,8 +9895,8 @@
         "greater"
       ],
       "craftP": [
-        0.341,
-        -1.02,
+        0.367,
+        -0.9793,
         "greater"
       ]
     },
@@ -9920,18 +9920,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.4619,
+      "craftEv": 0.4781,
       "craftSpend": 0.1972,
-      "craftNet": 0.2647,
-      "craftRatio": 2.342,
+      "craftNet": 0.2809,
+      "craftRatio": 2.424,
       "craftG": [
-        2.342,
-        0.2647,
+        2.424,
+        0.2809,
         "greater"
       ],
       "craftP": [
-        0.562,
-        -0.7064,
+        0.631,
+        -0.5955,
         "greater"
       ]
     },
@@ -10065,13 +10065,13 @@
       "craftNet": -0.0812,
       "craftRatio": 0.032,
       "craftG": [
-        0.066,
-        -0.0923,
+        0.068,
+        -0.0921,
         null
       ],
       "craftP": [
-        0.012,
-        -1.4968,
+        0.014,
+        -1.4941,
         null
       ]
     },
@@ -10366,12 +10366,12 @@
       "craftRatio": 0.002,
       "craftG": [
         0.005,
-        -2.0229,
+        -2.0223,
         null
       ],
       "craftP": [
-        0.005,
-        -3.4306,
+        0.007,
+        -3.4261,
         null
       ]
     },
@@ -10395,18 +10395,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1652,
+      "craftEv": 0.1771,
       "craftSpend": 0.1308,
-      "craftNet": 0.0344,
-      "craftRatio": 1.263,
+      "craftNet": 0.0463,
+      "craftRatio": 1.354,
       "craftG": [
-        1.263,
-        0.0344,
+        1.354,
+        0.0463,
         "greater"
       ],
       "craftP": [
-        0.18,
-        -1.2696,
+        0.207,
+        -1.2271,
         "greater"
       ]
     },
@@ -10430,18 +10430,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1652,
+      "craftEv": 0.1771,
       "craftSpend": 0.1308,
-      "craftNet": 0.0344,
-      "craftRatio": 1.263,
+      "craftNet": 0.0463,
+      "craftRatio": 1.354,
       "craftG": [
-        1.263,
-        0.0344,
+        1.354,
+        0.0463,
         "greater"
       ],
       "craftP": [
-        0.18,
-        -1.2696,
+        0.207,
+        -1.2271,
         "greater"
       ]
     },
@@ -10465,18 +10465,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1556,
+      "craftEv": 0.1662,
       "craftSpend": 0.1308,
-      "craftNet": 0.0248,
-      "craftRatio": 1.19,
+      "craftNet": 0.0354,
+      "craftRatio": 1.271,
       "craftG": [
-        1.19,
-        0.0248,
+        1.271,
+        0.0354,
         "greater"
       ],
       "craftP": [
-        0.171,
-        -1.2827,
+        0.197,
+        -1.2436,
         "greater"
       ]
     },
@@ -10500,18 +10500,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.4662,
+      "craftEv": 0.4977,
       "craftSpend": 0.3302,
-      "craftNet": 0.136,
-      "craftRatio": 1.412,
+      "craftNet": 0.1675,
+      "craftRatio": 1.507,
       "craftG": [
-        1.412,
-        0.136,
+        1.507,
+        0.1675,
         "greater"
       ],
       "craftP": [
-        0.454,
-        -0.9536,
+        0.521,
+        -0.8369,
         "greater"
       ]
     },
@@ -10620,13 +10620,13 @@
       "craftNet": -0.0768,
       "craftRatio": 0.085,
       "craftG": [
-        0.175,
-        -0.0815,
+        0.182,
+        -0.0808,
         null
       ],
       "craftP": [
-        0.032,
-        -1.4676,
+        0.037,
+        -1.4591,
         null
       ]
     },
@@ -10655,13 +10655,13 @@
       "craftNet": -0.0768,
       "craftRatio": 0.085,
       "craftG": [
-        0.175,
-        -0.0815,
+        0.182,
+        -0.0808,
         null
       ],
       "craftP": [
-        0.032,
-        -1.4676,
+        0.037,
+        -1.4591,
         null
       ]
     },
@@ -10685,18 +10685,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.0762,
+      "craftEv": 0.0779,
       "craftSpend": 0.1308,
-      "craftNet": -0.0546,
-      "craftRatio": 0.583,
+      "craftNet": -0.0529,
+      "craftRatio": 0.596,
       "craftG": [
-        0.583,
-        -0.0546,
+        0.596,
+        -0.0529,
         "greater"
       ],
       "craftP": [
-        0.075,
-        -1.4014,
+        0.088,
+        -1.3817,
         null
       ]
     },
@@ -10720,18 +10720,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.0758,
+      "craftEv": 0.0775,
       "craftSpend": 0.2637,
-      "craftNet": -0.1879,
-      "craftRatio": 0.287,
+      "craftNet": -0.1862,
+      "craftRatio": 0.294,
       "craftG": [
-        0.287,
-        -0.1879,
+        0.294,
+        -0.1862,
         "greater"
       ],
       "craftP": [
-        0.071,
-        -1.532,
+        0.081,
+        -1.5146,
         null
       ]
     },
@@ -10925,8 +10925,8 @@
         "greater"
       ],
       "craftP": [
-        0.399,
-        -0.9694,
+        0.406,
+        -0.9587,
         "greater"
       ]
     },
@@ -10960,8 +10960,8 @@
         "greater"
       ],
       "craftP": [
-        0.417,
-        -0.903,
+        0.424,
+        -0.8923,
         "greater"
       ]
     },
@@ -10995,8 +10995,8 @@
         "greater"
       ],
       "craftP": [
-        2.5,
-        2.421,
+        2.577,
+        2.5458,
         "greater"
       ]
     },
@@ -11030,8 +11030,8 @@
         "greater"
       ],
       "craftP": [
-        2.275,
-        2.7352,
+        2.355,
+        2.9083,
         "greater"
       ]
     },
@@ -11215,8 +11215,8 @@
         null
       ],
       "craftP": [
-        0.039,
-        -1.5847,
+        0.049,
+        -1.5682,
         null
       ]
     },
@@ -11250,8 +11250,8 @@
         null
       ],
       "craftP": [
-        0.023,
-        -2.3938,
+        0.028,
+        -2.3818,
         null
       ]
     },
@@ -11465,13 +11465,13 @@
       "craftNet": -0.3441,
       "craftRatio": 0.016,
       "craftG": [
-        0.036,
-        -0.3514,
+        0.037,
+        -0.351,
         null
       ],
       "craftP": [
-        0.022,
-        -1.7429,
+        0.025,
+        -1.7373,
         null
       ]
     },
@@ -11575,18 +11575,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.9395,
+      "craftEv": 2.2033,
       "craftSpend": 0.1972,
-      "craftNet": 1.7423,
-      "craftRatio": 9.833,
+      "craftNet": 2.0061,
+      "craftRatio": 11.171,
       "craftG": [
-        9.833,
-        1.7423,
+        11.171,
+        2.0061,
         "greater"
       ],
       "craftP": [
-        1.821,
-        1.3256,
+        2.38,
+        2.2273,
         "greater"
       ]
     },
@@ -11610,18 +11610,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.6869,
+      "craftEv": 1.8831,
       "craftSpend": 0.1972,
-      "craftNet": 1.4897,
-      "craftRatio": 8.553,
+      "craftNet": 1.6859,
+      "craftRatio": 9.547,
       "craftG": [
-        8.553,
-        1.4897,
+        9.547,
+        1.6859,
         "greater"
       ],
       "craftP": [
-        1.632,
-        1.0199,
+        2.079,
+        1.742,
         "greater"
       ]
     },
@@ -11645,18 +11645,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.6869,
+      "craftEv": 1.8831,
       "craftSpend": 0.2637,
-      "craftNet": 1.4232,
-      "craftRatio": 6.397,
+      "craftNet": 1.6194,
+      "craftRatio": 7.141,
       "craftG": [
-        6.397,
-        1.4232,
+        7.141,
+        1.6194,
         "greater"
       ],
       "craftP": [
-        1.567,
-        0.9534,
+        1.997,
+        1.6755,
         "greater"
       ]
     },
@@ -11680,18 +11680,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.6869,
+      "craftEv": 1.8831,
       "craftSpend": 0.1972,
-      "craftNet": 1.4897,
-      "craftRatio": 8.553,
+      "craftNet": 1.6859,
+      "craftRatio": 9.547,
       "craftG": [
-        8.553,
-        1.4897,
+        9.547,
+        1.6859,
         "greater"
       ],
       "craftP": [
-        1.632,
-        1.0199,
+        2.079,
+        1.742,
         "greater"
       ]
     },
@@ -11725,8 +11725,8 @@
         "greater"
       ],
       "craftP": [
-        0.244,
-        -1.1706,
+        0.25,
+        -1.1615,
         "greater"
       ]
     },
@@ -11760,8 +11760,8 @@
         "greater"
       ],
       "craftP": [
-        0.244,
-        -1.1706,
+        0.25,
+        -1.1615,
         "greater"
       ]
     },
@@ -11795,8 +11795,8 @@
         "greater"
       ],
       "craftP": [
-        0.266,
-        -1.1368,
+        0.281,
+        -1.113,
         "greater"
       ]
     },
@@ -11830,8 +11830,8 @@
         "greater"
       ],
       "craftP": [
-        0.685,
-        -0.4871,
+        0.711,
+        -0.4476,
         "greater"
       ]
     },
@@ -11935,8 +11935,8 @@
         "greater"
       ],
       "craftP": [
-        0.108,
-        -1.3517,
+        0.127,
+        -1.3234,
         null
       ]
     },
@@ -11960,18 +11960,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1696,
+      "craftEv": 0.1757,
       "craftSpend": 0.5296,
-      "craftNet": -0.36,
-      "craftRatio": 0.32,
+      "craftNet": -0.3539,
+      "craftRatio": 0.332,
       "craftG": [
-        0.32,
-        -0.36,
+        0.332,
+        -0.3539,
         "greater"
       ],
       "craftP": [
-        0.169,
-        -1.6185,
+        0.188,
+        -1.5799,
         "greater"
       ]
     },
@@ -12000,14 +12000,14 @@
       "craftNet": -0.0784,
       "craftRatio": 0.066,
       "craftG": [
-        0.134,
-        -0.0856,
+        0.138,
+        -0.0852,
         null
       ],
       "craftP": [
-        0.025,
-        -1.4776,
-        null
+        0.05,
+        -1.4705,
+        "greater"
       ]
     },
     {
@@ -12035,14 +12035,14 @@
       "craftNet": -0.0784,
       "craftRatio": 0.066,
       "craftG": [
-        0.134,
-        -0.0856,
+        0.138,
+        -0.0852,
         null
       ],
       "craftP": [
-        0.025,
-        -1.4776,
-        null
+        0.05,
+        -1.4705,
+        "greater"
       ]
     },
     {
@@ -12065,18 +12065,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.4031,
+      "craftEv": 0.4079,
       "craftSpend": 0.1308,
-      "craftNet": 0.2723,
-      "craftRatio": 3.083,
+      "craftNet": 0.2771,
+      "craftRatio": 3.119,
       "craftG": [
-        3.083,
-        0.2723,
+        3.119,
+        0.2771,
         "greater"
       ],
       "craftP": [
-        0.528,
-        -0.7304,
+        0.577,
+        -0.6551,
         "greater"
       ]
     },
@@ -12100,18 +12100,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.0894,
+      "craftEv": 1.1481,
       "craftSpend": 0.729,
-      "craftNet": 0.3604,
-      "craftRatio": 1.494,
+      "craftNet": 0.4191,
+      "craftRatio": 1.575,
       "craftG": [
-        1.494,
-        0.3604,
+        1.575,
+        0.4191,
         "greater"
       ],
       "craftP": [
-        0.972,
-        -0.0595,
+        1.117,
+        0.2507,
         "greater"
       ]
     },
@@ -12214,19 +12214,19 @@
       "medianChaos": 4,
       "supplyOk": false,
       "craftT": "greater",
-      "craftU": "greater",
-      "craftEv": 0.1796,
-      "craftSpend": 0.1308,
-      "craftNet": 0.0488,
-      "craftRatio": 1.373,
+      "craftU": null,
+      "craftEv": 0.1025,
+      "craftSpend": 0.0988,
+      "craftNet": 0.0037,
+      "craftRatio": 1.038,
       "craftG": [
-        1.373,
-        0.0488,
-        "greater"
+        1.038,
+        0.0037,
+        null
       ],
       "craftP": [
-        0.232,
-        -1.1882,
+        0.238,
+        -1.1791,
         "greater"
       ]
     },
@@ -12260,8 +12260,8 @@
         "greater"
       ],
       "craftP": [
-        0.232,
-        -1.1882,
+        0.238,
+        -1.1791,
         "greater"
       ]
     },
@@ -12295,8 +12295,8 @@
         "greater"
       ],
       "craftP": [
-        0.203,
-        -1.3398,
+        0.208,
+        -1.3317,
         "greater"
       ]
     },
@@ -12330,8 +12330,8 @@
         "greater"
       ],
       "craftP": [
-        0.119,
-        -2.1829,
+        0.122,
+        -2.1771,
         "greater"
       ]
     },
@@ -12435,18 +12435,18 @@
       "supplyOk": true,
       "craftT": "perfect",
       "craftU": "greater",
-      "craftEv": 5.7445,
+      "craftEv": 6.4717,
       "craftSpend": 5.4694,
-      "craftNet": 0.2751,
-      "craftRatio": 1.05,
+      "craftNet": 1.0023,
+      "craftRatio": 1.183,
       "craftG": [
-        0.723,
-        -1.1237,
+        0.731,
+        -1.0885,
         "greater"
       ],
       "craftP": [
-        1.05,
-        0.2751,
+        1.183,
+        1.0023,
         "greater"
       ]
     },
@@ -12470,18 +12470,18 @@
       "supplyOk": true,
       "craftT": "perfect",
       "craftU": "greater",
-      "craftEv": 5.6062,
+      "craftEv": 6.2886,
       "craftSpend": 5.4694,
-      "craftNet": 0.1368,
-      "craftRatio": 1.025,
+      "craftNet": 0.8192,
+      "craftRatio": 1.15,
       "craftG": [
-        0.701,
-        -1.2116,
+        0.709,
+        -1.1784,
         "greater"
       ],
       "craftP": [
-        1.025,
-        0.1368,
+        1.15,
+        0.8192,
         "greater"
       ]
     },
@@ -12505,18 +12505,18 @@
       "supplyOk": true,
       "craftT": "perfect",
       "craftU": "greater",
-      "craftEv": 5.5991,
+      "craftEv": 6.2804,
       "craftSpend": 5.4813,
-      "craftNet": 0.1178,
-      "craftRatio": 1.021,
+      "craftNet": 0.7991,
+      "craftRatio": 1.146,
       "craftG": [
-        0.695,
-        -1.2398,
+        0.703,
+        -1.207,
         "greater"
       ],
       "craftP": [
-        1.021,
-        0.1178,
+        1.146,
+        0.7991,
         "greater"
       ]
     },
@@ -12540,18 +12540,18 @@
       "supplyOk": true,
       "craftT": "perfect",
       "craftU": "greater",
-      "craftEv": 4.7796,
+      "craftEv": 5.2691,
       "craftSpend": 11.4813,
-      "craftNet": -6.7017,
-      "craftRatio": 0.416,
+      "craftNet": -6.2122,
+      "craftRatio": 0.459,
       "craftG": [
-        0.258,
-        -7.4662,
+        0.261,
+        -7.4385,
         "greater"
       ],
       "craftP": [
-        0.416,
-        -6.7017,
+        0.459,
+        -6.2122,
         "greater"
       ]
     },
@@ -12875,18 +12875,18 @@
       "supplyOk": false,
       "craftT": "greater",
       "craftU": null,
-      "craftEv": 0.5886,
+      "craftEv": 0.6121,
       "craftSpend": 0.0988,
-      "craftNet": 0.4898,
-      "craftRatio": 5.959,
+      "craftNet": 0.5133,
+      "craftRatio": 6.197,
       "craftG": [
-        5.959,
-        0.4898,
+        6.197,
+        0.5133,
         null
       ],
       "craftP": [
-        1.345,
-        0.5345,
+        1.48,
+        0.7431,
         "greater"
       ]
     },
@@ -12920,8 +12920,8 @@
         "greater"
       ],
       "craftP": [
-        1.345,
-        0.5345,
+        1.48,
+        0.7431,
         "greater"
       ]
     },
@@ -12955,8 +12955,8 @@
         "greater"
       ],
       "craftP": [
-        1.742,
-        1.1484,
+        1.913,
+        1.4132,
         "greater"
       ]
     },
@@ -12990,8 +12990,8 @@
         "greater"
       ],
       "craftP": [
-        1.603,
-        1.013,
+        1.76,
+        1.2768,
         "greater"
       ]
     },
@@ -13025,8 +13025,8 @@
         "greater"
       ],
       "craftP": [
-        0.211,
-        -1.221,
+        0.217,
+        -1.2126,
         "greater"
       ]
     },
@@ -13060,8 +13060,8 @@
         "greater"
       ],
       "craftP": [
-        0.202,
-        -1.2874,
+        0.208,
+        -1.279,
         "greater"
       ]
     },
@@ -13095,8 +13095,8 @@
         "greater"
       ],
       "craftP": [
-        0.153,
-        -1.7044,
+        0.157,
+        -1.697,
         "greater"
       ]
     },
@@ -13130,8 +13130,8 @@
         "greater"
       ],
       "craftP": [
-        0.146,
-        -1.5484,
+        0.149,
+        -1.5432,
         "greater"
       ]
     },
@@ -13160,13 +13160,13 @@
       "craftNet": -0.2141,
       "craftRatio": 0.012,
       "craftG": [
-        0.028,
-        -0.2251,
+        0.029,
+        -0.2249,
         null
       ],
       "craftP": [
-        0.012,
-        -1.6296,
+        0.013,
+        -1.6267,
         null
       ]
     },
@@ -13195,13 +13195,13 @@
       "craftNet": -0.1476,
       "craftRatio": 0.018,
       "craftG": [
-        0.04,
-        -0.1586,
+        0.041,
+        -0.1584,
         null
       ],
       "craftP": [
-        0.012,
-        -1.5631,
+        0.014,
+        -1.5602,
         null
       ]
     },
@@ -13231,12 +13231,12 @@
       "craftRatio": 0.012,
       "craftG": [
         0.028,
-        -0.2253,
+        -0.2251,
         null
       ],
       "craftP": [
-        0.011,
-        -1.6298,
+        0.013,
+        -1.627,
         null
       ]
     },
@@ -13266,12 +13266,12 @@
       "craftRatio": 0.012,
       "craftG": [
         0.028,
-        -0.2253,
+        -0.2251,
         null
       ],
       "craftP": [
-        0.011,
-        -1.6299,
+        0.013,
+        -1.6271,
         null
       ]
     },
@@ -13295,18 +13295,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 2.1474,
+      "craftEv": 2.3025,
       "craftSpend": 0.1308,
-      "craftNet": 2.0166,
-      "craftRatio": 16.421,
+      "craftNet": 2.1717,
+      "craftRatio": 17.607,
       "craftG": [
-        16.421,
-        2.0166,
+        17.607,
+        2.1717,
         "greater"
       ],
       "craftP": [
-        1.562,
-        0.87,
+        1.83,
+        1.2845,
         "greater"
       ]
     },
@@ -13330,18 +13330,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 2.1474,
+      "craftEv": 2.3025,
       "craftSpend": 0.3302,
-      "craftNet": 1.8172,
-      "craftRatio": 6.504,
+      "craftNet": 1.9723,
+      "craftRatio": 6.974,
       "craftG": [
-        6.504,
-        1.8172,
+        6.974,
+        1.9723,
         "greater"
       ],
       "craftP": [
-        1.384,
-        0.6706,
+        1.621,
+        1.0851,
         "greater"
       ]
     },
@@ -13365,18 +13365,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 2.8468,
+      "craftEv": 2.9835,
       "craftSpend": 2.0643,
-      "craftNet": 0.7825,
-      "craftRatio": 1.379,
+      "craftNet": 0.9192,
+      "craftRatio": 1.445,
       "craftG": [
-        1.379,
-        0.7825,
+        1.445,
+        0.9192,
         "greater"
       ],
       "craftP": [
-        1.171,
-        0.5957,
+        1.31,
+        1.0798,
         "greater"
       ]
     },
@@ -13399,20 +13399,20 @@
       "medianChaos": 26,
       "supplyOk": true,
       "craftT": "perfect",
-      "craftU": "greater",
-      "craftEv": 5.7854,
-      "craftSpend": 27.4813,
-      "craftNet": -21.6959,
-      "craftRatio": 0.211,
+      "craftU": "perfect",
+      "craftEv": 13.9103,
+      "craftSpend": 32.5758,
+      "craftNet": -18.6655,
+      "craftRatio": 0.427,
       "craftG": [
-        0.148,
-        -22.2119,
-        "greater"
+        0.332,
+        -20.7986,
+        "perfect"
       ],
       "craftP": [
-        0.211,
-        -21.6959,
-        "greater"
+        0.427,
+        -18.6655,
+        "perfect"
       ]
     },
     {
@@ -13433,20 +13433,20 @@
       "p4Chaos": 0.199407,
       "medianChaos": 0.265876,
       "supplyOk": true,
-      "craftT": "normal",
+      "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1034,
-      "craftSpend": 0.1159,
-      "craftNet": -0.0125,
-      "craftRatio": 0.892,
+      "craftEv": 0.1486,
+      "craftSpend": 0.1308,
+      "craftNet": 0.0178,
+      "craftRatio": 1.136,
       "craftG": [
-        0.839,
-        -0.0159,
-        null
+        1.136,
+        0.0178,
+        "greater"
       ],
       "craftP": [
-        0.19,
-        -1.2539,
+        0.195,
+        -1.2465,
         "greater"
       ]
     },
@@ -13480,8 +13480,8 @@
         "greater"
       ],
       "craftP": [
-        0.19,
-        -1.2539,
+        0.195,
+        -1.2465,
         "greater"
       ]
     },
@@ -13515,8 +13515,8 @@
         "greater"
       ],
       "craftP": [
-        0.166,
-        -1.4021,
+        0.17,
+        -1.3956,
         "greater"
       ]
     },
@@ -13550,8 +13550,8 @@
         "greater"
       ],
       "craftP": [
-        0.097,
-        -2.2399,
+        0.099,
+        -2.2353,
         "greater"
       ]
     },
@@ -13585,8 +13585,8 @@
         "greater"
       ],
       "craftP": [
-        1.097,
-        0.1507,
+        1.124,
+        0.1915,
         "greater"
       ]
     },
@@ -13620,9 +13620,9 @@
         "greater"
       ],
       "craftP": [
-        0.972,
-        -0.0487,
-        "greater"
+        1.024,
+        0.1669,
+        "perfect"
       ]
     },
     {
@@ -13655,8 +13655,8 @@
         "greater"
       ],
       "craftP": [
-        0.765,
-        -0.5037,
+        0.812,
+        -0.4029,
         "greater"
       ]
     },
@@ -13690,9 +13690,9 @@
         "greater"
       ],
       "craftP": [
-        1.341,
-        0.844,
-        "greater"
+        1.52,
+        3.9412,
+        "perfect"
       ]
     },
     {
@@ -14045,8 +14045,8 @@
         "greater"
       ],
       "craftP": [
-        0.174,
-        -1.2787,
+        0.178,
+        -1.2722,
         "greater"
       ]
     },
@@ -14080,8 +14080,8 @@
         "greater"
       ],
       "craftP": [
-        0.174,
-        -1.2787,
+        0.178,
+        -1.2722,
         "greater"
       ]
     },
@@ -14115,8 +14115,8 @@
         "greater"
       ],
       "craftP": [
-        0.204,
-        -1.3383,
+        0.215,
+        -1.3199,
         "greater"
       ]
     },
@@ -14150,8 +14150,8 @@
         "greater"
       ],
       "craftP": [
-        0.223,
-        -1.202,
+        0.231,
+        -1.1903,
         "greater"
       ]
     },
@@ -14280,18 +14280,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.193,
+      "craftEv": 0.206,
       "craftSpend": 0.1972,
-      "craftNet": -0.0042,
-      "craftRatio": 0.979,
+      "craftNet": 0.0088,
+      "craftRatio": 1.044,
       "craftG": [
-        0.979,
-        -0.0042,
+        1.044,
+        0.0088,
         "greater"
       ],
       "craftP": [
-        0.221,
-        -1.2574,
+        0.25,
+        -1.2111,
         "greater"
       ]
     },
@@ -14325,8 +14325,8 @@
         "greater"
       ],
       "craftP": [
-        0.168,
-        -1.2872,
+        0.172,
+        -1.2813,
         "greater"
       ]
     },
@@ -14360,8 +14360,8 @@
         "greater"
       ],
       "craftP": [
-        0.144,
-        -1.553,
+        0.147,
+        -1.5471,
         "greater"
       ]
     },
@@ -14395,8 +14395,8 @@
         "greater"
       ],
       "craftP": [
-        0.823,
-        -0.3438,
+        0.86,
+        -0.2728,
         "greater"
       ]
     },
@@ -14430,8 +14430,8 @@
         "greater"
       ],
       "craftP": [
-        0.588,
-        -1.4358,
+        0.616,
+        -1.3371,
         "greater"
       ]
     },
@@ -14455,18 +14455,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7312,
+      "craftEv": 0.784,
       "craftSpend": 0.1308,
-      "craftNet": 0.6004,
-      "craftRatio": 5.592,
+      "craftNet": 0.6532,
+      "craftRatio": 5.995,
       "craftG": [
-        5.592,
-        0.6004,
+        5.995,
+        0.6532,
         "greater"
       ],
       "craftP": [
-        0.658,
-        -0.5301,
+        0.763,
+        -0.3665,
         "greater"
       ]
     },
@@ -14490,18 +14490,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7312,
+      "craftEv": 0.784,
       "craftSpend": 0.1308,
-      "craftNet": 0.6004,
-      "craftRatio": 5.592,
+      "craftNet": 0.6532,
+      "craftRatio": 5.995,
       "craftG": [
-        5.592,
-        0.6004,
+        5.995,
+        0.6532,
         "greater"
       ],
       "craftP": [
-        0.658,
-        -0.5301,
+        0.763,
+        -0.3665,
         "greater"
       ]
     },
@@ -14525,18 +14525,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8387,
+      "craftEv": 0.8853,
       "craftSpend": 0.1308,
-      "craftNet": 0.7079,
-      "craftRatio": 6.414,
+      "craftNet": 0.7545,
+      "craftRatio": 6.77,
       "craftG": [
-        6.414,
-        0.7079,
+        6.77,
+        0.7545,
         "greater"
       ],
       "craftP": [
-        0.835,
-        -0.2556,
+        0.944,
+        -0.0865,
         "greater"
       ]
     },
@@ -14560,18 +14560,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.3813,
+      "craftEv": 1.4645,
       "craftSpend": 0.9949,
-      "craftNet": 0.3864,
-      "craftRatio": 1.388,
+      "craftNet": 0.4696,
+      "craftRatio": 1.472,
       "craftG": [
-        1.388,
-        0.3864,
+        1.472,
+        0.4696,
         "greater"
       ],
       "craftP": [
-        0.918,
-        -0.197,
+        1.045,
+        0.1074,
         "greater"
       ]
     },
@@ -14605,8 +14605,8 @@
         "greater"
       ],
       "craftP": [
-        0.433,
-        -0.8779,
+        0.442,
+        -0.8631,
         "greater"
       ]
     },
@@ -14640,8 +14640,8 @@
         "greater"
       ],
       "craftP": [
-        0.433,
-        -0.8779,
+        0.442,
+        -0.8631,
         "greater"
       ]
     },
@@ -14675,8 +14675,8 @@
         "greater"
       ],
       "craftP": [
-        0.656,
-        -0.6002,
+        0.692,
+        -0.5373,
         "greater"
       ]
     },
@@ -14710,8 +14710,8 @@
         "greater"
       ],
       "craftP": [
-        0.582,
-        -1.0367,
+        0.614,
+        -0.9554,
         "greater"
       ]
     },
@@ -14735,18 +14735,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.3578,
+      "craftEv": 0.3837,
       "craftSpend": 0.1308,
-      "craftNet": 0.227,
-      "craftRatio": 2.736,
+      "craftNet": 0.2529,
+      "craftRatio": 2.934,
       "craftG": [
-        2.736,
-        0.227,
+        2.934,
+        0.2529,
         "greater"
       ],
       "craftP": [
-        0.276,
-        -1.1199,
+        0.323,
+        -1.048,
         "greater"
       ]
     },
@@ -14770,18 +14770,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.3578,
+      "craftEv": 0.3837,
       "craftSpend": 0.1308,
-      "craftNet": 0.227,
-      "craftRatio": 2.736,
+      "craftNet": 0.2529,
+      "craftRatio": 2.934,
       "craftG": [
-        2.736,
-        0.227,
+        2.934,
+        0.2529,
         "greater"
       ],
       "craftP": [
-        0.276,
-        -1.1199,
+        0.323,
+        -1.048,
         "greater"
       ]
     },
@@ -14805,18 +14805,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5624,
+      "craftEv": 0.5852,
       "craftSpend": 0.1308,
-      "craftNet": 0.4316,
-      "craftRatio": 4.301,
+      "craftNet": 0.4544,
+      "craftRatio": 4.475,
       "craftG": [
-        4.301,
-        0.4316,
+        4.475,
+        0.4544,
         "greater"
       ],
       "craftP": [
-        0.58,
-        -0.6503,
+        0.642,
+        -0.5549,
         "greater"
       ]
     },
@@ -14840,18 +14840,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.1054,
+      "craftEv": 1.1649,
       "craftSpend": 0.729,
-      "craftNet": 0.3764,
-      "craftRatio": 1.516,
+      "craftNet": 0.4359,
+      "craftRatio": 1.598,
       "craftG": [
-        1.516,
-        0.3764,
+        1.598,
+        0.4359,
         "greater"
       ],
       "craftP": [
-        0.849,
-        -0.3251,
+        0.956,
+        -0.0941,
         "greater"
       ]
     },
@@ -14960,13 +14960,13 @@
       "craftNet": -0.0814,
       "craftRatio": 0.03,
       "craftG": [
-        0.062,
-        -0.0927,
+        0.064,
+        -0.0925,
         null
       ],
       "craftP": [
-        0.011,
-        -1.4987,
+        0.013,
+        -1.4957,
         null
       ]
     },
@@ -14995,13 +14995,13 @@
       "craftNet": -0.0814,
       "craftRatio": 0.03,
       "craftG": [
-        0.062,
-        -0.0927,
+        0.064,
+        -0.0925,
         null
       ],
       "craftP": [
-        0.011,
-        -1.4987,
+        0.013,
+        -1.4957,
         null
       ]
     },
@@ -15023,20 +15023,20 @@
       "p4Chaos": 0.132938,
       "medianChaos": 0.132938,
       "supplyOk": true,
-      "craftT": "normal",
+      "craftT": "greater",
       "craftU": null,
-      "craftEv": 0.0104,
-      "craftSpend": 0.1503,
-      "craftNet": -0.1399,
-      "craftRatio": 0.069,
+      "craftEv": 0.026,
+      "craftSpend": 0.1652,
+      "craftNet": -0.1392,
+      "craftRatio": 0.157,
       "craftG": [
-        0.152,
-        -0.1401,
+        0.157,
+        -0.1392,
         null
       ],
       "craftP": [
-        0.044,
-        -1.5119,
+        0.052,
+        -1.4998,
         null
       ]
     },
@@ -15060,18 +15060,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1146,
+      "craftEv": 0.1219,
       "craftSpend": 0.729,
-      "craftNet": -0.6144,
-      "craftRatio": 0.157,
+      "craftNet": -0.6071,
+      "craftRatio": 0.167,
       "craftG": [
-        0.157,
-        -0.6144,
+        0.167,
+        -0.6071,
         "greater"
       ],
       "craftP": [
-        0.104,
-        -1.9232,
+        0.12,
+        -1.889,
         "greater"
       ]
     },
@@ -15100,14 +15100,14 @@
       "craftNet": -0.0761,
       "craftRatio": 0.093,
       "craftG": [
-        0.192,
-        -0.0798,
+        0.2,
+        -0.079,
         null
       ],
       "craftP": [
-        0.035,
-        -1.4628,
-        null
+        0.062,
+        -1.4516,
+        "greater"
       ]
     },
     {
@@ -15135,14 +15135,14 @@
       "craftNet": -0.1425,
       "craftRatio": 0.052,
       "craftG": [
-        0.115,
-        -0.1462,
+        0.12,
+        -0.1454,
         null
       ],
       "craftP": [
-        0.033,
-        -1.5292,
-        null
+        0.06,
+        -1.518,
+        "greater"
       ]
     },
     {
@@ -15165,18 +15165,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1244,
+      "craftEv": 0.1274,
       "craftSpend": 0.2637,
-      "craftNet": -0.1393,
-      "craftRatio": 0.472,
+      "craftNet": -0.1363,
+      "craftRatio": 0.483,
       "craftG": [
-        0.472,
-        -0.1393,
+        0.483,
+        -0.1363,
         "greater"
       ],
       "craftP": [
-        0.14,
-        -1.4452,
+        0.156,
+        -1.4179,
         "greater"
       ]
     },
@@ -15200,18 +15200,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1833,
+      "craftEv": 0.1893,
       "craftSpend": 0.729,
-      "craftNet": -0.5457,
-      "craftRatio": 0.251,
+      "craftNet": -0.5397,
+      "craftRatio": 0.26,
       "craftG": [
-        0.251,
-        -0.5457,
+        0.26,
+        -0.5397,
         "greater"
       ],
       "craftP": [
-        0.165,
-        -1.792,
+        0.184,
+        -1.7518,
         "greater"
       ]
     },
@@ -15315,18 +15315,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1447,
+      "craftEv": 0.1567,
       "craftSpend": 0.3302,
-      "craftNet": -0.1855,
-      "craftRatio": 0.438,
+      "craftNet": -0.1735,
+      "craftRatio": 0.475,
       "craftG": [
-        0.438,
-        -0.1855,
+        0.475,
+        -0.1735,
         "greater"
       ],
       "craftP": [
-        0.152,
-        -1.482,
+        0.181,
+        -1.4311,
         "greater"
       ]
     },
@@ -15350,18 +15350,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1447,
+      "craftEv": 0.1567,
       "craftSpend": 0.4631,
-      "craftNet": -0.3184,
-      "craftRatio": 0.312,
+      "craftNet": -0.3064,
+      "craftRatio": 0.338,
       "craftG": [
-        0.312,
-        -0.3184,
+        0.338,
+        -0.3064,
         "greater"
       ],
       "craftP": [
-        0.141,
-        -1.6149,
+        0.168,
+        -1.564,
         "greater"
       ]
     },
@@ -15385,18 +15385,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6088,
+      "craftEv": 0.6231,
       "craftSpend": 0.8619,
-      "craftNet": -0.2531,
-      "craftRatio": 0.706,
+      "craftNet": -0.2388,
+      "craftRatio": 0.723,
       "craftG": [
-        0.706,
-        -0.2531,
+        0.723,
+        -0.2388,
         "greater"
       ],
       "craftP": [
-        0.533,
-        -1.0631,
+        0.591,
+        -0.9331,
         "greater"
       ]
     },
@@ -15420,18 +15420,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.4666,
+      "craftEv": 1.5482,
       "craftSpend": 1.0643,
-      "craftNet": 0.4023,
-      "craftRatio": 1.378,
+      "craftNet": 0.4839,
+      "craftRatio": 1.455,
       "craftG": [
-        1.378,
-        0.4023,
+        1.455,
+        0.4839,
         "greater"
       ],
       "craftP": [
-        1.129,
-        0.3205,
+        1.3,
+        0.7439,
         "greater"
       ]
     },
@@ -15465,8 +15465,8 @@
         "greater"
       ],
       "craftP": [
-        0.294,
-        -1.0926,
+        0.301,
+        -1.0817,
         "greater"
       ]
     },
@@ -15500,8 +15500,8 @@
         "greater"
       ],
       "craftP": [
-        0.282,
-        -1.159,
+        0.289,
+        -1.1481,
         "greater"
       ]
     },
@@ -15535,8 +15535,8 @@
         "greater"
       ],
       "craftP": [
-        0.342,
-        -1.0186,
+        0.361,
+        -0.989,
         "greater"
       ]
     },
@@ -15570,8 +15570,8 @@
         "greater"
       ],
       "craftP": [
-        0.663,
-        -0.5661,
+        0.687,
+        -0.5257,
         "greater"
       ]
     },
@@ -15595,18 +15595,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8167,
+      "craftEv": 0.8265,
       "craftSpend": 0.1308,
-      "craftNet": 0.6859,
-      "craftRatio": 6.245,
+      "craftNet": 0.6957,
+      "craftRatio": 6.32,
       "craftG": [
-        6.245,
-        0.6859,
+        6.32,
+        0.6957,
         "greater"
       ],
       "craftP": [
-        1.035,
-        0.0541,
+        1.166,
+        0.2569,
         "greater"
       ]
     },
@@ -15630,18 +15630,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7922,
+      "craftEv": 0.8014,
       "craftSpend": 0.1308,
-      "craftNet": 0.6614,
-      "craftRatio": 6.058,
+      "craftNet": 0.6706,
+      "craftRatio": 6.128,
       "craftG": [
-        6.058,
-        0.6614,
+        6.128,
+        0.6706,
         "greater"
       ],
       "craftP": [
-        1.01,
-        0.0156,
+        1.133,
+        0.2059,
         "greater"
       ]
     },
@@ -15665,18 +15665,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7877,
+      "craftEv": 0.7968,
       "craftSpend": 0.3302,
-      "craftNet": 0.4575,
-      "craftRatio": 2.386,
+      "craftNet": 0.4666,
+      "craftRatio": 2.413,
       "craftG": [
-        2.386,
-        0.4575,
+        2.413,
+        0.4666,
         "greater"
       ],
       "craftP": [
-        0.894,
-        -0.1858,
+        1.002,
+        0.0042,
         "greater"
       ]
     },
@@ -15700,18 +15700,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7245,
+      "craftEv": 0.7322,
       "craftSpend": 0.3302,
-      "craftNet": 0.3943,
-      "craftRatio": 2.194,
+      "craftNet": 0.402,
+      "craftRatio": 2.218,
       "craftG": [
-        2.194,
-        0.3943,
+        2.218,
+        0.402,
         "greater"
       ],
       "craftP": [
-        0.763,
-        -0.4144,
+        0.841,
+        -0.2778,
         "greater"
       ]
     },
@@ -15746,7 +15746,7 @@
       ],
       "craftP": [
         0.006,
-        -2.2325,
+        -2.2322,
         null
       ]
     },
@@ -15781,7 +15781,7 @@
       ],
       "craftP": [
         0.008,
-        -1.8337,
+        -1.8334,
         null
       ]
     },
@@ -15816,7 +15816,7 @@
       ],
       "craftP": [
         0.008,
-        -1.7015,
+        -1.7007,
         null
       ]
     },
@@ -15851,7 +15851,7 @@
       ],
       "craftP": [
         0.006,
-        -2.4356,
+        -2.4348,
         null
       ]
     },
@@ -16115,18 +16115,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2999,
+      "craftEv": 0.3215,
       "craftSpend": 0.4631,
-      "craftNet": -0.1632,
-      "craftRatio": 0.648,
+      "craftNet": -0.1416,
+      "craftRatio": 0.694,
       "craftG": [
-        0.648,
-        -0.1632,
+        0.694,
+        -0.1416,
         "greater"
       ],
       "craftP": [
-        0.204,
-        -1.4973,
+        0.237,
+        -1.4342,
         "greater"
       ]
     },
@@ -16150,18 +16150,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2999,
+      "craftEv": 0.3215,
       "craftSpend": 0.5296,
-      "craftNet": -0.2297,
-      "craftRatio": 0.566,
+      "craftNet": -0.2081,
+      "craftRatio": 0.607,
       "craftG": [
-        0.566,
-        -0.2297,
+        0.607,
+        -0.2081,
         "greater"
       ],
       "craftP": [
-        0.197,
-        -1.5638,
+        0.229,
+        -1.5007,
         "greater"
       ]
     },
@@ -16185,18 +16185,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5079,
+      "craftEv": 0.527,
       "craftSpend": 0.4631,
-      "craftNet": 0.0448,
-      "craftRatio": 1.097,
+      "craftNet": 0.0639,
+      "craftRatio": 1.138,
       "craftG": [
-        1.097,
-        0.0448,
+        1.138,
+        0.0639,
         "greater"
       ],
       "craftP": [
-        0.456,
-        -1.0236,
+        0.502,
+        -0.9359,
         "greater"
       ]
     },
@@ -16220,18 +16220,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.051,
+      "craftEv": 1.1068,
       "craftSpend": 1.0613,
-      "craftNet": -0.0103,
-      "craftRatio": 0.99,
+      "craftNet": 0.0455,
+      "craftRatio": 1.043,
       "craftG": [
-        0.99,
-        -0.0103,
+        1.043,
+        0.0455,
         "greater"
       ],
       "craftP": [
-        0.718,
-        -0.6982,
+        0.808,
+        -0.4749,
         "greater"
       ]
     },
@@ -16254,19 +16254,19 @@
       "medianChaos": 1,
       "supplyOk": false,
       "craftT": "greater",
-      "craftU": "greater",
-      "craftEv": 1.2389,
-      "craftSpend": 0.5296,
-      "craftNet": 0.7093,
-      "craftRatio": 2.339,
+      "craftU": null,
+      "craftEv": 0.6997,
+      "craftSpend": 0.4976,
+      "craftNet": 0.2021,
+      "craftRatio": 1.406,
       "craftG": [
-        2.339,
-        0.7093,
-        "greater"
+        1.406,
+        0.2021,
+        null
       ],
       "craftP": [
-        1.29,
-        0.5642,
+        1.323,
+        0.6289,
         "greater"
       ]
     },
@@ -16300,8 +16300,8 @@
         "greater"
       ],
       "craftP": [
-        1.555,
-        0.8966,
+        1.595,
+        0.9613,
         "greater"
       ]
     },
@@ -16335,8 +16335,8 @@
         "greater"
       ],
       "craftP": [
-        1.313,
-        0.5669,
+        1.344,
+        0.6242,
         "greater"
       ]
     },
@@ -16370,8 +16370,8 @@
         "greater"
       ],
       "craftP": [
-        0.832,
-        -0.4175,
+        0.848,
+        -0.3769,
         "greater"
       ]
     },
@@ -16395,18 +16395,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.875,
+      "craftEv": 0.8856,
       "craftSpend": 0.1308,
-      "craftNet": 0.7442,
-      "craftRatio": 6.691,
+      "craftNet": 0.7548,
+      "craftRatio": 6.772,
       "craftG": [
-        6.691,
-        0.7442,
+        6.772,
+        0.7548,
         "greater"
       ],
       "craftP": [
-        1.109,
-        0.1685,
+        1.249,
+        0.3858,
         "greater"
       ]
     },
@@ -16430,18 +16430,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8488,
+      "craftEv": 0.8587,
       "craftSpend": 0.1308,
-      "craftNet": 0.718,
-      "craftRatio": 6.491,
+      "craftNet": 0.7279,
+      "craftRatio": 6.567,
       "craftG": [
-        6.491,
-        0.718,
+        6.567,
+        0.7279,
         "greater"
       ],
       "craftP": [
-        1.082,
-        0.1272,
+        1.214,
+        0.3311,
         "greater"
       ]
     },
@@ -16465,18 +16465,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8439,
+      "craftEv": 0.8537,
       "craftSpend": 0.1972,
-      "craftNet": 0.6467,
-      "craftRatio": 4.279,
+      "craftNet": 0.6565,
+      "craftRatio": 4.328,
       "craftG": [
-        4.279,
-        0.6467,
+        4.328,
+        0.6565,
         "greater"
       ],
       "craftP": [
-        1.036,
-        0.0587,
+        1.162,
+        0.2623,
         "greater"
       ]
     },
@@ -16499,19 +16499,19 @@
       "medianChaos": 2,
       "supplyOk": true,
       "craftT": "greater",
-      "craftU": null,
-      "craftEv": 0.446,
-      "craftSpend": 1.0323,
-      "craftNet": -0.5863,
-      "craftRatio": 0.432,
+      "craftU": "greater",
+      "craftEv": 0.7845,
+      "craftSpend": 1.0643,
+      "craftNet": -0.2798,
+      "craftRatio": 0.737,
       "craftG": [
-        0.432,
-        -0.5863,
-        null
+        0.737,
+        -0.2798,
+        "greater"
       ],
       "craftP": [
-        0.576,
-        -1.0533,
+        0.634,
+        -0.907,
         "greater"
       ]
     },
@@ -16615,18 +16615,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1616,
+      "craftEv": 0.1733,
       "craftSpend": 0.1308,
-      "craftNet": 0.0308,
-      "craftRatio": 1.236,
+      "craftNet": 0.0425,
+      "craftRatio": 1.325,
       "craftG": [
-        1.236,
-        0.0308,
+        1.325,
+        0.0425,
         "greater"
       ],
       "craftP": [
-        0.186,
-        -1.2594,
+        0.218,
+        -1.2105,
         "greater"
       ]
     },
@@ -16650,18 +16650,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1616,
+      "craftEv": 0.1733,
       "craftSpend": 0.1308,
-      "craftNet": 0.0308,
-      "craftRatio": 1.236,
+      "craftNet": 0.0425,
+      "craftRatio": 1.325,
       "craftG": [
-        1.236,
-        0.0308,
+        1.325,
+        0.0425,
         "greater"
       ],
       "craftP": [
-        0.186,
-        -1.2594,
+        0.218,
+        -1.2105,
         "greater"
       ]
     },
@@ -16685,18 +16685,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1635,
+      "craftEv": 0.1738,
       "craftSpend": 0.3302,
-      "craftNet": -0.1667,
-      "craftRatio": 0.495,
+      "craftNet": -0.1564,
+      "craftRatio": 0.526,
       "craftG": [
-        0.495,
-        -0.1667,
+        0.526,
+        -0.1564,
         "greater"
       ],
       "craftP": [
-        0.171,
-        -1.4487,
+        0.197,
+        -1.4022,
         "greater"
       ]
     },
@@ -16720,18 +16720,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.3939,
+      "craftEv": 0.4196,
       "craftSpend": 1.0643,
-      "craftNet": -0.6704,
-      "craftRatio": 0.37,
+      "craftNet": -0.6447,
+      "craftRatio": 0.394,
       "craftG": [
-        0.37,
-        -0.6704,
+        0.394,
+        -0.6447,
         "greater"
       ],
       "craftP": [
-        0.295,
-        -1.75,
+        0.332,
+        -1.657,
         "greater"
       ]
     },
@@ -16765,8 +16765,8 @@
         "greater"
       ],
       "craftP": [
-        0.289,
-        -1.195,
+        0.321,
+        -1.1417,
         "greater"
       ]
     },
@@ -16800,8 +16800,8 @@
         "greater"
       ],
       "craftP": [
-        0.314,
-        -1.0621,
+        0.348,
+        -1.0088,
         "greater"
       ]
     },
@@ -16835,8 +16835,8 @@
         "greater"
       ],
       "craftP": [
-        0.301,
-        -1.1285,
+        0.334,
+        -1.0752,
         "greater"
       ]
     },
@@ -16870,8 +16870,8 @@
         "greater"
       ],
       "craftP": [
-        0.291,
-        -1.0975,
+        0.316,
+        -1.0586,
         "greater"
       ]
     },
@@ -16895,18 +16895,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.413,
+      "craftEv": 0.4428,
       "craftSpend": 0.1308,
-      "craftNet": 0.2822,
-      "craftRatio": 3.158,
+      "craftNet": 0.312,
+      "craftRatio": 3.386,
       "craftG": [
-        3.158,
-        0.2822,
+        3.386,
+        0.312,
         "greater"
       ],
       "craftP": [
-        0.353,
-        -1.0022,
+        0.41,
+        -0.9131,
         "greater"
       ]
     },
@@ -16930,18 +16930,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.413,
+      "craftEv": 0.4428,
       "craftSpend": 0.1308,
-      "craftNet": 0.2822,
-      "craftRatio": 3.158,
+      "craftNet": 0.312,
+      "craftRatio": 3.386,
       "craftG": [
-        3.158,
-        0.2822,
+        3.386,
+        0.312,
         "greater"
       ],
       "craftP": [
-        0.353,
-        -1.0022,
+        0.41,
+        -0.9131,
         "greater"
       ]
     },
@@ -16965,18 +16965,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.539,
+      "craftEv": 0.5653,
       "craftSpend": 0.1972,
-      "craftNet": 0.3418,
-      "craftRatio": 2.733,
+      "craftNet": 0.3681,
+      "craftRatio": 2.866,
       "craftG": [
-        2.733,
-        0.3418,
+        2.866,
+        0.3681,
         "greater"
       ],
       "craftP": [
-        0.523,
-        -0.7695,
+        0.586,
+        -0.6684,
         "greater"
       ]
     },
@@ -17000,18 +17000,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.9266,
+      "craftEv": 0.9791,
       "craftSpend": 1.0643,
-      "craftNet": -0.1377,
-      "craftRatio": 0.871,
+      "craftNet": -0.0852,
+      "craftRatio": 0.92,
       "craftG": [
-        0.871,
-        -0.1377,
+        0.92,
+        -0.0852,
         "greater"
       ],
       "craftP": [
-        0.606,
-        -0.9774,
+        0.686,
+        -0.7797,
         "greater"
       ]
     },
@@ -17205,8 +17205,8 @@
         null
       ],
       "craftP": [
-        0.208,
-        -1.6751,
+        0.212,
+        -1.6655,
         null
       ]
     },
@@ -17240,8 +17240,8 @@
         "greater"
       ],
       "craftP": [
-        0.266,
-        -1.2098,
+        0.272,
+        -1.2002,
         null
       ]
     },
@@ -17275,8 +17275,8 @@
         "greater"
       ],
       "craftP": [
-        4.078,
-        5.5821,
+        4.197,
+        5.7988,
         "greater"
       ]
     },
@@ -17310,8 +17310,8 @@
         "greater"
       ],
       "craftP": [
-        3.064,
-        5.1202,
+        3.155,
+        5.3483,
         "greater"
       ]
     },
@@ -17335,18 +17335,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8784,
+      "craftEv": 0.889,
       "craftSpend": 0.1308,
-      "craftNet": 0.7476,
-      "craftRatio": 6.717,
+      "craftNet": 0.7582,
+      "craftRatio": 6.798,
       "craftG": [
-        6.717,
-        0.7476,
+        6.798,
+        0.7582,
         "greater"
       ],
       "craftP": [
-        1.113,
-        0.1751,
+        1.254,
+        0.3932,
         "greater"
       ]
     },
@@ -17370,18 +17370,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.852,
+      "craftEv": 0.862,
       "craftSpend": 0.1308,
-      "craftNet": 0.7212,
-      "craftRatio": 6.515,
+      "craftNet": 0.7312,
+      "craftRatio": 6.592,
       "craftG": [
-        6.515,
-        0.7212,
+        6.592,
+        0.7312,
         "greater"
       ],
       "craftP": [
-        1.086,
-        0.1337,
+        1.219,
+        0.3383,
         "greater"
       ]
     },
@@ -17405,18 +17405,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8472,
+      "craftEv": 0.857,
       "craftSpend": 0.1972,
-      "craftNet": 0.65,
-      "craftRatio": 4.295,
+      "craftNet": 0.6598,
+      "craftRatio": 4.345,
       "craftG": [
-        4.295,
-        0.65,
+        4.345,
+        0.6598,
         "greater"
       ],
       "craftP": [
-        1.04,
-        0.0651,
+        1.167,
+        0.2695,
         "greater"
       ]
     },
@@ -17440,18 +17440,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7792,
+      "craftEv": 0.7875,
       "craftSpend": 1.0643,
-      "craftNet": -0.2851,
-      "craftRatio": 0.732,
+      "craftNet": -0.2768,
+      "craftRatio": 0.74,
       "craftG": [
-        0.732,
-        -0.2851,
+        0.74,
+        -0.2768,
         "greater"
       ],
       "craftP": [
-        0.578,
-        -1.0478,
+        0.637,
+        -0.901,
         "greater"
       ]
     },
@@ -17555,8 +17555,8 @@
         "greater"
       ],
       "craftP": [
-        1.111,
-        0.1859,
+        1.22,
+        0.3692,
         "greater"
       ]
     },
@@ -17590,8 +17590,8 @@
         "greater"
       ],
       "craftP": [
-        1.028,
-        0.0513,
+        1.129,
+        0.2339,
         "greater"
       ]
     },
@@ -17730,8 +17730,8 @@
         "greater"
       ],
       "craftP": [
-        0.142,
-        -2.0126,
+        0.151,
+        -1.9905,
         "greater"
       ]
     },
@@ -17940,18 +17940,18 @@
       "supplyOk": false,
       "craftT": "greater",
       "craftU": null,
-      "craftEv": 0.1307,
+      "craftEv": 0.1399,
       "craftSpend": 1.0323,
-      "craftNet": -0.9016,
-      "craftRatio": 0.127,
+      "craftNet": -0.8924,
+      "craftRatio": 0.136,
       "craftG": [
-        0.127,
-        -0.9016,
+        0.136,
+        -0.8924,
         null
       ],
       "craftP": [
-        0.143,
-        -2.1275,
+        0.162,
+        -2.0794,
         "greater"
       ]
     },
@@ -17985,8 +17985,8 @@
         "greater"
       ],
       "craftP": [
-        0.216,
-        -1.2129,
+        0.218,
+        -1.2108,
         "greater"
       ]
     },
@@ -18020,8 +18020,8 @@
         "greater"
       ],
       "craftP": [
-        0.216,
-        -1.2129,
+        0.218,
+        -1.2108,
         "greater"
       ]
     },
@@ -18055,8 +18055,8 @@
         "greater"
       ],
       "craftP": [
-        2.542,
-        2.4888,
+        2.616,
+        2.6081,
         "greater"
       ]
     },
@@ -18090,8 +18090,8 @@
         "greater"
       ],
       "craftP": [
-        2.468,
-        2.5643,
+        2.543,
+        2.6953,
         "greater"
       ]
     },
@@ -18195,18 +18195,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.0724,
+      "craftEv": 0.0784,
       "craftSpend": 0.1308,
-      "craftNet": -0.0584,
-      "craftRatio": 0.554,
+      "craftNet": -0.0524,
+      "craftRatio": 0.6,
       "craftG": [
-        0.554,
-        -0.0584,
+        0.6,
+        -0.0524,
         "greater"
       ],
       "craftP": [
-        0.086,
-        -1.4152,
+        0.102,
+        -1.3898,
         "greater"
       ]
     },
@@ -18230,18 +18230,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.0724,
+      "craftEv": 0.0784,
       "craftSpend": 0.1308,
-      "craftNet": -0.0584,
-      "craftRatio": 0.554,
+      "craftNet": -0.0524,
+      "craftRatio": 0.6,
       "craftG": [
-        0.554,
-        -0.0584,
+        0.6,
+        -0.0524,
         "greater"
       ],
       "craftP": [
-        0.086,
-        -1.4152,
+        0.102,
+        -1.3898,
         "greater"
       ]
     },
@@ -18265,18 +18265,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.3415,
+      "craftEv": 0.3482,
       "craftSpend": 1.0643,
-      "craftNet": -0.7228,
-      "craftRatio": 0.321,
+      "craftNet": -0.7161,
+      "craftRatio": 0.327,
       "craftG": [
-        0.321,
-        -0.7228,
+        0.327,
+        -0.7161,
         "greater"
       ],
       "craftP": [
-        0.276,
-        -1.7958,
+        0.304,
+        -1.7259,
         "greater"
       ]
     },
@@ -18300,18 +18300,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6158,
+      "craftEv": 0.644,
       "craftSpend": 0.729,
-      "craftNet": -0.1132,
-      "craftRatio": 0.845,
+      "craftNet": -0.085,
+      "craftRatio": 0.883,
       "craftG": [
-        0.845,
-        -0.1132,
+        0.883,
+        -0.085,
         "greater"
       ],
       "craftP": [
-        0.556,
-        -0.9537,
+        0.632,
+        -0.7902,
         "greater"
       ]
     },
@@ -18345,8 +18345,8 @@
         null
       ],
       "craftP": [
-        1.937,
-        1.3882,
+        1.987,
+        1.4621,
         "greater"
       ]
     },
@@ -18380,8 +18380,8 @@
         "greater"
       ],
       "craftP": [
-        1.642,
-        1.1223,
+        1.685,
+        1.1962,
         "greater"
       ]
     },
@@ -18415,8 +18415,8 @@
         "greater"
       ],
       "craftP": [
-        1.351,
-        0.7074,
+        1.384,
+        0.773,
         "greater"
       ]
     },
@@ -18450,8 +18450,8 @@
         "greater"
       ],
       "craftP": [
-        1.099,
-        0.2126,
+        1.121,
+        0.259,
         "greater"
       ]
     },
@@ -18485,8 +18485,8 @@
         "greater"
       ],
       "craftP": [
-        1.75,
-        1.3111,
+        1.79,
+        1.3801,
         "greater"
       ]
     },
@@ -18520,8 +18520,8 @@
         "greater"
       ],
       "craftP": [
-        1.425,
-        0.9123,
+        1.457,
+        0.9813,
         "greater"
       ]
     },
@@ -18555,8 +18555,8 @@
         "greater"
       ],
       "craftP": [
-        1.277,
-        0.6496,
+        1.349,
+        0.8195,
         "greater"
       ]
     },
@@ -18590,8 +18590,8 @@
         "greater"
       ],
       "craftP": [
-        0.858,
-        -0.4935,
+        0.907,
+        -0.3244,
         "greater"
       ]
     },
@@ -18625,8 +18625,8 @@
         "greater"
       ],
       "craftP": [
-        0.178,
-        -1.2729,
+        0.181,
+        -1.2683,
         "greater"
       ]
     },
@@ -18660,8 +18660,8 @@
         "greater"
       ],
       "craftP": [
-        0.17,
-        -1.3393,
+        0.173,
+        -1.3347,
         "greater"
       ]
     },
@@ -18695,8 +18695,8 @@
         "greater"
       ],
       "craftP": [
-        2.054,
-        1.7709,
+        2.117,
+        1.8771,
         "greater"
       ]
     },
@@ -18730,8 +18730,8 @@
         "greater"
       ],
       "craftP": [
-        1.904,
-        1.9399,
+        1.97,
+        2.0823,
         "greater"
       ]
     },
@@ -18835,8 +18835,8 @@
         null
       ],
       "craftP": [
-        0.102,
-        -1.3608,
+        0.108,
+        -1.3515,
         null
       ]
     },
@@ -18870,8 +18870,8 @@
         "greater"
       ],
       "craftP": [
-        0.138,
-        -1.334,
+        0.143,
+        -1.3257,
         "greater"
       ]
     },
@@ -18895,18 +18895,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2357,
+      "craftEv": 0.2527,
       "craftSpend": 0.1308,
-      "craftNet": 0.1049,
-      "craftRatio": 1.802,
+      "craftNet": 0.1219,
+      "craftRatio": 1.932,
       "craftG": [
-        1.802,
-        0.1049,
+        1.932,
+        0.1219,
         "greater"
       ],
       "craftP": [
-        0.256,
-        -1.1509,
+        0.296,
+        -1.0902,
         "greater"
       ]
     },
@@ -18930,18 +18930,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2357,
+      "craftEv": 0.2527,
       "craftSpend": 0.1308,
-      "craftNet": 0.1049,
-      "craftRatio": 1.802,
+      "craftNet": 0.1219,
+      "craftRatio": 1.932,
       "craftG": [
-        1.802,
-        0.1049,
+        1.932,
+        0.1219,
         "greater"
       ],
       "craftP": [
-        0.256,
-        -1.1509,
+        0.296,
+        -1.0902,
         "greater"
       ]
     },
@@ -18965,18 +18965,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5985,
+      "craftEv": 0.6135,
       "craftSpend": 0.1308,
-      "craftNet": 0.4677,
-      "craftRatio": 4.577,
+      "craftNet": 0.4827,
+      "craftRatio": 4.691,
       "craftG": [
-        4.577,
-        0.4677,
+        4.691,
+        0.4827,
         "greater"
       ],
       "craftP": [
-        0.779,
-        -0.3422,
+        0.848,
+        -0.2353,
         "greater"
       ]
     },
@@ -19000,18 +19000,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5981,
+      "craftEv": 0.6131,
       "craftSpend": 0.729,
-      "craftNet": -0.1309,
-      "craftRatio": 0.82,
+      "craftNet": -0.1159,
+      "craftRatio": 0.841,
       "craftG": [
-        0.82,
-        -0.1309,
+        0.841,
+        -0.1159,
         "greater"
       ],
       "craftP": [
-        0.561,
-        -0.9419,
+        0.611,
+        -0.8354,
         "greater"
       ]
     },
@@ -19150,8 +19150,8 @@
         "greater"
       ],
       "craftP": [
-        1.014,
-        0.028,
+        1.081,
+        0.1633,
         "greater"
       ]
     },
@@ -19186,7 +19186,7 @@
       ],
       "craftP": [
         0.012,
-        -1.4978,
+        -1.4974,
         null
       ]
     },
@@ -19221,7 +19221,7 @@
       ],
       "craftP": [
         0.01,
-        -1.8301,
+        -1.8297,
         null
       ]
     },
@@ -19256,7 +19256,7 @@
       ],
       "craftP": [
         0.007,
-        -2.4322,
+        -2.4312,
         null
       ]
     },
@@ -19291,7 +19291,7 @@
       ],
       "craftP": [
         0.007,
-        -2.4322,
+        -2.4313,
         null
       ]
     },
@@ -19485,8 +19485,8 @@
         "greater"
       ],
       "craftP": [
-        0.366,
-        -0.9819,
+        0.374,
+        -0.9683,
         "greater"
       ]
     },
@@ -19520,8 +19520,8 @@
         "greater"
       ],
       "craftP": [
-        0.366,
-        -0.9819,
+        0.374,
+        -0.9683,
         "greater"
       ]
     },
@@ -19555,8 +19555,8 @@
         "greater"
       ],
       "craftP": [
-        0.397,
-        -1.0936,
+        0.418,
+        -1.0547,
         "greater"
       ]
     },
@@ -19590,8 +19590,8 @@
         "greater"
       ],
       "craftP": [
-        0.75,
-        -0.6188,
+        0.778,
+        -0.5499,
         "greater"
       ]
     },
@@ -19765,8 +19765,8 @@
         "greater"
       ],
       "craftP": [
-        0.142,
-        -1.3273,
+        0.146,
+        -1.3218,
         "greater"
       ]
     },
@@ -19800,8 +19800,8 @@
         "greater"
       ],
       "craftP": [
-        0.142,
-        -1.3273,
+        0.146,
+        -1.3218,
         "greater"
       ]
     },
@@ -19835,8 +19835,8 @@
         "greater"
       ],
       "craftP": [
-        0.135,
-        -1.3389,
+        0.138,
+        -1.3339,
         "greater"
       ]
     },
@@ -19870,8 +19870,8 @@
         "greater"
       ],
       "craftP": [
-        0.072,
-        -1.9618,
+        0.075,
+        -1.9553,
         null
       ]
     },
@@ -19905,8 +19905,8 @@
         "greater"
       ],
       "craftP": [
-        0.157,
-        -1.3049,
+        0.174,
+        -1.2783,
         "greater"
       ]
     },
@@ -19940,8 +19940,8 @@
         "greater"
       ],
       "craftP": [
-        0.157,
-        -1.3049,
+        0.174,
+        -1.2783,
         "greater"
       ]
     },
@@ -19975,8 +19975,8 @@
         "greater"
       ],
       "craftP": [
-        0.15,
-        -1.3713,
+        0.167,
+        -1.3447,
         "greater"
       ]
     },
@@ -20010,8 +20010,8 @@
         "greater"
       ],
       "craftP": [
-        0.129,
-        -1.5221,
+        0.14,
+        -1.5026,
         "greater"
       ]
     },
@@ -20290,8 +20290,8 @@
         "greater"
       ],
       "craftP": [
-        0.953,
-        -0.083,
+        1.016,
+        0.0273,
         "greater"
       ]
     },
@@ -20325,8 +20325,8 @@
         "greater"
       ],
       "craftP": [
-        0.479,
-        -0.9441,
+        0.49,
+        -0.9241,
         "greater"
       ]
     },
@@ -20360,8 +20360,8 @@
         "greater"
       ],
       "craftP": [
-        0.479,
-        -0.9441,
+        0.49,
+        -0.9241,
         "greater"
       ]
     },
@@ -20395,8 +20395,8 @@
         "greater"
       ],
       "craftP": [
-        0.661,
-        -0.5929,
+        0.696,
+        -0.5317,
         "greater"
       ]
     },
@@ -20430,9 +20430,9 @@
         "greater"
       ],
       "craftP": [
-        0.738,
-        -0.9105,
-        "greater"
+        0.924,
+        -0.6497,
+        "perfect"
       ]
     },
     {
@@ -20455,18 +20455,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2325,
+      "craftEv": 0.2493,
       "craftSpend": 0.1308,
-      "craftNet": 0.1017,
-      "craftRatio": 1.778,
+      "craftNet": 0.1185,
+      "craftRatio": 1.906,
       "craftG": [
-        1.778,
-        0.1017,
+        1.906,
+        0.1185,
         "greater"
       ],
       "craftP": [
-        0.214,
-        -1.2173,
+        0.248,
+        -1.1645,
         "greater"
       ]
     },
@@ -20490,18 +20490,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2325,
+      "craftEv": 0.2493,
       "craftSpend": 0.1308,
-      "craftNet": 0.1017,
-      "craftRatio": 1.778,
+      "craftNet": 0.1185,
+      "craftRatio": 1.906,
       "craftG": [
-        1.778,
-        0.1017,
+        1.906,
+        0.1185,
         "greater"
       ],
       "craftP": [
-        0.214,
-        -1.2173,
+        0.248,
+        -1.1645,
         "greater"
       ]
     },
@@ -20525,18 +20525,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.3693,
+      "craftEv": 0.3841,
       "craftSpend": 0.1972,
-      "craftNet": 0.1721,
-      "craftRatio": 1.872,
+      "craftNet": 0.1869,
+      "craftRatio": 1.947,
       "craftG": [
-        1.872,
-        0.1721,
+        1.947,
+        0.1869,
         "greater"
       ],
       "craftP": [
-        0.398,
-        -0.9712,
+        0.441,
+        -0.9027,
         "greater"
       ]
     },
@@ -20560,18 +20560,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6406,
+      "craftEv": 0.6738,
       "craftSpend": 1.0613,
-      "craftNet": -0.4207,
-      "craftRatio": 0.604,
+      "craftNet": -0.3875,
+      "craftRatio": 0.635,
       "craftG": [
-        0.604,
-        -0.4207,
+        0.635,
+        -0.3875,
         "greater"
       ],
       "craftP": [
-        0.446,
-        -1.374,
+        0.5,
+        -1.2379,
         "greater"
       ]
     },
@@ -20605,8 +20605,8 @@
         "greater"
       ],
       "craftP": [
-        1.622,
-        0.963,
+        1.664,
+        1.0277,
         "greater"
       ]
     },
@@ -20640,8 +20640,8 @@
         "greater"
       ],
       "craftP": [
-        1.555,
-        0.8966,
+        1.595,
+        0.9613,
         "greater"
       ]
     },
@@ -20675,8 +20675,8 @@
         "greater"
       ],
       "craftP": [
-        1.223,
-        0.4339,
+        1.252,
+        0.4912,
         "greater"
       ]
     },
@@ -20710,8 +20710,8 @@
         "greater"
       ],
       "craftP": [
-        0.992,
-        -0.0157,
+        1.012,
+        0.0249,
         "greater"
       ]
     },
@@ -20815,18 +20815,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7344,
+      "craftEv": 0.8344,
       "craftSpend": 0.1972,
-      "craftNet": 0.5372,
-      "craftRatio": 3.723,
+      "craftNet": 0.6372,
+      "craftRatio": 4.23,
       "craftG": [
-        3.723,
-        0.5372,
+        4.23,
+        0.6372,
         "greater"
       ],
       "craftP": [
-        0.69,
-        -0.501,
+        0.901,
+        -0.1595,
         "greater"
       ]
     },
@@ -20850,18 +20850,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6388,
+      "craftEv": 0.7131,
       "craftSpend": 0.1972,
-      "craftNet": 0.4416,
-      "craftRatio": 3.239,
+      "craftNet": 0.5159,
+      "craftRatio": 3.615,
       "craftG": [
-        3.239,
-        0.4416,
+        3.615,
+        0.5159,
         "greater"
       ],
       "craftP": [
-        0.618,
-        -0.6167,
+        0.787,
+        -0.3433,
         "greater"
       ]
     },
@@ -20885,18 +20885,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6388,
+      "craftEv": 0.7131,
       "craftSpend": 0.1972,
-      "craftNet": 0.4416,
-      "craftRatio": 3.239,
+      "craftNet": 0.5159,
+      "craftRatio": 3.615,
       "craftG": [
-        3.239,
-        0.4416,
+        3.615,
+        0.5159,
         "greater"
       ],
       "craftP": [
-        0.618,
-        -0.6167,
+        0.787,
+        -0.3433,
         "greater"
       ]
     },
@@ -20920,18 +20920,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6388,
+      "craftEv": 0.7131,
       "craftSpend": 0.2637,
-      "craftNet": 0.3751,
-      "craftRatio": 2.422,
+      "craftNet": 0.4494,
+      "craftRatio": 2.704,
       "craftG": [
-        2.422,
-        0.3751,
+        2.704,
+        0.4494,
         "greater"
       ],
       "craftP": [
-        0.594,
-        -0.6832,
+        0.756,
+        -0.4098,
         "greater"
       ]
     },
@@ -20965,8 +20965,8 @@
         "greater"
       ],
       "craftP": [
-        0.349,
-        -1.007,
+        0.357,
+        -0.9947,
         "greater"
       ]
     },
@@ -21000,8 +21000,8 @@
         "greater"
       ],
       "craftP": [
-        0.349,
-        -1.007,
+        0.357,
+        -0.9947,
         "greater"
       ]
     },
@@ -21035,8 +21035,8 @@
         "greater"
       ],
       "craftP": [
-        0.45,
-        -0.9972,
+        0.474,
+        -0.9538,
         "greater"
       ]
     },
@@ -21070,8 +21070,8 @@
         "greater"
       ],
       "craftP": [
-        0.598,
-        -0.9975,
+        0.632,
+        -0.9121,
         "greater"
       ]
     },
@@ -21185,8 +21185,8 @@
         "greater"
       ],
       "craftP": [
-        0.149,
-        -1.3178,
+        0.152,
+        -1.3122,
         "greater"
       ]
     },
@@ -21220,8 +21220,8 @@
         "greater"
       ],
       "craftP": [
-        0.142,
-        -1.3842,
+        0.146,
+        -1.3786,
         "greater"
       ]
     },
@@ -21255,8 +21255,8 @@
         "greater"
       ],
       "craftP": [
-        0.299,
-        -3.1413,
+        0.313,
+        -3.0799,
         "greater"
       ]
     },
@@ -21290,8 +21290,8 @@
         "greater"
       ],
       "craftP": [
-        0.179,
-        -6.1435,
+        0.187,
+        -6.0824,
         "greater"
       ]
     },
@@ -21485,8 +21485,8 @@
         "greater"
       ],
       "craftP": [
-        1.063,
-        0.097,
+        1.089,
+        0.137,
         "greater"
       ]
     },
@@ -21520,8 +21520,8 @@
         "greater"
       ],
       "craftP": [
-        1.063,
-        0.097,
+        1.089,
+        0.137,
         "greater"
       ]
     },
@@ -21555,8 +21555,8 @@
         "greater"
       ],
       "craftP": [
-        0.99,
-        -0.0183,
+        1.049,
+        0.0863,
         "greater"
       ]
     },
@@ -21590,9 +21590,9 @@
         "greater"
       ],
       "craftP": [
-        1.235,
-        0.5825,
-        "greater"
+        1.348,
+        2.635,
+        "perfect"
       ]
     },
     {
@@ -21625,8 +21625,8 @@
         null
       ],
       "craftP": [
-        0.26,
-        -1.0959,
+        0.267,
+        -1.086,
         "greater"
       ]
     },
@@ -21660,8 +21660,8 @@
         "greater"
       ],
       "craftP": [
-        0.249,
-        -1.1624,
+        0.255,
+        -1.1525,
         "greater"
       ]
     },
@@ -21695,8 +21695,8 @@
         "greater"
       ],
       "craftP": [
-        0.208,
-        -1.3832,
+        0.213,
+        -1.3745,
         "greater"
       ]
     },
@@ -21730,8 +21730,8 @@
         "greater"
       ],
       "craftP": [
-        0.179,
-        -1.4344,
+        0.182,
+        -1.4284,
         "greater"
       ]
     },
@@ -21760,13 +21760,13 @@
       "craftNet": -0.083,
       "craftRatio": 0.011,
       "craftG": [
-        0.022,
-        -0.0966,
+        0.023,
+        -0.0965,
         null
       ],
       "craftP": [
-        0.004,
-        -1.5094,
+        0.005,
+        -1.5084,
         null
       ]
     },
@@ -21795,13 +21795,13 @@
       "craftNet": -0.1494,
       "craftRatio": 0.006,
       "craftG": [
-        0.013,
-        -0.163,
+        0.014,
+        -0.1629,
         null
       ],
       "craftP": [
-        0.004,
-        -1.5758,
+        0.005,
+        -1.5748,
         null
       ]
     },
@@ -21825,18 +21825,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.2905,
+      "craftEv": 1.2913,
       "craftSpend": 0.1308,
-      "craftNet": 1.1597,
-      "craftRatio": 9.869,
+      "craftNet": 1.1605,
+      "craftRatio": 9.875,
       "craftG": [
-        9.869,
-        1.1597,
+        9.875,
+        1.1605,
         "greater"
       ],
       "craftP": [
-        1.717,
-        1.1091,
+        1.85,
+        1.3156,
         "greater"
       ]
     },
@@ -21858,20 +21858,20 @@
       "p4Chaos": 2,
       "medianChaos": 2,
       "supplyOk": false,
-      "craftT": "greater",
+      "craftT": "perfect",
       "craftU": "greater",
-      "craftEv": 1.2905,
-      "craftSpend": 1.0643,
-      "craftNet": 0.2262,
-      "craftRatio": 1.213,
+      "craftEv": 2.8606,
+      "craftSpend": 2.4813,
+      "craftNet": 0.3793,
+      "craftRatio": 1.153,
       "craftG": [
-        1.213,
-        0.2262,
-        "greater"
+        0.791,
+        -0.2159,
+        null
       ],
       "craftP": [
-        1.07,
-        0.1735,
+        1.153,
+        0.3793,
         "greater"
       ]
     },
@@ -22055,18 +22055,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8813,
+      "craftEv": 1.0012,
       "craftSpend": 0.1308,
-      "craftNet": 0.7505,
-      "craftRatio": 6.739,
+      "craftNet": 0.8704,
+      "craftRatio": 7.656,
       "craftG": [
-        6.739,
-        0.7505,
+        7.656,
+        0.8704,
         "greater"
       ],
       "craftP": [
-        0.863,
-        -0.2119,
+        1.128,
+        0.1978,
         "greater"
       ]
     },
@@ -22090,18 +22090,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.1972,
-      "craftNet": 0.5694,
-      "craftRatio": 3.887,
+      "craftNet": 0.6585,
+      "craftRatio": 4.338,
       "craftG": [
-        3.887,
-        0.5694,
+        4.338,
+        0.6585,
         "greater"
       ],
       "craftP": [
-        0.742,
-        -0.4172,
+        0.945,
+        -0.0891,
         "greater"
       ]
     },
@@ -22125,18 +22125,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.1308,
-      "craftNet": 0.6358,
-      "craftRatio": 5.862,
+      "craftNet": 0.7249,
+      "craftRatio": 6.544,
       "craftG": [
-        5.862,
-        0.6358,
+        6.544,
+        0.7249,
         "greater"
       ],
       "craftP": [
-        0.773,
-        -0.3508,
+        0.985,
+        -0.0227,
         "greater"
       ]
     },
@@ -22160,18 +22160,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.2637,
-      "craftNet": 0.5029,
-      "craftRatio": 2.907,
+      "craftNet": 0.592,
+      "craftRatio": 3.245,
       "craftG": [
-        2.907,
-        0.5029,
+        3.245,
+        0.592,
         "greater"
       ],
       "craftP": [
-        0.712,
-        -0.4837,
+        0.907,
+        -0.1556,
         "greater"
       ]
     },
@@ -22205,8 +22205,8 @@
         "greater"
       ],
       "craftP": [
-        0.157,
-        -1.3049,
+        0.174,
+        -1.2783,
         "greater"
       ]
     },
@@ -22240,8 +22240,8 @@
         "greater"
       ],
       "craftP": [
-        0.15,
-        -1.3713,
+        0.167,
+        -1.3447,
         "greater"
       ]
     },
@@ -22275,8 +22275,8 @@
         "greater"
       ],
       "craftP": [
-        0.139,
-        -1.5043,
+        0.154,
+        -1.4777,
         "greater"
       ]
     },
@@ -22310,8 +22310,8 @@
         "greater"
       ],
       "craftP": [
-        0.134,
-        -1.4556,
+        0.146,
+        -1.4361,
         "greater"
       ]
     },
@@ -22450,9 +22450,9 @@
         "greater"
       ],
       "craftP": [
-        0.968,
-        -0.0781,
-        "greater"
+        1.023,
+        0.1755,
+        "perfect"
       ]
     },
     {
@@ -22550,13 +22550,13 @@
       "craftNet": -0.3477,
       "craftRatio": 0.006,
       "craftG": [
-        0.012,
-        -0.3603,
+        0.013,
+        -0.36,
         null
       ],
       "craftP": [
-        0.005,
-        -1.7725,
+        0.006,
+        -1.7701,
         null
       ]
     },
@@ -22579,19 +22579,19 @@
       "medianChaos": 11,
       "supplyOk": false,
       "craftT": "greater",
-      "craftU": "greater",
-      "craftEv": 0.2962,
-      "craftSpend": 5.0643,
-      "craftNet": -4.7681,
-      "craftRatio": 0.058,
+      "craftU": null,
+      "craftEv": 0.1792,
+      "craftSpend": 5.0323,
+      "craftNet": -4.8531,
+      "craftRatio": 0.036,
       "craftG": [
-        0.058,
-        -4.7681,
-        "greater"
+        0.036,
+        -4.8531,
+        null
       ],
       "craftP": [
-        0.07,
-        -6.0281,
+        0.079,
+        -5.9663,
         "greater"
       ]
     },
@@ -22615,18 +22615,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7344,
+      "craftEv": 0.8344,
       "craftSpend": 0.1972,
-      "craftNet": 0.5372,
-      "craftRatio": 3.723,
+      "craftNet": 0.6372,
+      "craftRatio": 4.23,
       "craftG": [
-        3.723,
-        0.5372,
+        4.23,
+        0.6372,
         "greater"
       ],
       "craftP": [
-        0.704,
-        -0.478,
+        0.932,
+        -0.1097,
         "greater"
       ]
     },
@@ -22650,18 +22650,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6388,
+      "craftEv": 0.7131,
       "craftSpend": 0.1308,
-      "craftNet": 0.508,
-      "craftRatio": 4.885,
+      "craftNet": 0.5823,
+      "craftRatio": 5.453,
       "craftG": [
-        4.885,
-        0.508,
+        5.453,
+        0.5823,
         "greater"
       ],
       "craftP": [
-        0.658,
-        -0.53,
+        0.847,
+        -0.2361,
         "greater"
       ]
     },
@@ -22685,18 +22685,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6388,
+      "craftEv": 0.7131,
       "craftSpend": 0.1972,
-      "craftNet": 0.4416,
-      "craftRatio": 3.239,
+      "craftNet": 0.5159,
+      "craftRatio": 3.615,
       "craftG": [
-        3.239,
-        0.4416,
+        3.615,
+        0.5159,
         "greater"
       ],
       "craftP": [
-        0.631,
-        -0.5964,
+        0.813,
+        -0.3025,
         "greater"
       ]
     },
@@ -22720,18 +22720,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6388,
+      "craftEv": 0.7131,
       "craftSpend": 0.1972,
-      "craftNet": 0.4416,
-      "craftRatio": 3.239,
+      "craftNet": 0.5159,
+      "craftRatio": 3.615,
       "craftG": [
-        3.239,
-        0.4416,
+        3.615,
+        0.5159,
         "greater"
       ],
       "craftP": [
-        0.631,
-        -0.5964,
+        0.813,
+        -0.3025,
         "greater"
       ]
     },
@@ -22950,8 +22950,8 @@
         "greater"
       ],
       "craftP": [
-        1.378,
-        0.5598,
+        1.469,
+        0.6951,
         "greater"
       ]
     },
@@ -22975,18 +22975,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.3304,
+      "craftEv": 0.3542,
       "craftSpend": 0.1308,
-      "craftNet": 0.1996,
-      "craftRatio": 2.527,
+      "craftNet": 0.2234,
+      "craftRatio": 2.709,
       "craftG": [
-        2.527,
-        0.1996,
+        2.709,
+        0.2234,
         "greater"
       ],
       "craftP": [
-        0.263,
-        -1.1413,
+        0.306,
+        -1.0735,
         "greater"
       ]
     },
@@ -23010,18 +23010,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.3304,
+      "craftEv": 0.3542,
       "craftSpend": 0.1308,
-      "craftNet": 0.1996,
-      "craftRatio": 2.527,
+      "craftNet": 0.2234,
+      "craftRatio": 2.709,
       "craftG": [
-        2.527,
-        0.1996,
+        2.709,
+        0.2234,
         "greater"
       ],
       "craftP": [
-        0.263,
-        -1.1413,
+        0.306,
+        -1.0735,
         "greater"
       ]
     },
@@ -23045,18 +23045,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5366,
+      "craftEv": 0.5576,
       "craftSpend": 0.1972,
-      "craftNet": 0.3394,
-      "craftRatio": 2.721,
+      "craftNet": 0.3604,
+      "craftRatio": 2.827,
       "craftG": [
-        2.721,
-        0.3394,
+        2.827,
+        0.3604,
         "greater"
       ],
       "craftP": [
-        0.544,
-        -0.7361,
+        0.601,
+        -0.6443,
         "greater"
       ]
     },
@@ -23080,18 +23080,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.9242,
+      "craftEv": 0.9715,
       "craftSpend": 0.3966,
-      "craftNet": 0.5276,
-      "craftRatio": 2.33,
+      "craftNet": 0.5749,
+      "craftRatio": 2.449,
       "craftG": [
-        2.33,
-        0.5276,
+        2.449,
+        0.5749,
         "greater"
       ],
       "craftP": [
-        0.847,
-        -0.2766,
+        0.951,
+        -0.0881,
         "greater"
       ]
     },
@@ -23115,18 +23115,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.4689,
+      "craftEv": 1.6687,
       "craftSpend": 0.1972,
-      "craftNet": 1.2717,
-      "craftRatio": 7.447,
+      "craftNet": 1.4715,
+      "craftRatio": 8.46,
       "craftG": [
-        7.447,
-        1.2717,
+        8.46,
+        1.4715,
         "greater"
       ],
       "craftP": [
-        1.393,
-        0.6346,
+        1.832,
+        1.3431,
         "greater"
       ]
     },
@@ -23150,18 +23150,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.2776,
+      "craftEv": 1.4262,
       "craftSpend": 0.2637,
-      "craftNet": 1.0139,
-      "craftRatio": 4.845,
+      "craftNet": 1.1625,
+      "craftRatio": 5.408,
       "craftG": [
-        4.845,
-        1.0139,
+        5.408,
+        1.1625,
         "greater"
       ],
       "craftP": [
-        1.199,
-        0.334,
+        1.536,
+        0.9005,
         "greater"
       ]
     },
@@ -23185,18 +23185,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.2776,
+      "craftEv": 1.4262,
       "craftSpend": 0.2637,
-      "craftNet": 1.0139,
-      "craftRatio": 4.845,
+      "craftNet": 1.1625,
+      "craftRatio": 5.408,
       "craftG": [
-        4.845,
-        1.0139,
+        5.408,
+        1.1625,
         "greater"
       ],
       "craftP": [
-        1.199,
-        0.334,
+        1.536,
+        0.9005,
         "greater"
       ]
     },
@@ -23220,18 +23220,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.2776,
+      "craftEv": 1.4262,
       "craftSpend": 0.5961,
-      "craftNet": 0.6815,
-      "craftRatio": 2.143,
+      "craftNet": 0.8301,
+      "craftRatio": 2.393,
       "craftG": [
-        2.143,
-        0.6815,
+        2.393,
+        0.8301,
         "greater"
       ],
       "craftP": [
-        1.001,
-        0.0016,
+        1.282,
+        0.5681,
         "greater"
       ]
     },
@@ -23345,8 +23345,8 @@
         "greater"
       ],
       "craftP": [
-        0.533,
-        -0.7534,
+        0.544,
+        -0.7353,
         "greater"
       ]
     },
@@ -23380,8 +23380,8 @@
         "greater"
       ],
       "craftP": [
-        0.533,
-        -0.7534,
+        0.544,
+        -0.7353,
         "greater"
       ]
     },
@@ -23415,8 +23415,8 @@
         "greater"
       ],
       "craftP": [
-        0.808,
-        -0.3362,
+        0.846,
+        -0.2687,
         "greater"
       ]
     },
@@ -23450,8 +23450,8 @@
         "greater"
       ],
       "craftP": [
-        0.879,
-        -0.2767,
+        0.924,
+        -0.1721,
         "greater"
       ]
     },
@@ -23475,18 +23475,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6776,
+      "craftEv": 0.7618,
       "craftSpend": 0.1308,
-      "craftNet": 0.5468,
-      "craftRatio": 5.182,
+      "craftNet": 0.631,
+      "craftRatio": 5.826,
       "craftG": [
-        5.182,
-        0.5468,
+        5.826,
+        0.631,
         "greater"
       ],
       "craftP": [
-        0.653,
-        -0.5372,
+        0.823,
+        -0.2735,
         "greater"
       ]
     },
@@ -23510,18 +23510,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5954,
+      "craftEv": 0.6594,
       "craftSpend": 0.1972,
-      "craftNet": 0.3982,
-      "craftRatio": 3.019,
+      "craftNet": 0.4622,
+      "craftRatio": 3.343,
       "craftG": [
-        3.019,
-        0.3982,
+        3.343,
+        0.4622,
         "greater"
       ],
       "craftP": [
-        0.565,
-        -0.7018,
+        0.699,
+        -0.4865,
         "greater"
       ]
     },
@@ -23545,18 +23545,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5954,
+      "craftEv": 0.6594,
       "craftSpend": 0.1972,
-      "craftNet": 0.3982,
-      "craftRatio": 3.019,
+      "craftNet": 0.4622,
+      "craftRatio": 3.343,
       "craftG": [
-        3.019,
-        0.3982,
+        3.343,
+        0.4622,
         "greater"
       ],
       "craftP": [
-        0.565,
-        -0.7018,
+        0.699,
+        -0.4865,
         "greater"
       ]
     },
@@ -23580,18 +23580,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5954,
+      "craftEv": 0.6594,
       "craftSpend": 0.1972,
-      "craftNet": 0.3982,
-      "craftRatio": 3.019,
+      "craftNet": 0.4622,
+      "craftRatio": 3.343,
       "craftG": [
-        3.019,
-        0.3982,
+        3.343,
+        0.4622,
         "greater"
       ],
       "craftP": [
-        0.565,
-        -0.7018,
+        0.699,
+        -0.4865,
         "greater"
       ]
     },
@@ -23690,13 +23690,13 @@
       "craftNet": -0.1412,
       "craftRatio": 0.061,
       "craftG": [
-        0.131,
-        -0.1436,
+        0.134,
+        -0.143,
         null
       ],
       "craftP": [
-        0.04,
-        -1.5191,
+        0.046,
+        -1.5098,
         null
       ]
     },
@@ -23725,13 +23725,13 @@
       "craftNet": -0.0748,
       "craftRatio": 0.109,
       "craftG": [
-        0.219,
-        -0.0772,
+        0.225,
+        -0.0766,
         null
       ],
       "craftP": [
-        0.041,
-        -1.4528,
+        0.048,
+        -1.4436,
         null
       ]
     },
@@ -23920,13 +23920,13 @@
       "craftNet": -0.0816,
       "craftRatio": 0.027,
       "craftG": [
-        0.056,
-        -0.0933,
+        0.057,
+        -0.0932,
         null
       ],
       "craftP": [
-        0.01,
-        -1.4998,
+        0.012,
+        -1.4974,
         null
       ]
     },
@@ -23955,13 +23955,13 @@
       "craftNet": -0.0816,
       "craftRatio": 0.027,
       "craftG": [
-        0.056,
-        -0.0933,
+        0.057,
+        -0.0932,
         null
       ],
       "craftP": [
-        0.01,
-        -1.4998,
+        0.012,
+        -1.4974,
         null
       ]
     },
@@ -23985,18 +23985,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.441,
+      "craftEv": 0.4421,
       "craftSpend": 0.1308,
-      "craftNet": 0.3102,
-      "craftRatio": 3.372,
+      "craftNet": 0.3113,
+      "craftRatio": 3.381,
       "craftG": [
-        3.372,
-        0.3102,
+        3.381,
+        0.3113,
         "greater"
       ],
       "craftP": [
-        0.585,
-        -0.6422,
+        0.632,
+        -0.5697,
         "greater"
       ]
     },
@@ -24020,18 +24020,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.6464,
+      "craftEv": 0.6636,
       "craftSpend": 0.1308,
-      "craftNet": 0.5156,
-      "craftRatio": 4.943,
+      "craftNet": 0.5328,
+      "craftRatio": 5.075,
       "craftG": [
-        4.943,
-        0.5156,
+        5.075,
+        0.5328,
         "greater"
       ],
       "craftP": [
-        0.83,
-        -0.2633,
+        0.922,
+        -0.1208,
         "greater"
       ]
     },
@@ -24140,13 +24140,13 @@
       "craftNet": -0.0802,
       "craftRatio": 0.044,
       "craftG": [
-        0.089,
-        -0.09,
+        0.091,
+        -0.0898,
         null
       ],
       "craftP": [
-        0.017,
-        -1.4903,
+        0.019,
+        -1.4864,
         null
       ]
     },
@@ -24175,13 +24175,13 @@
       "craftNet": -0.0802,
       "craftRatio": 0.044,
       "craftG": [
-        0.089,
-        -0.09,
+        0.091,
+        -0.0898,
         null
       ],
       "craftP": [
-        0.017,
-        -1.4903,
+        0.019,
+        -1.4864,
         null
       ]
     },
@@ -24205,18 +24205,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.3009,
+      "craftEv": 0.3044,
       "craftSpend": 0.3966,
-      "craftNet": -0.0957,
-      "craftRatio": 0.759,
+      "craftNet": -0.0922,
+      "craftRatio": 0.767,
       "craftG": [
-        0.759,
-        -0.0957,
+        0.767,
+        -0.0922,
         "greater"
       ],
       "craftP": [
-        0.337,
-        -1.2031,
+        0.367,
+        -1.1472,
         "greater"
       ]
     },
@@ -24240,18 +24240,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.5066,
+      "craftEv": 0.5262,
       "craftSpend": 0.4631,
-      "craftNet": 0.0435,
-      "craftRatio": 1.094,
+      "craftNet": 0.0631,
+      "craftRatio": 1.136,
       "craftG": [
-        1.094,
-        0.0435,
+        1.136,
+        0.0631,
         "greater"
       ],
       "craftP": [
-        0.527,
-        -0.8899,
+        0.594,
+        -0.7637,
         "greater"
       ]
     },
@@ -24390,8 +24390,8 @@
         "greater"
       ],
       "craftP": [
-        0.359,
-        -2.2332,
+        0.382,
+        -2.1505,
         "greater"
       ]
     },
@@ -24505,8 +24505,8 @@
         null
       ],
       "craftP": [
-        0.251,
-        -1.1088,
+        0.258,
+        -1.0993,
         "greater"
       ]
     },
@@ -24540,8 +24540,8 @@
         "greater"
       ],
       "craftP": [
-        0.222,
-        -1.3082,
+        0.227,
+        -1.2987,
         "greater"
       ]
     },
@@ -24575,8 +24575,8 @@
         "greater"
       ],
       "craftP": [
-        0.21,
-        -1.3282,
+        0.215,
+        -1.3199,
         "greater"
       ]
     },
@@ -24610,8 +24610,8 @@
         "greater"
       ],
       "craftP": [
-        0.168,
-        -1.5094,
+        0.171,
+        -1.5036,
         "greater"
       ]
     },
@@ -24750,8 +24750,8 @@
         "greater"
       ],
       "craftP": [
-        0.312,
-        -5.1337,
+        0.333,
+        -4.9793,
         "greater"
       ]
     },
@@ -25000,13 +25000,13 @@
       "craftNet": -0.0824,
       "craftRatio": 0.018,
       "craftG": [
-        0.037,
-        -0.0951,
+        0.038,
+        -0.095,
         null
       ],
       "craftP": [
-        0.007,
-        -1.5055,
+        0.008,
+        -1.5037,
         null
       ]
     },
@@ -25035,13 +25035,13 @@
       "craftNet": -0.0824,
       "craftRatio": 0.018,
       "craftG": [
-        0.037,
-        -0.0951,
+        0.038,
+        -0.095,
         null
       ],
       "craftP": [
-        0.007,
-        -1.5055,
+        0.008,
+        -1.5037,
         null
       ]
     },
@@ -25065,19 +25065,19 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.113,
+      "craftEv": 0.1137,
       "craftSpend": 0.1308,
-      "craftNet": -0.0178,
-      "craftRatio": 0.864,
+      "craftNet": -0.0171,
+      "craftRatio": 0.869,
       "craftG": [
-        0.864,
-        -0.0178,
+        0.869,
+        -0.0171,
         "greater"
       ],
       "craftP": [
-        0.138,
-        -1.3345,
-        "greater"
+        0.137,
+        -1.3079,
+        null
       ]
     },
     {
@@ -25100,18 +25100,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2136,
+      "craftEv": 0.2234,
       "craftSpend": 0.2637,
-      "craftNet": -0.0501,
-      "craftRatio": 0.81,
+      "craftNet": -0.0403,
+      "craftRatio": 0.847,
       "craftG": [
-        0.81,
-        -0.0501,
+        0.847,
+        -0.0403,
         "greater"
       ],
       "craftP": [
-        0.246,
-        -1.2668,
+        0.279,
+        -1.2126,
         "greater"
       ]
     },
@@ -25134,19 +25134,19 @@
       "medianChaos": 1.5,
       "supplyOk": true,
       "craftT": "greater",
-      "craftU": null,
-      "craftEv": 0.0822,
-      "craftSpend": 0.0988,
-      "craftNet": -0.0166,
-      "craftRatio": 0.832,
+      "craftU": "greater",
+      "craftEv": 0.1464,
+      "craftSpend": 0.1308,
+      "craftNet": 0.0156,
+      "craftRatio": 1.12,
       "craftG": [
-        0.832,
-        -0.0166,
-        null
+        1.12,
+        0.0156,
+        "greater"
       ],
       "craftP": [
-        0.189,
-        -1.2546,
+        0.194,
+        -1.2472,
         "greater"
       ]
     },
@@ -25180,8 +25180,8 @@
         "greater"
       ],
       "craftP": [
-        0.182,
-        -1.321,
+        0.186,
+        -1.3136,
         "greater"
       ]
     },
@@ -25215,8 +25215,8 @@
         "greater"
       ],
       "craftP": [
-        0.165,
-        -1.4028,
+        0.169,
+        -1.3962,
         "greater"
       ]
     },
@@ -25250,8 +25250,8 @@
         "greater"
       ],
       "craftP": [
-        0.116,
-        -1.8386,
+        0.118,
+        -1.8339,
         "greater"
       ]
     },
@@ -25355,18 +25355,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2597,
+      "craftEv": 0.2606,
       "craftSpend": 0.1308,
-      "craftNet": 0.1289,
-      "craftRatio": 1.986,
+      "craftNet": 0.1298,
+      "craftRatio": 1.993,
       "craftG": [
-        1.986,
-        0.1289,
+        1.993,
+        0.1298,
         "greater"
       ],
       "craftP": [
-        0.347,
-        -1.0104,
+        0.384,
+        -0.9542,
         "greater"
       ]
     },
@@ -25390,18 +25390,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2597,
+      "craftEv": 0.2606,
       "craftSpend": 0.2637,
-      "craftNet": -0.004,
-      "craftRatio": 0.985,
+      "craftNet": -0.0031,
+      "craftRatio": 0.988,
       "craftG": [
-        0.985,
-        -0.004,
+        0.988,
+        -0.0031,
         "greater"
       ],
       "craftP": [
-        0.32,
-        -1.1433,
+        0.353,
+        -1.0871,
         "greater"
       ]
     },
@@ -25425,18 +25425,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.387,
+      "craftEv": 1.4002,
       "craftSpend": 0.1972,
-      "craftNet": 1.1898,
-      "craftRatio": 7.032,
+      "craftNet": 1.203,
+      "craftRatio": 7.099,
       "craftG": [
-        7.032,
-        1.1898,
+        7.099,
+        1.203,
         "greater"
       ],
       "craftP": [
-        1.773,
-        1.2482,
+        1.969,
+        1.5646,
         "greater"
       ]
     },
@@ -25460,18 +25460,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.5546,
+      "craftEv": 1.5841,
       "craftSpend": 1.0643,
-      "craftNet": 0.4903,
-      "craftRatio": 1.461,
+      "craftNet": 0.5198,
+      "craftRatio": 1.488,
       "craftG": [
-        1.461,
-        0.4903,
+        1.488,
+        0.5198,
         "greater"
       ],
       "craftP": [
-        1.286,
-        0.7107,
+        1.444,
+        1.1018,
         "greater"
       ]
     },
@@ -25505,8 +25505,8 @@
         null
       ],
       "craftP": [
-        0.084,
-        -1.3281,
+        0.088,
+        -1.322,
         null
       ]
     },
@@ -25540,8 +25540,8 @@
         "greater"
       ],
       "craftP": [
-        0.08,
-        -1.3946,
+        0.084,
+        -1.3885,
         null
       ]
     },
@@ -25575,8 +25575,8 @@
         null
       ],
       "craftP": [
-        0.076,
-        -1.4002,
+        0.08,
+        -1.3946,
         null
       ]
     },
@@ -25610,8 +25610,8 @@
         null
       ],
       "craftP": [
-        0.043,
-        -2.2784,
+        0.044,
+        -2.2741,
         null
       ]
     },
@@ -25715,8 +25715,8 @@
         "greater"
       ],
       "craftP": [
-        0.402,
-        -0.9256,
+        0.441,
+        -0.8645,
         "greater"
       ]
     },
@@ -25740,18 +25740,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.3337,
+      "craftEv": 0.337,
       "craftSpend": 0.2637,
-      "craftNet": 0.07,
-      "craftRatio": 1.265,
+      "craftNet": 0.0733,
+      "craftRatio": 1.278,
       "craftG": [
-        1.265,
-        0.07,
+        1.278,
+        0.0733,
         "greater"
       ],
       "craftP": [
-        0.41,
-        -0.9923,
+        0.455,
+        -0.9162,
         "greater"
       ]
     },
@@ -25935,18 +25935,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.8711,
+      "craftEv": 1.8936,
       "craftSpend": 0.1972,
-      "craftNet": 1.6739,
-      "craftRatio": 9.487,
+      "craftNet": 1.6964,
+      "craftRatio": 9.601,
       "craftG": [
-        9.487,
-        1.6739,
+        9.601,
+        1.6964,
         "greater"
       ],
       "craftP": [
-        2.274,
-        2.0558,
+        2.561,
+        2.5204,
         "greater"
       ]
     },
@@ -25970,18 +25970,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.8149,
+      "craftEv": 1.8361,
       "craftSpend": 0.729,
-      "craftNet": 1.0859,
-      "craftRatio": 2.49,
+      "craftNet": 1.1071,
+      "craftRatio": 2.519,
       "craftG": [
-        2.49,
-        1.0859,
+        2.519,
+        1.1071,
         "greater"
       ],
       "craftP": [
-        1.669,
-        1.4357,
+        1.872,
+        1.8717,
         "greater"
       ]
     },
@@ -26005,18 +26005,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 1.8045,
+      "craftEv": 1.8255,
       "craftSpend": 0.9949,
-      "craftNet": 0.8096,
-      "craftRatio": 1.814,
+      "craftNet": 0.8306,
+      "craftRatio": 1.835,
       "craftG": [
-        1.814,
-        0.8096,
+        1.835,
+        0.8306,
         "greater"
       ],
       "craftP": [
-        1.483,
-        1.1652,
+        1.664,
+        1.6005,
         "greater"
       ]
     },
@@ -26038,20 +26038,20 @@
       "p4Chaos": 4,
       "medianChaos": 4,
       "supplyOk": true,
-      "craftT": "greater",
+      "craftT": "perfect",
       "craftU": "greater",
-      "craftEv": 1.6599,
-      "craftSpend": 3.0643,
-      "craftNet": -1.4044,
-      "craftRatio": 0.542,
+      "craftEv": 3.3663,
+      "craftSpend": 4.4813,
+      "craftNet": -1.115,
+      "craftRatio": 0.751,
       "craftG": [
-        0.542,
-        -1.4044,
+        0.547,
+        -1.3867,
         "greater"
       ],
       "craftP": [
-        0.681,
-        -1.4277,
+        0.751,
+        -1.115,
         "greater"
       ]
     },
@@ -26245,8 +26245,8 @@
         "greater"
       ],
       "craftP": [
-        0.418,
-        -0.9012,
+        0.427,
+        -0.8863,
         "greater"
       ]
     },
@@ -26280,8 +26280,8 @@
         "greater"
       ],
       "craftP": [
-        0.418,
-        -0.9012,
+        0.427,
+        -0.8863,
         "greater"
       ]
     },
@@ -26315,8 +26315,8 @@
         "greater"
       ],
       "craftP": [
-        0.718,
-        -0.4746,
+        0.757,
+        -0.4088,
         "greater"
       ]
     },
@@ -26350,8 +26350,8 @@
         "greater"
       ],
       "craftP": [
-        0.776,
-        -0.5394,
+        0.821,
+        -0.4317,
         "greater"
       ]
     },
@@ -26385,8 +26385,8 @@
         "greater"
       ],
       "craftP": [
-        0.203,
-        -1.2336,
+        0.208,
+        -1.2255,
         "greater"
       ]
     },
@@ -26420,8 +26420,8 @@
         "greater"
       ],
       "craftP": [
-        0.203,
-        -1.2336,
+        0.208,
+        -1.2255,
         "greater"
       ]
     },
@@ -26455,8 +26455,8 @@
         "greater"
       ],
       "craftP": [
-        0.184,
-        -1.3174,
+        0.188,
+        -1.3103,
         "greater"
       ]
     },
@@ -26490,8 +26490,8 @@
         "greater"
       ],
       "craftP": [
-        0.141,
-        -1.5586,
+        0.143,
+        -1.5536,
         "greater"
       ]
     },
@@ -26655,18 +26655,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.9367,
+      "craftEv": 0.948,
       "craftSpend": 0.1308,
-      "craftNet": 0.8059,
-      "craftRatio": 7.163,
+      "craftNet": 0.8172,
+      "craftRatio": 7.249,
       "craftG": [
-        7.163,
-        0.8059,
+        7.249,
+        0.8172,
         "greater"
       ],
       "craftP": [
-        1.187,
-        0.2895,
+        1.337,
+        0.5221,
         "greater"
       ]
     },
@@ -26690,18 +26690,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.9086,
+      "craftEv": 0.9192,
       "craftSpend": 0.1972,
-      "craftNet": 0.7114,
-      "craftRatio": 4.607,
+      "craftNet": 0.722,
+      "craftRatio": 4.66,
       "craftG": [
-        4.607,
-        0.7114,
+        4.66,
+        0.722,
         "greater"
       ],
       "craftP": [
-        1.111,
-        0.1789,
+        1.246,
+        0.3972,
         "greater"
       ]
     },
@@ -26725,18 +26725,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.9034,
+      "craftEv": 0.9139,
       "craftSpend": 0.3302,
-      "craftNet": 0.5732,
-      "craftRatio": 2.736,
+      "craftNet": 0.5837,
+      "craftRatio": 2.768,
       "craftG": [
-        2.736,
-        0.5732,
+        2.768,
+        0.5837,
         "greater"
       ],
       "craftP": [
-        1.025,
-        0.0436,
+        1.15,
+        0.2616,
         "greater"
       ]
     },
@@ -26760,18 +26760,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.831,
+      "craftEv": 0.8399,
       "craftSpend": 1.0643,
-      "craftNet": -0.2333,
-      "craftRatio": 0.781,
+      "craftNet": -0.2244,
+      "craftRatio": 0.789,
       "craftG": [
-        0.781,
-        -0.2333,
+        0.789,
+        -0.2244,
         "greater"
       ],
       "craftP": [
-        0.616,
-        -0.9526,
+        0.679,
+        -0.796,
         "greater"
       ]
     },
@@ -27025,8 +27025,8 @@
         "greater"
       ],
       "craftP": [
-        0.513,
-        -0.7537,
+        0.523,
+        -0.7389,
         "greater"
       ]
     },
@@ -27060,8 +27060,8 @@
         "greater"
       ],
       "craftP": [
-        0.513,
-        -0.7537,
+        0.523,
+        -0.7389,
         "greater"
       ]
     },
@@ -27095,8 +27095,8 @@
         "greater"
       ],
       "craftP": [
-        0.605,
-        -0.8469,
+        0.636,
+        -0.7822,
         "greater"
       ]
     },
@@ -27130,8 +27130,8 @@
         "greater"
       ],
       "craftP": [
-        0.845,
-        -0.4148,
+        0.892,
+        -0.2895,
         "greater"
       ]
     },
@@ -27166,7 +27166,7 @@
       ],
       "craftP": [
         0.007,
-        -1.505,
+        -1.5047,
         null
       ]
     },
@@ -27201,7 +27201,7 @@
       ],
       "craftP": [
         0.007,
-        -1.505,
+        -1.5047,
         null
       ]
     },
@@ -27235,8 +27235,8 @@
         "greater"
       ],
       "craftP": [
-        2.009,
-        1.7629,
+        2.071,
+        1.8715,
         "greater"
       ]
     },
@@ -27270,8 +27270,8 @@
         "greater"
       ],
       "craftP": [
-        1.501,
-        1.2412,
+        1.549,
+        1.3616,
         "greater"
       ]
     },
@@ -27294,19 +27294,19 @@
       "medianChaos": 1,
       "supplyOk": false,
       "craftT": "greater",
-      "craftU": "greater",
-      "craftEv": 0.0819,
-      "craftSpend": 0.1308,
+      "craftU": null,
+      "craftEv": 0.0499,
+      "craftSpend": 0.0988,
       "craftNet": -0.0489,
-      "craftRatio": 0.626,
+      "craftRatio": 0.505,
       "craftG": [
-        0.626,
+        0.505,
         -0.0489,
-        "greater"
+        null
       ],
       "craftP": [
-        0.096,
-        -1.3697,
+        0.115,
+        -1.3414,
         null
       ]
     },
@@ -27329,19 +27329,19 @@
       "medianChaos": 0.066469,
       "supplyOk": true,
       "craftT": "greater",
-      "craftU": "greater",
-      "craftEv": 0.0819,
-      "craftSpend": 0.1308,
+      "craftU": null,
+      "craftEv": 0.0499,
+      "craftSpend": 0.0988,
       "craftNet": -0.0489,
-      "craftRatio": 0.626,
+      "craftRatio": 0.505,
       "craftG": [
-        0.626,
+        0.505,
         -0.0489,
-        "greater"
+        null
       ],
       "craftP": [
-        0.096,
-        -1.3697,
+        0.115,
+        -1.3414,
         null
       ]
     },
@@ -27375,8 +27375,8 @@
         "greater"
       ],
       "craftP": [
-        0.511,
-        -0.7565,
+        0.561,
+        -0.6788,
         "greater"
       ]
     },
@@ -27400,18 +27400,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.4824,
+      "craftEv": 0.4922,
       "craftSpend": 0.2637,
-      "craftNet": 0.2187,
-      "craftRatio": 1.829,
+      "craftNet": 0.2285,
+      "craftRatio": 1.866,
       "craftG": [
-        1.829,
-        0.2187,
+        1.866,
+        0.2285,
         "greater"
       ],
       "craftP": [
-        0.589,
-        -0.6903,
+        0.663,
+        -0.5672,
         "greater"
       ]
     },
@@ -27605,8 +27605,8 @@
         "greater"
       ],
       "craftP": [
-        0.492,
-        -0.7527,
+        0.546,
+        -0.6728,
         "greater"
       ]
     },
@@ -27640,8 +27640,8 @@
         "greater"
       ],
       "craftP": [
-        0.451,
-        -0.8856,
+        0.501,
+        -0.8057,
         "greater"
       ]
     },
@@ -27675,8 +27675,8 @@
         "greater"
       ],
       "craftP": [
-        0.451,
-        -0.8856,
+        0.501,
+        -0.8057,
         "greater"
       ]
     },
@@ -27710,8 +27710,8 @@
         "greater"
       ],
       "craftP": [
-        0.402,
-        -1.0053,
+        0.437,
+        -0.9469,
         "greater"
       ]
     },
@@ -27850,8 +27850,8 @@
         "greater"
       ],
       "craftP": [
-        0.38,
-        -3.4011,
+        0.405,
+        -3.2632,
         "greater"
       ]
     },
@@ -27880,13 +27880,13 @@
       "craftNet": -0.0798,
       "craftRatio": 0.049,
       "craftG": [
-        0.1,
-        -0.0889,
+        0.103,
+        -0.0886,
         null
       ],
       "craftP": [
-        0.019,
-        -1.4871,
+        0.022,
+        -1.4828,
         null
       ]
     },
@@ -27915,13 +27915,13 @@
       "craftNet": -0.0798,
       "craftRatio": 0.049,
       "craftG": [
-        0.1,
-        -0.0889,
+        0.103,
+        -0.0886,
         null
       ],
       "craftP": [
-        0.019,
-        -1.4871,
+        0.022,
+        -1.4828,
         null
       ]
     },
@@ -27945,18 +27945,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.4521,
+      "craftEv": 0.4541,
       "craftSpend": 0.1308,
-      "craftNet": 0.3213,
-      "craftRatio": 3.457,
+      "craftNet": 0.3233,
+      "craftRatio": 3.473,
       "craftG": [
-        3.457,
-        0.3213,
+        3.473,
+        0.3233,
         "greater"
       ],
       "craftP": [
-        0.598,
-        -0.6216,
+        0.648,
+        -0.5452,
         "greater"
       ]
     },
@@ -27980,18 +27980,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.795,
+      "craftEv": 0.8239,
       "craftSpend": 0.1308,
-      "craftNet": 0.6642,
-      "craftRatio": 6.079,
+      "craftNet": 0.6931,
+      "craftRatio": 6.3,
       "craftG": [
-        6.079,
-        0.6642,
+        6.3,
+        0.6931,
         "greater"
       ],
       "craftP": [
-        1.007,
-        0.0115,
+        1.132,
+        0.205,
         "greater"
       ]
     },
@@ -28285,13 +28285,13 @@
       "craftNet": -0.1469,
       "craftRatio": 0.023,
       "craftG": [
-        0.049,
-        -0.1571,
+        0.05,
+        -0.1569,
         null
       ],
       "craftP": [
-        0.015,
-        -1.5585,
+        0.017,
+        -1.5551,
         null
       ]
     },
@@ -28315,18 +28315,18 @@
       "supplyOk": false,
       "craftT": "perfect",
       "craftU": "greater",
-      "craftEv": 2.1521,
+      "craftEv": 2.2076,
       "craftSpend": 2.0795,
-      "craftNet": 0.0726,
-      "craftRatio": 1.035,
+      "craftNet": 0.1281,
+      "craftRatio": 1.062,
       "craftG": [
         0.951,
         -0.0307,
         null
       ],
       "craftP": [
-        1.035,
-        0.0726,
+        1.062,
+        0.1281,
         "greater"
       ]
     },
@@ -28348,20 +28348,20 @@
       "p4Chaos": 13,
       "medianChaos": 14,
       "supplyOk": false,
-      "craftT": "greater",
+      "craftT": "perfect",
       "craftU": "greater",
-      "craftEv": 1.0619,
-      "craftSpend": 0.729,
-      "craftNet": 0.3329,
-      "craftRatio": 1.457,
+      "craftEv": 2.2076,
+      "craftSpend": 2.146,
+      "craftNet": 0.0616,
+      "craftRatio": 1.029,
       "craftG": [
-        1.457,
-        0.3329,
-        "greater"
+        0.861,
+        -0.0972,
+        null
       ],
       "craftP": [
-        1.003,
-        0.0061,
+        1.029,
+        0.0616,
         "greater"
       ]
     },
@@ -28395,8 +28395,8 @@
         "greater"
       ],
       "craftP": [
-        0.87,
-        -0.305,
+        0.891,
+        -0.2558,
         "greater"
       ]
     },
@@ -28430,8 +28430,8 @@
         null
       ],
       "craftP": [
-        0.323,
-        -3.7123,
+        0.329,
+        -3.6775,
         "greater"
       ]
     },
@@ -28606,7 +28606,7 @@
       ],
       "craftP": [
         0.005,
-        -1.5085,
+        -1.5084,
         null
       ]
     },
@@ -28641,7 +28641,7 @@
       ],
       "craftP": [
         0.005,
-        -1.5085,
+        -1.5084,
         null
       ]
     },
@@ -28675,8 +28675,8 @@
         "greater"
       ],
       "craftP": [
-        3.449,
-        3.7907,
+        3.555,
+        3.9552,
         "greater"
       ]
     },
@@ -28710,8 +28710,8 @@
         "greater"
       ],
       "craftP": [
-        2.207,
-        2.9941,
+        2.276,
+        3.1661,
         "greater"
       ]
     },
@@ -28740,13 +28740,13 @@
       "craftNet": -0.1489,
       "craftRatio": 0.009,
       "craftG": [
-        0.02,
-        -0.1619,
+        0.021,
+        -0.1618,
         null
       ],
       "craftP": [
-        0.006,
-        -1.5726,
+        0.007,
+        -1.5711,
         null
       ]
     },
@@ -28775,13 +28775,13 @@
       "craftNet": -0.2154,
       "craftRatio": 0.006,
       "craftG": [
-        0.014,
-        -0.2284,
+        0.015,
+        -0.2283,
         null
       ],
       "craftP": [
-        0.006,
-        -1.6391,
+        0.007,
+        -1.6376,
         null
       ]
     },
@@ -28811,12 +28811,12 @@
       "craftRatio": 0,
       "craftG": [
         0,
-        -7.0291,
+        -7.029,
         null
       ],
       "craftP": [
         0.001,
-        -8.4398,
+        -8.4384,
         null
       ]
     },
@@ -28846,12 +28846,12 @@
       "craftRatio": 0.001,
       "craftG": [
         0.002,
-        -1.3585,
+        -1.3584,
         null
       ],
       "craftP": [
-        0.003,
-        -2.7692,
+        0.004,
+        -2.7678,
         null
       ]
     },
@@ -28990,8 +28990,8 @@
         "greater"
       ],
       "craftP": [
-        0.359,
-        -2.2273,
+        0.383,
+        -2.1446,
         "greater"
       ]
     },
@@ -29255,8 +29255,8 @@
         "greater"
       ],
       "craftP": [
-        0.125,
-        -1.3256,
+        0.145,
+        -1.2956,
         null
       ]
     },
@@ -29280,18 +29280,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.1513,
+      "craftEv": 0.1544,
       "craftSpend": 0.1308,
-      "craftNet": 0.0205,
-      "craftRatio": 1.157,
+      "craftNet": 0.0236,
+      "craftRatio": 1.181,
       "craftG": [
-        1.157,
-        0.0205,
+        1.181,
+        0.0236,
         "greater"
       ],
       "craftP": [
-        0.185,
-        -1.262,
+        0.201,
+        -1.2367,
         "greater"
       ]
     },
@@ -29475,18 +29475,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.9334,
+      "craftEv": 0.9446,
       "craftSpend": 0.1308,
-      "craftNet": 0.8026,
-      "craftRatio": 7.138,
+      "craftNet": 0.8138,
+      "craftRatio": 7.223,
       "craftG": [
-        7.138,
-        0.8026,
+        7.223,
+        0.8138,
         "greater"
       ],
       "craftP": [
-        1.183,
-        0.283,
+        1.333,
+        0.5147,
         "greater"
       ]
     },
@@ -29510,18 +29510,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.9054,
+      "craftEv": 0.9159,
       "craftSpend": 0.1308,
-      "craftNet": 0.7746,
-      "craftRatio": 6.924,
+      "craftNet": 0.7851,
+      "craftRatio": 7.004,
       "craftG": [
-        6.924,
-        0.7746,
+        7.004,
+        0.7851,
         "greater"
       ],
       "craftP": [
-        1.154,
-        0.2389,
+        1.295,
+        0.4564,
         "greater"
       ]
     },
@@ -29545,18 +29545,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.9002,
+      "craftEv": 0.9106,
       "craftSpend": 0.1308,
-      "craftNet": 0.7694,
-      "craftRatio": 6.884,
+      "craftNet": 0.7798,
+      "craftRatio": 6.963,
       "craftG": [
-        6.884,
-        0.7694,
+        6.963,
+        0.7798,
         "greater"
       ],
       "craftP": [
-        1.153,
-        0.2366,
+        1.293,
+        0.4538,
         "greater"
       ]
     },
@@ -29580,18 +29580,18 @@
       "supplyOk": false,
       "craftT": "greater",
       "craftU": null,
-      "craftEv": 0.4757,
+      "craftEv": 0.4786,
       "craftSpend": 2.0323,
-      "craftNet": -1.5566,
-      "craftRatio": 0.234,
+      "craftNet": -1.5537,
+      "craftRatio": 0.235,
       "craftG": [
-        0.234,
-        -1.5566,
+        0.235,
+        -1.5537,
         null
       ],
       "craftP": [
-        0.438,
-        -1.958,
+        0.482,
+        -1.802,
         "greater"
       ]
     },
@@ -29615,18 +29615,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2662,
+      "craftEv": 0.2854,
       "craftSpend": 0.1308,
-      "craftNet": 0.1354,
-      "craftRatio": 2.036,
+      "craftNet": 0.1546,
+      "craftRatio": 2.182,
       "craftG": [
-        2.036,
-        0.1354,
+        2.182,
+        0.1546,
         "greater"
       ],
       "craftP": [
-        0.23,
-        -1.1911,
+        0.268,
+        -1.1332,
         "greater"
       ]
     },
@@ -29650,18 +29650,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.2662,
+      "craftEv": 0.2854,
       "craftSpend": 0.1308,
-      "craftNet": 0.1354,
-      "craftRatio": 2.036,
+      "craftNet": 0.1546,
+      "craftRatio": 2.182,
       "craftG": [
-        2.036,
-        0.1354,
+        2.182,
+        0.1546,
         "greater"
       ],
       "craftP": [
-        0.23,
-        -1.1911,
+        0.268,
+        -1.1332,
         "greater"
       ]
     },
@@ -29685,18 +29685,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.4009,
+      "craftEv": 0.4178,
       "craftSpend": 0.1308,
-      "craftNet": 0.2701,
-      "craftRatio": 3.066,
+      "craftNet": 0.287,
+      "craftRatio": 3.195,
       "craftG": [
-        3.066,
-        0.2701,
+        3.195,
+        0.287,
         "greater"
       ],
       "craftP": [
-        0.431,
-        -0.881,
+        0.478,
+        -0.808,
         "greater"
       ]
     },
@@ -29720,18 +29720,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7499,
+      "craftEv": 0.7904,
       "craftSpend": 0.3302,
-      "craftNet": 0.4197,
-      "craftRatio": 2.271,
+      "craftNet": 0.4602,
+      "craftRatio": 2.394,
       "craftG": [
-        2.271,
-        0.4197,
+        2.394,
+        0.4602,
         "greater"
       ],
       "craftP": [
-        0.721,
-        -0.4869,
+        0.813,
+        -0.3269,
         "greater"
       ]
     },
@@ -30145,8 +30145,8 @@
         "greater"
       ],
       "craftP": [
-        0.199,
-        -1.3466,
+        0.204,
+        -1.3381,
         "greater"
       ]
     },
@@ -30180,8 +30180,8 @@
         "greater"
       ],
       "craftP": [
-        0.216,
-        -1.2137,
+        0.221,
+        -1.2052,
         "greater"
       ]
     },
@@ -30215,8 +30215,8 @@
         "greater"
       ],
       "craftP": [
-        0.188,
-        -1.3646,
+        0.193,
+        -1.3571,
         "greater"
       ]
     },
@@ -30250,8 +30250,8 @@
         "greater"
       ],
       "craftP": [
-        0.145,
-        -1.6073,
+        0.148,
+        -1.6021,
         "greater"
       ]
     },
@@ -30285,8 +30285,8 @@
         "greater"
       ],
       "craftP": [
-        0.19,
-        -1.2539,
+        0.195,
+        -1.2465,
         "greater"
       ]
     },
@@ -30320,8 +30320,8 @@
         "greater"
       ],
       "craftP": [
-        0.19,
-        -1.2539,
+        0.195,
+        -1.2465,
         "greater"
       ]
     },
@@ -30355,8 +30355,8 @@
         "greater"
       ],
       "craftP": [
-        0.18,
-        -1.2692,
+        0.184,
+        -1.2627,
         "greater"
       ]
     },
@@ -30390,8 +30390,8 @@
         "greater"
       ],
       "craftP": [
-        0.097,
-        -2.2399,
+        0.099,
+        -2.2353,
         "greater"
       ]
     },
@@ -30530,8 +30530,8 @@
         "greater"
       ],
       "craftP": [
-        0.671,
-        -0.8141,
+        0.716,
+        -0.7038,
         "greater"
       ]
     },
@@ -30565,8 +30565,8 @@
         "greater"
       ],
       "craftP": [
-        0.645,
-        -0.6438,
+        0.662,
+        -0.6137,
         "greater"
       ]
     },
@@ -30600,8 +30600,8 @@
         "greater"
       ],
       "craftP": [
-        0.645,
-        -0.6438,
+        0.662,
+        -0.6137,
         "greater"
       ]
     },
@@ -30635,8 +30635,8 @@
         "greater"
       ],
       "craftP": [
-        0.612,
-        -0.7045,
+        0.626,
+        -0.6778,
         "greater"
       ]
     },
@@ -30670,8 +30670,8 @@
         "greater"
       ],
       "craftP": [
-        0.462,
-        -1.118,
+        0.472,
+        -1.099,
         "greater"
       ]
     },
@@ -30785,8 +30785,8 @@
         "greater"
       ],
       "craftP": [
-        0.241,
-        -1.1753,
+        0.247,
+        -1.1658,
         "greater"
       ]
     },
@@ -30820,8 +30820,8 @@
         "greater"
       ],
       "craftP": [
-        0.241,
-        -1.1753,
+        0.247,
+        -1.1658,
         "greater"
       ]
     },
@@ -30855,8 +30855,8 @@
         "greater"
       ],
       "craftP": [
-        0.218,
-        -1.2617,
+        0.224,
+        -1.2534,
         "greater"
       ]
     },
@@ -30890,8 +30890,8 @@
         "greater"
       ],
       "craftP": [
-        0.188,
-        -1.31,
+        0.192,
+        -1.3042,
         "greater"
       ]
     },
@@ -31326,7 +31326,7 @@
       ],
       "craftP": [
         0.079,
-        -1.426,
+        -1.4251,
         "greater"
       ]
     },
@@ -31361,7 +31361,7 @@
       ],
       "craftP": [
         0.067,
-        -1.4444,
+        -1.4437,
         "greater"
       ]
     },
@@ -31396,7 +31396,7 @@
       ],
       "craftP": [
         0.062,
-        -1.5773,
+        -1.5766,
         "greater"
       ]
     },
@@ -31431,7 +31431,7 @@
       ],
       "craftP": [
         0.062,
-        -1.5773,
+        -1.5766,
         "greater"
       ]
     },
@@ -31455,18 +31455,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.8813,
+      "craftEv": 1.0012,
       "craftSpend": 0.1308,
-      "craftNet": 0.7505,
-      "craftRatio": 6.739,
+      "craftNet": 0.8704,
+      "craftRatio": 7.656,
       "craftG": [
-        6.739,
-        0.7505,
+        7.656,
+        0.8704,
         "greater"
       ],
       "craftP": [
-        0.863,
-        -0.2119,
+        1.128,
+        0.1978,
         "greater"
       ]
     },
@@ -31490,18 +31490,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.1308,
-      "craftNet": 0.6358,
-      "craftRatio": 5.862,
+      "craftNet": 0.7249,
+      "craftRatio": 6.544,
       "craftG": [
-        5.862,
-        0.6358,
+        6.544,
+        0.7249,
         "greater"
       ],
       "craftP": [
-        0.773,
-        -0.3508,
+        0.985,
+        -0.0227,
         "greater"
       ]
     },
@@ -31525,18 +31525,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.1972,
-      "craftNet": 0.5694,
-      "craftRatio": 3.887,
+      "craftNet": 0.6585,
+      "craftRatio": 4.338,
       "craftG": [
-        3.887,
-        0.5694,
+        4.338,
+        0.6585,
         "greater"
       ],
       "craftP": [
-        0.742,
-        -0.4172,
+        0.945,
+        -0.0891,
         "greater"
       ]
     },
@@ -31560,18 +31560,18 @@
       "supplyOk": true,
       "craftT": "greater",
       "craftU": "greater",
-      "craftEv": 0.7666,
+      "craftEv": 0.8557,
       "craftSpend": 0.2637,
-      "craftNet": 0.5029,
-      "craftRatio": 2.907,
+      "craftNet": 0.592,
+      "craftRatio": 3.245,
       "craftG": [
-        2.907,
-        0.5029,
+        3.245,
+        0.592,
         "greater"
       ],
       "craftP": [
-        0.712,
-        -0.4837,
+        0.907,
+        -0.1556,
         "greater"
       ]
     },
@@ -31685,8 +31685,8 @@
         "greater"
       ],
       "craftP": [
-        0.241,
-        -1.1753,
+        0.247,
+        -1.1658,
         "greater"
       ]
     },
@@ -31720,8 +31720,8 @@
         "greater"
       ],
       "craftP": [
-        0.241,
-        -1.1753,
+        0.247,
+        -1.1658,
         "greater"
       ]
     },
@@ -31755,8 +31755,8 @@
         "greater"
       ],
       "craftP": [
-        0.218,
-        -1.2617,
+        0.224,
+        -1.2534,
         "greater"
       ]
     },
@@ -31790,8 +31790,8 @@
         "greater"
       ],
       "craftP": [
-        0.123,
-        -2.1771,
+        0.125,
+        -2.1713,
         "greater"
       ]
     },
@@ -31825,8 +31825,8 @@
         "greater"
       ],
       "craftP": [
-        0.132,
-        -1.3431,
+        0.135,
+        -1.3382,
         "greater"
       ]
     },
@@ -31860,8 +31860,8 @@
         "greater"
       ],
       "craftP": [
-        0.132,
-        -1.3431,
+        0.135,
+        -1.3382,
         "greater"
       ]
     },
@@ -31895,8 +31895,8 @@
         "greater"
       ],
       "craftP": [
-        0.232,
-        -1.2914,
+        0.242,
+        -1.2733,
         "greater"
       ]
     },
@@ -31930,8 +31930,8 @@
         "greater"
       ],
       "craftP": [
-        0.683,
-        -0.533,
+        0.707,
+        -0.492,
         "greater"
       ]
     },
@@ -32045,8 +32045,8 @@
         "greater"
       ],
       "craftP": [
-        1.425,
-        0.657,
+        1.459,
+        0.71,
         "greater"
       ]
     },
@@ -32080,8 +32080,8 @@
         "greater"
       ],
       "craftP": [
-        1.425,
-        0.657,
+        1.459,
+        0.71,
         "greater"
       ]
     },
@@ -32115,8 +32115,8 @@
         "greater"
       ],
       "craftP": [
-        1.289,
-        0.5429,
+        1.363,
+        0.6826,
         "greater"
       ]
     },
@@ -32140,18 +32140,18 @@
       "supplyOk": true,
       "craftT": "perfect",
       "craftU": "perfect",
-      "craftEv": 12.699,
+      "craftEv": 15.4006,
       "craftSpend": 14.5758,
-      "craftNet": -1.8768,
-      "craftRatio": 0.871,
+      "craftNet": 0.8248,
+      "craftRatio": 1.057,
       "craftG": [
-        0.646,
-        -4.6577,
+        0.768,
+        -3.0575,
         "perfect"
       ],
       "craftP": [
-        0.871,
-        -1.8768,
+        1.057,
+        0.8248,
         "perfect"
       ]
     },
@@ -32265,8 +32265,8 @@
         "greater"
       ],
       "craftP": [
-        0.145,
-        -1.4378,
+        0.16,
+        -1.4112,
         "greater"
       ]
     },
@@ -32300,8 +32300,8 @@
         "greater"
       ],
       "craftP": [
-        0.098,
-        -2.2384,
+        0.109,
+        -2.2118,
         "greater"
       ]
     },
@@ -32335,8 +32335,8 @@
         "greater"
       ],
       "craftP": [
-        0.134,
-        -1.5707,
+        0.149,
+        -1.5441,
         "greater"
       ]
     },
@@ -32370,8 +32370,8 @@
         "greater"
       ],
       "craftP": [
-        0.091,
-        -2.2562,
+        0.099,
+        -2.2367,
         "greater"
       ]
     },
