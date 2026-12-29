@@ -10,7 +10,7 @@
     "exaltedChaos": 0.060105
   },
   "craft": {
-    "generatedAt": "2026-12-28T14:11:03.278Z",
+    "generatedAt": "2026-12-29T15:23:38.801Z",
     "reportGeneratedAt": "2026-12-28T14:09:39.466Z",
     "ratesAt": "2026-12-28T12:32:30.016Z",
     "threshold": 10,
@@ -2427,16 +2427,92 @@
       "p4Chaos": 0.300525,
       "medianChaos": 0.300525,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        10,
+        3.62,
+        3.5
+      ],
+      "craftSm": null,
+      "craftEv": 0.7114,
+      "craftSpend": 0.3496,
+      "craftNet": 0.3618,
+      "craftG": [
+        0.3618,
+        "greater"
+      ],
+      "craftP": [
+        -0.0966,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            10,
+            3.62,
+            3.5
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 0.3496,
+          "craftNet": 0.3618,
+          "craftG": [
+            0.3618,
+            "greater"
+          ],
+          "craftP": [
+            -0.0966,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            10,
+            3.62,
+            3.5
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 0.3496,
+          "craftNet": 0.3618,
+          "craftG": [
+            0.3618,
+            "greater"
+          ],
+          "craftP": [
+            -0.0966,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            10,
+            3.62,
+            3.5
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 0.3496,
+          "craftNet": 0.3618,
+          "craftG": [
+            0.3618,
+            "greater"
+          ],
+          "craftP": [
+            -0.0966,
+            "greater"
+          ]
         }
       }
     },
@@ -2458,16 +2534,92 @@
       "p4Chaos": 0.300525,
       "medianChaos": 0.300525,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        27,
+        9.77,
+        9.44
+      ],
+      "craftSm": null,
+      "craftEv": 0.7114,
+      "craftSpend": 0.3496,
+      "craftNet": 0.3618,
+      "craftG": [
+        0.3618,
+        "greater"
+      ],
+      "craftP": [
+        -0.0966,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            27,
+            9.77,
+            9.44
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 0.3496,
+          "craftNet": 0.3618,
+          "craftG": [
+            0.3618,
+            "greater"
+          ],
+          "craftP": [
+            -0.0966,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            27,
+            9.77,
+            9.44
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 0.3496,
+          "craftNet": 0.3618,
+          "craftG": [
+            0.3618,
+            "greater"
+          ],
+          "craftP": [
+            -0.0966,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            27,
+            9.77,
+            9.44
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 0.3496,
+          "craftNet": 0.3618,
+          "craftG": [
+            0.3618,
+            "greater"
+          ],
+          "craftP": [
+            -0.0966,
+            "greater"
+          ]
         }
       }
     },
@@ -2489,16 +2641,92 @@
       "p4Chaos": 0.60105,
       "medianChaos": 0.60105,
       "supplyOk": false,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        6,
+        3.97,
+        0.29
+      ],
+      "craftSm": null,
+      "craftEv": 0.7114,
+      "craftSpend": 0.6501,
+      "craftNet": 0.0614,
+      "craftG": [
+        0.0614,
+        "greater"
+      ],
+      "craftP": [
+        -0.3972,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            6,
+            3.97,
+            0.29
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 0.6501,
+          "craftNet": 0.0614,
+          "craftG": [
+            0.0614,
+            "greater"
+          ],
+          "craftP": [
+            -0.3972,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            6,
+            3.97,
+            0.29
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 0.6501,
+          "craftNet": 0.0614,
+          "craftG": [
+            0.0614,
+            "greater"
+          ],
+          "craftP": [
+            -0.3972,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            6,
+            3.97,
+            0.29
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 0.6501,
+          "craftNet": 0.0614,
+          "craftG": [
+            0.0614,
+            "greater"
+          ],
+          "craftP": [
+            -0.3972,
+            "greater"
+          ]
         }
       }
     },
@@ -2520,16 +2748,92 @@
       "p4Chaos": null,
       "medianChaos": 3,
       "supplyOk": false,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        1,
+        0.66,
+        0.05
+      ],
+      "craftSm": null,
+      "craftEv": 0.7114,
+      "craftSpend": 3.049,
+      "craftNet": -2.3376,
+      "craftG": [
+        -2.3376,
+        "greater"
+      ],
+      "craftP": [
+        -2.7961,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            1,
+            0.66,
+            0.05
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 3.049,
+          "craftNet": -2.3376,
+          "craftG": [
+            -2.3376,
+            "greater"
+          ],
+          "craftP": [
+            -2.7961,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            1,
+            0.66,
+            0.05
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 3.049,
+          "craftNet": -2.3376,
+          "craftG": [
+            -2.3376,
+            "greater"
+          ],
+          "craftP": [
+            -2.7961,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            1,
+            0.66,
+            0.05
+          ],
+          "craftSm": null,
+          "craftEv": 0.7114,
+          "craftSpend": 3.049,
+          "craftNet": -2.3376,
+          "craftG": [
+            -2.3376,
+            "greater"
+          ],
+          "craftP": [
+            -2.7961,
+            "greater"
+          ]
         }
       }
     },
@@ -21235,16 +21539,124 @@
       "p4Chaos": 1.2021,
       "medianChaos": 2,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "perfect",
+      "craftU": "perfect",
+      "craftOn": "S",
+      "craftDay": [
+        11,
+        78.3,
+        41.2
+      ],
+      "craftSm": [
+        0,
+        [
+          "Also grants # Guard",
+          "Recover # Life when Used",
+          "Recover # Mana when Used",
+          "#% increased Duration"
+        ]
+      ],
+      "craftEv": 10.8638,
+      "craftSpend": 3.7456,
+      "craftNet": 7.1182,
+      "craftG": [
+        4.5135,
+        "perfect"
+      ],
+      "craftP": [
+        7.1182,
+        "perfect"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            11,
+            78.3,
+            41.2
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 10.8638,
+          "craftSpend": 3.7456,
+          "craftNet": 7.1182,
+          "craftG": [
+            4.5135,
+            "perfect"
+          ],
+          "craftP": [
+            7.1182,
+            "perfect"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            11,
+            78.3,
+            41.2
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 10.8638,
+          "craftSpend": 3.7456,
+          "craftNet": 7.1182,
+          "craftG": [
+            4.5135,
+            "perfect"
+          ],
+          "craftP": [
+            7.1182,
+            "perfect"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            11,
+            78.3,
+            41.2
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 10.8638,
+          "craftSpend": 3.7456,
+          "craftNet": 7.1182,
+          "craftG": [
+            4.5135,
+            "perfect"
+          ],
+          "craftP": [
+            7.1182,
+            "perfect"
+          ]
         }
       }
     },
@@ -21266,16 +21678,124 @@
       "p4Chaos": 1,
       "medianChaos": 1,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "perfect",
+      "craftU": "perfect",
+      "craftOn": "S",
+      "craftDay": [
+        31,
+        191.53,
+        145.25
+      ],
+      "craftSm": [
+        0,
+        [
+          "Also grants # Guard",
+          "Recover # Life when Used",
+          "Recover # Mana when Used",
+          "#% increased Duration"
+        ]
+      ],
+      "craftEv": 10.8638,
+      "craftSpend": 4.6855,
+      "craftNet": 6.1783,
+      "craftG": [
+        3.5736,
+        "perfect"
+      ],
+      "craftP": [
+        6.1783,
+        "perfect"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            31,
+            191.53,
+            145.25
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 10.8638,
+          "craftSpend": 4.6855,
+          "craftNet": 6.1783,
+          "craftG": [
+            3.5736,
+            "perfect"
+          ],
+          "craftP": [
+            6.1783,
+            "perfect"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            31,
+            191.53,
+            145.25
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 10.8638,
+          "craftSpend": 4.6855,
+          "craftNet": 6.1783,
+          "craftG": [
+            3.5736,
+            "perfect"
+          ],
+          "craftP": [
+            6.1783,
+            "perfect"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            31,
+            191.53,
+            145.25
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 10.8638,
+          "craftSpend": 4.6855,
+          "craftNet": 6.1783,
+          "craftG": [
+            3.5736,
+            "perfect"
+          ],
+          "craftP": [
+            6.1783,
+            "perfect"
+          ]
         }
       }
     },
@@ -21297,16 +21817,124 @@
       "p4Chaos": 4,
       "medianChaos": 4,
       "supplyOk": false,
-      "craftNone": true,
+      "craftT": "perfect",
+      "craftU": "perfect",
+      "craftOn": "S",
+      "craftDay": [
+        8,
+        57.43,
+        29.48
+      ],
+      "craftSm": [
+        0,
+        [
+          "Also grants # Guard",
+          "Recover # Life when Used",
+          "Recover # Mana when Used",
+          "#% increased Duration"
+        ]
+      ],
+      "craftEv": 10.8638,
+      "craftSpend": 6.6855,
+      "craftNet": 4.1783,
+      "craftG": [
+        1.6577,
+        "perfect"
+      ],
+      "craftP": [
+        4.1783,
+        "perfect"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            8,
+            57.43,
+            29.48
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 10.8638,
+          "craftSpend": 6.6855,
+          "craftNet": 4.1783,
+          "craftG": [
+            1.6577,
+            "perfect"
+          ],
+          "craftP": [
+            4.1783,
+            "perfect"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            8,
+            57.43,
+            29.48
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 10.8638,
+          "craftSpend": 6.6855,
+          "craftNet": 4.1783,
+          "craftG": [
+            1.6577,
+            "perfect"
+          ],
+          "craftP": [
+            4.1783,
+            "perfect"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            8,
+            57.43,
+            29.48
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 10.8638,
+          "craftSpend": 6.6855,
+          "craftNet": 4.1783,
+          "craftG": [
+            1.6577,
+            "perfect"
+          ],
+          "craftP": [
+            4.1783,
+            "perfect"
+          ]
         }
       }
     },
@@ -21328,16 +21956,124 @@
       "p4Chaos": null,
       "medianChaos": 8,
       "supplyOk": false,
-      "craftNone": true,
+      "craftT": "perfect",
+      "craftU": "perfect",
+      "craftOn": "S",
+      "craftDay": [
+        3,
+        24.06,
+        11.06
+      ],
+      "craftSm": [
+        0,
+        [
+          "Also grants # Guard",
+          "Recover # Life when Used",
+          "Recover # Mana when Used",
+          "#% increased Duration"
+        ]
+      ],
+      "craftEv": 11.7061,
+      "craftSpend": 11.6855,
+      "craftNet": 0.0206,
+      "craftG": [
+        -2.9291,
+        "perfect"
+      ],
+      "craftP": [
+        0.0206,
+        "perfect"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            3,
+            24.06,
+            11.06
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 11.7061,
+          "craftSpend": 11.6855,
+          "craftNet": 0.0206,
+          "craftG": [
+            -2.9291,
+            "perfect"
+          ],
+          "craftP": [
+            0.0206,
+            "perfect"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            3,
+            24.06,
+            11.06
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 11.7061,
+          "craftSpend": 11.6855,
+          "craftNet": 0.0206,
+          "craftG": [
+            -2.9291,
+            "perfect"
+          ],
+          "craftP": [
+            0.0206,
+            "perfect"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "perfect",
+          "craftOn": "S",
+          "craftDay": [
+            3,
+            24.06,
+            11.06
+          ],
+          "craftSm": [
+            0,
+            [
+              "Also grants # Guard",
+              "Recover # Life when Used",
+              "Recover # Mana when Used",
+              "#% increased Duration"
+            ]
+          ],
+          "craftEv": 11.7061,
+          "craftSpend": 11.6855,
+          "craftNet": 0.0206,
+          "craftG": [
+            -2.9291,
+            "perfect"
+          ],
+          "craftP": [
+            0.0206,
+            "perfect"
+          ]
         }
       }
     },
@@ -36431,16 +37167,92 @@
       "p4Chaos": 0.36063,
       "medianChaos": 0.36063,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        64,
+        12.65,
+        22.37
+      ],
+      "craftSm": null,
+      "craftEv": 0.5473,
+      "craftSpend": 0.3496,
+      "craftNet": 0.1977,
+      "craftG": [
+        0.1977,
+        "greater"
+      ],
+      "craftP": [
+        -0.4149,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            64,
+            12.65,
+            22.37
+          ],
+          "craftSm": null,
+          "craftEv": 0.5473,
+          "craftSpend": 0.3496,
+          "craftNet": 0.1977,
+          "craftG": [
+            0.1977,
+            "greater"
+          ],
+          "craftP": [
+            -0.4149,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            64,
+            12.65,
+            22.37
+          ],
+          "craftSm": null,
+          "craftEv": 0.5473,
+          "craftSpend": 0.3496,
+          "craftNet": 0.1977,
+          "craftG": [
+            0.1977,
+            "greater"
+          ],
+          "craftP": [
+            -0.4149,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            64,
+            12.65,
+            22.37
+          ],
+          "craftSm": null,
+          "craftEv": 0.5473,
+          "craftSpend": 0.3496,
+          "craftNet": 0.1977,
+          "craftG": [
+            0.1977,
+            "greater"
+          ],
+          "craftP": [
+            -0.4149,
+            "greater"
+          ]
         }
       }
     },
@@ -36462,16 +37274,92 @@
       "p4Chaos": 0.540945,
       "medianChaos": 0.540945,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        84,
+        21.65,
+        24.32
+      ],
+      "craftSm": null,
+      "craftEv": 0.5473,
+      "craftSpend": 0.2895,
+      "craftNet": 0.2578,
+      "craftG": [
+        0.2578,
+        "greater"
+      ],
+      "craftP": [
+        -0.3548,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            84,
+            21.65,
+            24.32
+          ],
+          "craftSm": null,
+          "craftEv": 0.5473,
+          "craftSpend": 0.2895,
+          "craftNet": 0.2578,
+          "craftG": [
+            0.2578,
+            "greater"
+          ],
+          "craftP": [
+            -0.3548,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            84,
+            21.65,
+            24.32
+          ],
+          "craftSm": null,
+          "craftEv": 0.5473,
+          "craftSpend": 0.2895,
+          "craftNet": 0.2578,
+          "craftG": [
+            0.2578,
+            "greater"
+          ],
+          "craftP": [
+            -0.3548,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            84,
+            21.65,
+            24.32
+          ],
+          "craftSm": null,
+          "craftEv": 0.5473,
+          "craftSpend": 0.2895,
+          "craftNet": 0.2578,
+          "craftG": [
+            0.2578,
+            "greater"
+          ],
+          "craftP": [
+            -0.3548,
+            "greater"
+          ]
         }
       }
     },
@@ -36493,16 +37381,92 @@
       "p4Chaos": 0.60105,
       "medianChaos": 0.60105,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        39,
+        7.71,
+        13.63
+      ],
+      "craftSm": null,
+      "craftEv": 0.5473,
+      "craftSpend": 0.3496,
+      "craftNet": 0.1977,
+      "craftG": [
+        0.1977,
+        "greater"
+      ],
+      "craftP": [
+        -0.4149,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            39,
+            7.71,
+            13.63
+          ],
+          "craftSm": null,
+          "craftEv": 0.5473,
+          "craftSpend": 0.3496,
+          "craftNet": 0.1977,
+          "craftG": [
+            0.1977,
+            "greater"
+          ],
+          "craftP": [
+            -0.4149,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            39,
+            7.71,
+            13.63
+          ],
+          "craftSm": null,
+          "craftEv": 0.5473,
+          "craftSpend": 0.3496,
+          "craftNet": 0.1977,
+          "craftG": [
+            0.1977,
+            "greater"
+          ],
+          "craftP": [
+            -0.4149,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            39,
+            7.71,
+            13.63
+          ],
+          "craftSm": null,
+          "craftEv": 0.5473,
+          "craftSpend": 0.3496,
+          "craftNet": 0.1977,
+          "craftG": [
+            0.1977,
+            "greater"
+          ],
+          "craftP": [
+            -0.4149,
+            "greater"
+          ]
         }
       }
     },
@@ -36524,16 +37488,92 @@
       "p4Chaos": 5,
       "medianChaos": 6,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "perfect",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        24,
+        16.8,
+        76.21
+      ],
+      "craftSm": null,
+      "craftEv": 3.8752,
+      "craftSpend": 3.1754,
+      "craftNet": 0.6998,
+      "craftG": [
+        0.368,
+        "greater"
+      ],
+      "craftP": [
+        0.6998,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            24,
+            16.8,
+            76.21
+          ],
+          "craftSm": null,
+          "craftEv": 3.8752,
+          "craftSpend": 3.1754,
+          "craftNet": 0.6998,
+          "craftG": [
+            0.368,
+            "greater"
+          ],
+          "craftP": [
+            0.6998,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            24,
+            16.8,
+            76.21
+          ],
+          "craftSm": null,
+          "craftEv": 3.8752,
+          "craftSpend": 3.1754,
+          "craftNet": 0.6998,
+          "craftG": [
+            0.368,
+            "greater"
+          ],
+          "craftP": [
+            0.6998,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            24,
+            16.8,
+            76.21
+          ],
+          "craftSm": null,
+          "craftEv": 3.8752,
+          "craftSpend": 3.1754,
+          "craftNet": 0.6998,
+          "craftG": [
+            0.368,
+            "greater"
+          ],
+          "craftP": [
+            0.6998,
+            "greater"
+          ]
         }
       }
     },
@@ -68591,16 +69631,92 @@
       "p4Chaos": 0.300525,
       "medianChaos": 0.420735,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "perfect",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        268,
+        379.76,
+        331.12
+      ],
+      "craftSm": null,
+      "craftEv": 2.6526,
+      "craftSpend": 1.2355,
+      "craftNet": 1.4171,
+      "craftG": [
+        1.259,
+        "greater"
+      ],
+      "craftP": [
+        1.4171,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            268,
+            379.76,
+            331.12
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 1.2355,
+          "craftNet": 1.4171,
+          "craftG": [
+            1.259,
+            "greater"
+          ],
+          "craftP": [
+            1.4171,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            268,
+            379.76,
+            331.12
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 1.2355,
+          "craftNet": 1.4171,
+          "craftG": [
+            1.259,
+            "greater"
+          ],
+          "craftP": [
+            1.4171,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            268,
+            379.76,
+            331.12
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 1.2355,
+          "craftNet": 1.4171,
+          "craftG": [
+            1.259,
+            "greater"
+          ],
+          "craftP": [
+            1.4171,
+            "greater"
+          ]
         }
       }
     },
@@ -68622,16 +69738,92 @@
       "p4Chaos": 0.300525,
       "medianChaos": 0.300525,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "perfect",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        300,
+        425.11,
+        370.66
+      ],
+      "craftSm": null,
+      "craftEv": 2.6526,
+      "craftSpend": 1.2355,
+      "craftNet": 1.4171,
+      "craftG": [
+        1.259,
+        "greater"
+      ],
+      "craftP": [
+        1.4171,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            300,
+            425.11,
+            370.66
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 1.2355,
+          "craftNet": 1.4171,
+          "craftG": [
+            1.259,
+            "greater"
+          ],
+          "craftP": [
+            1.4171,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            300,
+            425.11,
+            370.66
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 1.2355,
+          "craftNet": 1.4171,
+          "craftG": [
+            1.259,
+            "greater"
+          ],
+          "craftP": [
+            1.4171,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            300,
+            425.11,
+            370.66
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 1.2355,
+          "craftNet": 1.4171,
+          "craftG": [
+            1.259,
+            "greater"
+          ],
+          "craftP": [
+            1.4171,
+            "greater"
+          ]
         }
       }
     },
@@ -68653,16 +69845,92 @@
       "p4Chaos": 0.540945,
       "medianChaos": 0.540945,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "perfect",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        239,
+        238.11,
+        395.85
+      ],
+      "craftSm": null,
+      "craftEv": 2.6526,
+      "craftSpend": 1.6562,
+      "craftNet": 0.9964,
+      "craftG": [
+        0.8384,
+        "greater"
+      ],
+      "craftP": [
+        0.9964,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            239,
+            238.11,
+            395.85
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 1.6562,
+          "craftNet": 0.9964,
+          "craftG": [
+            0.8384,
+            "greater"
+          ],
+          "craftP": [
+            0.9964,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            239,
+            238.11,
+            395.85
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 1.6562,
+          "craftNet": 0.9964,
+          "craftG": [
+            0.8384,
+            "greater"
+          ],
+          "craftP": [
+            0.9964,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            239,
+            238.11,
+            395.85
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 1.6562,
+          "craftNet": 0.9964,
+          "craftG": [
+            0.8384,
+            "greater"
+          ],
+          "craftP": [
+            0.9964,
+            "greater"
+          ]
         }
       }
     },
@@ -68684,16 +69952,92 @@
       "p4Chaos": 1,
       "medianChaos": 1,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "perfect",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        58,
+        33.38,
+        120.47
+      ],
+      "craftSm": null,
+      "craftEv": 2.6526,
+      "craftSpend": 2.077,
+      "craftNet": 0.5756,
+      "craftG": [
+        0.4176,
+        "greater"
+      ],
+      "craftP": [
+        0.5756,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            58,
+            33.38,
+            120.47
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 2.077,
+          "craftNet": 0.5756,
+          "craftG": [
+            0.4176,
+            "greater"
+          ],
+          "craftP": [
+            0.5756,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            58,
+            33.38,
+            120.47
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 2.077,
+          "craftNet": 0.5756,
+          "craftG": [
+            0.4176,
+            "greater"
+          ],
+          "craftP": [
+            0.5756,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            58,
+            33.38,
+            120.47
+          ],
+          "craftSm": null,
+          "craftEv": 2.6526,
+          "craftSpend": 2.077,
+          "craftNet": 0.5756,
+          "craftG": [
+            0.4176,
+            "greater"
+          ],
+          "craftP": [
+            0.5756,
+            "greater"
+          ]
         }
       }
     },
@@ -72991,16 +74335,92 @@
       "p4Chaos": 0.060105,
       "medianChaos": 0.060105,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "normal",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0,
+      "craftSpend": 0.0759,
+      "craftNet": -0.0759,
+      "craftG": [
+        -0.0842,
+        null
+      ],
+      "craftP": [
+        -1.2105,
+        null
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            80,
+            21.91,
+            8.73
+          ],
+          "craftSm": null,
+          "craftEv": 0.3831,
+          "craftSpend": 0.1092,
+          "craftNet": 0.2739,
+          "craftG": [
+            0.2739,
+            "greater"
+          ],
+          "craftP": [
+            -0.4928,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            80,
+            21.91,
+            8.73
+          ],
+          "craftSm": null,
+          "craftEv": 0.3831,
+          "craftSpend": 0.1092,
+          "craftNet": 0.2739,
+          "craftG": [
+            0.2739,
+            "greater"
+          ],
+          "craftP": [
+            -0.4928,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         }
       }
     },
@@ -73022,16 +74442,92 @@
       "p4Chaos": 0.060105,
       "medianChaos": 0.060105,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "normal",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0,
+      "craftSpend": 0.0759,
+      "craftNet": -0.0759,
+      "craftG": [
+        -0.0842,
+        null
+      ],
+      "craftP": [
+        -1.2105,
+        null
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            90,
+            24.65,
+            9.82
+          ],
+          "craftSm": null,
+          "craftEv": 0.3831,
+          "craftSpend": 0.1092,
+          "craftNet": 0.2739,
+          "craftG": [
+            0.2739,
+            "greater"
+          ],
+          "craftP": [
+            -0.4928,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            90,
+            24.65,
+            9.82
+          ],
+          "craftSm": null,
+          "craftEv": 0.3831,
+          "craftSpend": 0.1092,
+          "craftNet": 0.2739,
+          "craftG": [
+            0.2739,
+            "greater"
+          ],
+          "craftP": [
+            -0.4928,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         }
       }
     },
@@ -73053,16 +74549,92 @@
       "p4Chaos": 0.48084,
       "medianChaos": 0.48084,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "normal",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0,
+      "craftSpend": 0.2562,
+      "craftNet": -0.2562,
+      "craftG": [
+        -0.2645,
+        null
+      ],
+      "craftP": [
+        -1.3908,
+        null
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            28,
+            2.62,
+            8.11
+          ],
+          "craftSm": null,
+          "craftEv": 0.3831,
+          "craftSpend": 0.2895,
+          "craftNet": 0.0936,
+          "craftG": [
+            0.0936,
+            "greater"
+          ],
+          "craftP": [
+            -0.6731,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            28,
+            2.62,
+            8.11
+          ],
+          "craftSm": null,
+          "craftEv": 0.3831,
+          "craftSpend": 0.2895,
+          "craftNet": 0.0936,
+          "craftG": [
+            0.0936,
+            "greater"
+          ],
+          "craftP": [
+            -0.6731,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.2562,
+          "craftNet": -0.2562,
+          "craftG": [
+            -0.2645,
+            null
+          ],
+          "craftP": [
+            -1.3908,
+            null
+          ]
         }
       }
     },
@@ -73084,16 +74656,92 @@
       "p4Chaos": null,
       "medianChaos": 5,
       "supplyOk": false,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        3,
+        5.61,
+        0.15
+      ],
+      "craftSm": null,
+      "craftEv": 1.9204,
+      "craftSpend": 4.049,
+      "craftNet": -2.1286,
+      "craftG": [
+        -2.1286,
+        "greater"
+      ],
+      "craftP": [
+        -2.2361,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            3,
+            7.26,
+            3.53
+          ],
+          "craftSm": null,
+          "craftEv": 3.5945,
+          "craftSpend": 5.1754,
+          "craftNet": -1.5809,
+          "craftG": [
+            -1.781,
+            "greater"
+          ],
+          "craftP": [
+            -1.5809,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            3,
+            7.26,
+            3.53
+          ],
+          "craftSm": null,
+          "craftEv": 3.5945,
+          "craftSpend": 5.1754,
+          "craftNet": -1.5809,
+          "craftG": [
+            -1.781,
+            "greater"
+          ],
+          "craftP": [
+            -1.5809,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            3,
+            5.61,
+            0.15
+          ],
+          "craftSm": null,
+          "craftEv": 1.9204,
+          "craftSpend": 4.049,
+          "craftNet": -2.1286,
+          "craftG": [
+            -2.1286,
+            "greater"
+          ],
+          "craftP": [
+            -2.2361,
+            "greater"
+          ]
         }
       }
     },
@@ -77487,16 +79135,92 @@
       "p4Chaos": 0.060105,
       "medianChaos": 0.060105,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        26,
+        26.67,
+        2.84
+      ],
+      "craftSm": null,
+      "craftEv": 1.135,
+      "craftSpend": 0.1092,
+      "craftNet": 1.0258,
+      "craftG": [
+        1.0258,
+        "greater"
+      ],
+      "craftP": [
+        0.9651,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            26,
+            26.67,
+            2.84
+          ],
+          "craftSm": null,
+          "craftEv": 1.135,
+          "craftSpend": 0.1092,
+          "craftNet": 1.0258,
+          "craftG": [
+            1.0258,
+            "greater"
+          ],
+          "craftP": [
+            0.9651,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            26,
+            26.67,
+            2.84
+          ],
+          "craftSm": null,
+          "craftEv": 1.135,
+          "craftSpend": 0.1092,
+          "craftNet": 1.0258,
+          "craftG": [
+            1.0258,
+            "greater"
+          ],
+          "craftP": [
+            0.9651,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            26,
+            26.67,
+            2.84
+          ],
+          "craftSm": null,
+          "craftEv": 1.135,
+          "craftSpend": 0.1092,
+          "craftNet": 1.0258,
+          "craftG": [
+            1.0258,
+            "greater"
+          ],
+          "craftP": [
+            0.9651,
+            "greater"
+          ]
         }
       }
     },
@@ -77518,16 +79242,92 @@
       "p4Chaos": 0.60105,
       "medianChaos": 0.72126,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        26,
+        23.55,
+        5.96
+      ],
+      "craftSm": null,
+      "craftEv": 1.135,
+      "craftSpend": 0.2293,
+      "craftNet": 0.9057,
+      "craftG": [
+        0.9057,
+        "greater"
+      ],
+      "craftP": [
+        0.8449,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            26,
+            23.55,
+            5.96
+          ],
+          "craftSm": null,
+          "craftEv": 1.135,
+          "craftSpend": 0.2293,
+          "craftNet": 0.9057,
+          "craftG": [
+            0.9057,
+            "greater"
+          ],
+          "craftP": [
+            0.8449,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            26,
+            23.55,
+            5.96
+          ],
+          "craftSm": null,
+          "craftEv": 1.135,
+          "craftSpend": 0.2293,
+          "craftNet": 0.9057,
+          "craftG": [
+            0.9057,
+            "greater"
+          ],
+          "craftP": [
+            0.8449,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            26,
+            23.55,
+            5.96
+          ],
+          "craftSm": null,
+          "craftEv": 1.135,
+          "craftSpend": 0.2293,
+          "craftNet": 0.9057,
+          "craftG": [
+            0.9057,
+            "greater"
+          ],
+          "craftP": [
+            0.8449,
+            "greater"
+          ]
         }
       }
     },
@@ -77549,16 +79349,92 @@
       "p4Chaos": 4,
       "medianChaos": 4,
       "supplyOk": false,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        9,
+        9.77,
+        0.44
+      ],
+      "craftSm": null,
+      "craftEv": 1.135,
+      "craftSpend": 0.7703,
+      "craftNet": 0.3647,
+      "craftG": [
+        0.3647,
+        "greater"
+      ],
+      "craftP": [
+        0.3039,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            9,
+            9.77,
+            0.44
+          ],
+          "craftSm": null,
+          "craftEv": 1.135,
+          "craftSpend": 0.7703,
+          "craftNet": 0.3647,
+          "craftG": [
+            0.3647,
+            "greater"
+          ],
+          "craftP": [
+            0.3039,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            9,
+            9.77,
+            0.44
+          ],
+          "craftSm": null,
+          "craftEv": 1.135,
+          "craftSpend": 0.7703,
+          "craftNet": 0.3647,
+          "craftG": [
+            0.3647,
+            "greater"
+          ],
+          "craftP": [
+            0.3039,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            9,
+            9.77,
+            0.44
+          ],
+          "craftSm": null,
+          "craftEv": 1.135,
+          "craftSpend": 0.7703,
+          "craftNet": 0.3647,
+          "craftG": [
+            0.3647,
+            "greater"
+          ],
+          "craftP": [
+            0.3039,
+            "greater"
+          ]
         }
       }
     },
@@ -77580,16 +79456,92 @@
       "p4Chaos": 3,
       "medianChaos": 4,
       "supplyOk": false,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        9,
+        9.77,
+        0.44
+      ],
+      "craftSm": null,
+      "craftEv": 1.135,
+      "craftSpend": 3.049,
+      "craftNet": -1.914,
+      "craftG": [
+        -1.914,
+        "greater"
+      ],
+      "craftP": [
+        -1.9748,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            9,
+            13.88,
+            10.58
+          ],
+          "craftSm": null,
+          "craftEv": 2.7174,
+          "craftSpend": 4.1754,
+          "craftNet": -1.458,
+          "craftG": [
+            -1.5639,
+            "greater"
+          ],
+          "craftP": [
+            -1.458,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "perfect",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            9,
+            13.88,
+            10.58
+          ],
+          "craftSm": null,
+          "craftEv": 2.7174,
+          "craftSpend": 4.1754,
+          "craftNet": -1.458,
+          "craftG": [
+            -1.5639,
+            "greater"
+          ],
+          "craftP": [
+            -1.458,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            9,
+            9.77,
+            0.44
+          ],
+          "craftSm": null,
+          "craftEv": 1.135,
+          "craftSpend": 3.049,
+          "craftNet": -1.914,
+          "craftG": [
+            -1.914,
+            "greater"
+          ],
+          "craftP": [
+            -1.9748,
+            "greater"
+          ]
         }
       }
     },
@@ -81039,16 +82991,92 @@
       "p4Chaos": 1,
       "medianChaos": 2.5,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0.0331,
+      "craftSpend": 0.6252,
+      "craftNet": -0.592,
+      "craftG": [
+        -0.592,
+        null
+      ],
+      "craftP": [
+        -1.6703,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0.0331,
+          "craftSpend": 0.6252,
+          "craftNet": -0.592,
+          "craftG": [
+            -0.592,
+            null
+          ],
+          "craftP": [
+            -1.6703,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0.0331,
+          "craftSpend": 0.6252,
+          "craftNet": -0.592,
+          "craftG": [
+            -0.592,
+            null
+          ],
+          "craftP": [
+            -1.6703,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0.0331,
+          "craftSpend": 0.6252,
+          "craftNet": -0.592,
+          "craftG": [
+            -0.592,
+            null
+          ],
+          "craftP": [
+            -1.6703,
+            "greater"
+          ]
         }
       }
     },
@@ -81070,16 +83098,92 @@
       "p4Chaos": 0.661155,
       "medianChaos": 0.86063,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0.0331,
+      "craftSpend": 0.0842,
+      "craftNet": -0.0511,
+      "craftG": [
+        -0.0511,
+        null
+      ],
+      "craftP": [
+        -1.1294,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0.0331,
+          "craftSpend": 0.0842,
+          "craftNet": -0.0511,
+          "craftG": [
+            -0.0511,
+            null
+          ],
+          "craftP": [
+            -1.1294,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0.0331,
+          "craftSpend": 0.0842,
+          "craftNet": -0.0511,
+          "craftG": [
+            -0.0511,
+            null
+          ],
+          "craftP": [
+            -1.1294,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0.0331,
+          "craftSpend": 0.0842,
+          "craftNet": -0.0511,
+          "craftG": [
+            -0.0511,
+            null
+          ],
+          "craftP": [
+            -1.1294,
+            "greater"
+          ]
         }
       }
     },
@@ -81101,16 +83205,92 @@
       "p4Chaos": 3.00525,
       "medianChaos": 3.6063,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0.0316,
+      "craftSpend": 3.0241,
+      "craftNet": -2.9925,
+      "craftG": [
+        -2.9925,
+        null
+      ],
+      "craftP": [
+        -4.0693,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0.0316,
+          "craftSpend": 3.0241,
+          "craftNet": -2.9925,
+          "craftG": [
+            -2.9925,
+            null
+          ],
+          "craftP": [
+            -4.0693,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0.0316,
+          "craftSpend": 3.0241,
+          "craftNet": -2.9925,
+          "craftG": [
+            -2.9925,
+            null
+          ],
+          "craftP": [
+            -4.0693,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0.0316,
+          "craftSpend": 3.0241,
+          "craftNet": -2.9925,
+          "craftG": [
+            -2.9925,
+            null
+          ],
+          "craftP": [
+            -4.0693,
+            "greater"
+          ]
         }
       }
     },
@@ -81132,16 +83312,92 @@
       "p4Chaos": 10,
       "medianChaos": 10,
       "supplyOk": false,
-      "craftNone": true,
+      "craftT": "greater",
+      "craftU": "greater",
+      "craftOn": null,
+      "craftDay": [
+        5,
+        1.39,
+        0.25
+      ],
+      "craftSm": null,
+      "craftEv": 0.3274,
+      "craftSpend": 9.049,
+      "craftNet": -8.7216,
+      "craftG": [
+        -8.7216,
+        "greater"
+      ],
+      "craftP": [
+        -9.6566,
+        "greater"
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            5,
+            1.39,
+            0.25
+          ],
+          "craftSm": null,
+          "craftEv": 0.3274,
+          "craftSpend": 9.049,
+          "craftNet": -8.7216,
+          "craftG": [
+            -8.7216,
+            "greater"
+          ],
+          "craftP": [
+            -9.6566,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            5,
+            1.39,
+            0.25
+          ],
+          "craftSm": null,
+          "craftEv": 0.3274,
+          "craftSpend": 9.049,
+          "craftNet": -8.7216,
+          "craftG": [
+            -8.7216,
+            "greater"
+          ],
+          "craftP": [
+            -9.6566,
+            "greater"
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            5,
+            1.39,
+            0.25
+          ],
+          "craftSm": null,
+          "craftEv": 0.3274,
+          "craftSpend": 9.049,
+          "craftNet": -8.7216,
+          "craftG": [
+            -8.7216,
+            "greater"
+          ],
+          "craftP": [
+            -9.6566,
+            "greater"
+          ]
         }
       }
     },
@@ -85511,16 +87767,92 @@
       "p4Chaos": 0.060105,
       "medianChaos": 0.060105,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "normal",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0,
+      "craftSpend": 0.0759,
+      "craftNet": -0.0759,
+      "craftG": [
+        -0.0842,
+        null
+      ],
+      "craftP": [
+        -1.2105,
+        null
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            73,
+            4.8,
+            7.97
+          ],
+          "craftSm": null,
+          "craftEv": 0.1749,
+          "craftSpend": 0.1092,
+          "craftNet": 0.0657,
+          "craftG": [
+            0.0657,
+            "greater"
+          ],
+          "craftP": [
+            -0.9845,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         }
       }
     },
@@ -85542,16 +87874,92 @@
       "p4Chaos": 0.24042,
       "medianChaos": 0.24042,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "normal",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0,
+      "craftSpend": 0.0759,
+      "craftNet": -0.0759,
+      "craftG": [
+        -0.0842,
+        null
+      ],
+      "craftP": [
+        -1.2105,
+        null
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            15,
+            0.99,
+            1.64
+          ],
+          "craftSm": null,
+          "craftEv": 0.1749,
+          "craftSpend": 0.1092,
+          "craftNet": 0.0657,
+          "craftG": [
+            0.0657,
+            "greater"
+          ],
+          "craftP": [
+            -0.9845,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         }
       }
     },
@@ -85573,16 +87981,92 @@
       "p4Chaos": 0.300525,
       "medianChaos": 0.330577,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "normal",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0,
+      "craftSpend": 0.2562,
+      "craftNet": -0.2562,
+      "craftG": [
+        -0.2645,
+        null
+      ],
+      "craftP": [
+        -1.3908,
+        null
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0.1495,
+          "craftSpend": 0.2895,
+          "craftNet": -0.14,
+          "craftG": [
+            -0.14,
+            "greater"
+          ],
+          "craftP": [
+            -1.1772,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.2562,
+          "craftNet": -0.2562,
+          "craftG": [
+            -0.2645,
+            null
+          ],
+          "craftP": [
+            -1.3908,
+            null
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.2562,
+          "craftNet": -0.2562,
+          "craftG": [
+            -0.2645,
+            null
+          ],
+          "craftP": [
+            -1.3908,
+            null
+          ]
         }
       }
     },
@@ -85604,16 +88088,92 @@
       "p4Chaos": 3,
       "medianChaos": 3,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "normal",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0,
+      "craftSpend": 3.0158,
+      "craftNet": -3.0158,
+      "craftG": [
+        -3.0241,
+        null
+      ],
+      "craftP": [
+        -4.1504,
+        null
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "greater",
+          "craftU": "greater",
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0.1362,
+          "craftSpend": 3.049,
+          "craftNet": -2.9128,
+          "craftG": [
+            -2.9128,
+            "greater"
+          ],
+          "craftP": [
+            -3.9433,
+            "greater"
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 3.0158,
+          "craftNet": -3.0158,
+          "craftG": [
+            -3.0241,
+            null
+          ],
+          "craftP": [
+            -4.1504,
+            null
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 3.0158,
+          "craftNet": -3.0158,
+          "craftG": [
+            -3.0241,
+            null
+          ],
+          "craftP": [
+            -4.1504,
+            null
+          ]
         }
       }
     },
@@ -85635,16 +88195,92 @@
       "p4Chaos": 0.060105,
       "medianChaos": 0.060105,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "normal",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0,
+      "craftSpend": 0.0759,
+      "craftNet": -0.0759,
+      "craftG": [
+        -0.0842,
+        null
+      ],
+      "craftP": [
+        -1.2105,
+        null
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         }
       }
     },
@@ -85666,16 +88302,92 @@
       "p4Chaos": 0.060105,
       "medianChaos": 0.060105,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "normal",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0,
+      "craftSpend": 0.0759,
+      "craftNet": -0.0759,
+      "craftG": [
+        -0.0842,
+        null
+      ],
+      "craftP": [
+        -1.2105,
+        null
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         }
       }
     },
@@ -85697,16 +88409,92 @@
       "p4Chaos": 0.060105,
       "medianChaos": 0.060105,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "normal",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0,
+      "craftSpend": 0.0759,
+      "craftNet": -0.0759,
+      "craftG": [
+        -0.0842,
+        null
+      ],
+      "craftP": [
+        -1.2105,
+        null
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.0759,
+          "craftNet": -0.0759,
+          "craftG": [
+            -0.0842,
+            null
+          ],
+          "craftP": [
+            -1.2105,
+            null
+          ]
         }
       }
     },
@@ -85728,16 +88516,92 @@
       "p4Chaos": 0.540945,
       "medianChaos": 0.60105,
       "supplyOk": true,
-      "craftNone": true,
+      "craftT": "normal",
+      "craftU": null,
+      "craftOn": null,
+      "craftDay": [
+        0,
+        0,
+        0
+      ],
+      "craftSm": null,
+      "craftEv": 0,
+      "craftSpend": 0.1961,
+      "craftNet": -0.1961,
+      "craftG": [
+        -0.2044,
+        null
+      ],
+      "craftP": [
+        -1.3307,
+        null
+      ],
       "craftByT": {
         "3": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.1961,
+          "craftNet": -0.1961,
+          "craftG": [
+            -0.2044,
+            null
+          ],
+          "craftP": [
+            -1.3307,
+            null
+          ]
         },
         "5": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.1961,
+          "craftNet": -0.1961,
+          "craftG": [
+            -0.2044,
+            null
+          ],
+          "craftP": [
+            -1.3307,
+            null
+          ]
         },
         "10": {
-          "craftNone": true
+          "craftT": "normal",
+          "craftU": null,
+          "craftOn": null,
+          "craftDay": [
+            0,
+            0,
+            0
+          ],
+          "craftSm": null,
+          "craftEv": 0,
+          "craftSpend": 0.1961,
+          "craftNet": -0.1961,
+          "craftG": [
+            -0.2044,
+            null
+          ],
+          "craftP": [
+            -1.3307,
+            null
+          ]
         }
       }
     },
