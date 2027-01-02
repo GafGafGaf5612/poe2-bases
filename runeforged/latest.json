@@ -1,60 +1,16 @@
 {
  "league": "Conquerors of Wraeclast",
- "at": "2027-01-01T15:39:25.480Z",
+ "at": "2027-01-02T04:09:46.736Z",
  "recipesAt": "2027-01-01T15:39:16.953Z",
  "rates": {
-  "divineChaos": 19.3,
-  "exaltedChaos": 0.056268221574344024
+  "divineChaos": 18.29,
+  "exaltedChaos": 0.05351082504388531
  },
  "counts": {
   "flips": 58,
   "skipped": []
  },
  "rows": [
-  {
-   "name": "Tabula Rasa",
-   "base": "Garment",
-   "rfBase": "Runeforged Garment",
-   "cls": "Body Armour",
-   "lvl": 0,
-   "type": "UniqueArmours",
-   "normal": {
-    "div": 0.6065,
-    "chaos": 11.7055,
-    "listed": 353,
-    "change7": 87.24
-   },
-   "runeforged": {
-    "div": 8.5,
-    "chaos": 164.05,
-    "listed": 6,
-    "change7": -2.3
-   },
-   "mats": [
-    {
-     "id": "verisium",
-     "name": "Verisium",
-     "qty": 50000,
-     "unitChaos": 0.0016,
-     "chaos": 80.2205
-    },
-    {
-     "id": "olroths-crest-of-the-sun",
-     "name": "Olroth's Crest of the Sun",
-     "qty": 1,
-     "unitChaos": 1.3249,
-     "chaos": 1.3249
-    }
-   ],
-   "matsChaos": 81.5454,
-   "costChaos": 93.2508,
-   "profitChaos": 70.7992,
-   "roi": 0.7592,
-   "detailsId": "tabula-rasa-runeforged-garment",
-   "normalDetailsId": "tabula-rasa-garment",
-   "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Tabula%20Rasa%22%2C%22type%22%3A%22Garment%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
-   "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Tabula%20Rasa%22%2C%22type%22%3A%22Runeforged%20Garment%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
-  },
   {
    "name": "Doomfletch",
    "base": "Composite Bow",
@@ -64,13 +20,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.3255,
-    "chaos": 6.2822,
+    "chaos": 5.9534,
     "listed": 1007,
     "change7": 12.78
    },
    "runeforged": {
     "div": 4,
-    "chaos": 77.2,
+    "chaos": 73.16,
     "listed": 18,
     "change7": 115.6
    },
@@ -79,25 +35,69 @@
      "id": "exceptional-verisium",
      "name": "Exceptional Verisium",
      "qty": 20,
-     "unitChaos": 0.0764,
-     "chaos": 1.5289
+     "unitChaos": 0.0972,
+     "chaos": 1.9431
     },
     {
      "id": "uhtreds-crest-of-the-chalice",
      "name": "Uhtred's Crest of the Chalice",
      "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
     }
    ],
-   "matsChaos": 1.6468,
-   "costChaos": 7.9289,
-   "profitChaos": 69.2711,
-   "roi": 8.7365,
+   "matsChaos": 2.059,
+   "costChaos": 8.0124,
+   "profitChaos": 65.1476,
+   "roi": 8.1309,
    "detailsId": "doomfletch-runeforged-composite-bow",
    "normalDetailsId": "doomfletch-composite-bow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Doomfletch%22%2C%22type%22%3A%22Composite%20Bow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
    "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Doomfletch%22%2C%22type%22%3A%22Runeforged%20Composite%20Bow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+   "name": "Tabula Rasa",
+   "base": "Garment",
+   "rfBase": "Runeforged Garment",
+   "cls": "Body Armour",
+   "lvl": 0,
+   "type": "UniqueArmours",
+   "normal": {
+    "div": 0.6065,
+    "chaos": 11.0929,
+    "listed": 353,
+    "change7": 87.24
+   },
+   "runeforged": {
+    "div": 8.5,
+    "chaos": 155.465,
+    "listed": 6,
+    "change7": -2.3
+   },
+   "mats": [
+    {
+     "id": "verisium",
+     "name": "Verisium",
+     "qty": 50000,
+     "unitChaos": 0.0016,
+     "chaos": 79.845
+    },
+    {
+     "id": "olroths-crest-of-the-sun",
+     "name": "Olroth's Crest of the Sun",
+     "qty": 1,
+     "unitChaos": 1.2362,
+     "chaos": 1.2362
+    }
+   ],
+   "matsChaos": 81.0812,
+   "costChaos": 92.1741,
+   "profitChaos": 63.2909,
+   "roi": 0.6866,
+   "detailsId": "tabula-rasa-runeforged-garment",
+   "normalDetailsId": "tabula-rasa-garment",
+   "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Tabula%20Rasa%22%2C%22type%22%3A%22Garment%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+   "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Tabula%20Rasa%22%2C%22type%22%3A%22Runeforged%20Garment%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
   },
   {
    "name": "Skin of the Loyal",
@@ -108,13 +108,13 @@
    "type": "UniqueArmours",
    "normal": {
     "div": 0.06065,
-    "chaos": 1.1705,
+    "chaos": 1.1093,
     "listed": 488,
     "change7": -25.1
    },
    "runeforged": {
     "div": 5,
-    "chaos": 96.5,
+    "chaos": 91.45,
     "listed": 5,
     "change7": -34.21
    },
@@ -124,20 +124,20 @@
      "name": "Verisium",
      "qty": 25000,
      "unitChaos": 0.0016,
-     "chaos": 40.1102
+     "chaos": 39.9225
     },
     {
      "id": "olroths-crest-of-the-sun",
      "name": "Olroth's Crest of the Sun",
      "qty": 1,
-     "unitChaos": 1.3249,
-     "chaos": 1.3249
+     "unitChaos": 1.2362,
+     "chaos": 1.2362
     }
    ],
-   "matsChaos": 41.4352,
-   "costChaos": 42.6057,
-   "profitChaos": 53.8943,
-   "roi": 1.265,
+   "matsChaos": 41.1587,
+   "costChaos": 42.268,
+   "profitChaos": 49.182,
+   "roi": 1.1636,
    "detailsId": "skin-of-the-loyal-runeforged-garment",
    "normalDetailsId": "skin-of-the-loyal-garment",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Skin%20of%20the%20Loyal%22%2C%22type%22%3A%22Garment%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -152,13 +152,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.05921,
-    "chaos": 1.1428,
+    "chaos": 1.083,
     "listed": 7013,
     "change7": 275.2
    },
    "runeforged": {
     "div": 1,
-    "chaos": 19.3,
+    "chaos": 18.29,
     "listed": 65,
     "change7": -25.38
    },
@@ -168,20 +168,20 @@
      "name": "Verisium",
      "qty": 820,
      "unitChaos": 0.0016,
-     "chaos": 1.3156
+     "chaos": 1.3095
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 1.3618,
-   "costChaos": 2.5046,
-   "profitChaos": 16.7954,
-   "roi": 6.7058,
+   "matsChaos": 1.3613,
+   "costChaos": 2.4442,
+   "profitChaos": 15.8458,
+   "roi": 6.4829,
    "detailsId": "vipers-pledge-runeforged-bloodletting-dagger",
    "normalDetailsId": "vipers-pledge-bloodletting-dagger",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Viper's%20Pledge%22%2C%22type%22%3A%22Bloodletting%20Dagger%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -196,13 +196,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.04151,
-    "chaos": 0.8011,
+    "chaos": 0.7592,
     "listed": 3552,
     "change7": 163
    },
    "runeforged": {
     "div": 1.02,
-    "chaos": 19.686,
+    "chaos": 18.6558,
     "listed": 38,
     "change7": 23.88
    },
@@ -212,20 +212,20 @@
      "name": "Verisium",
      "qty": 1600,
      "unitChaos": 0.0016,
-     "chaos": 2.5671
+     "chaos": 2.555
     },
     {
      "id": "uhtreds-crest-of-the-chalice",
      "name": "Uhtred's Crest of the Chalice",
      "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
     }
    ],
-   "matsChaos": 2.6849,
-   "costChaos": 3.486,
-   "profitChaos": 16.2,
-   "roi": 4.6471,
+   "matsChaos": 2.6709,
+   "costChaos": 3.4301,
+   "profitChaos": 15.2257,
+   "roi": 4.4389,
    "detailsId": "saithas-spear-runeforged-barbed-spear",
    "normalDetailsId": "saithas-spear-barbed-spear",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Saitha's%20Spear%22%2C%22type%22%3A%22Barbed%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -240,13 +240,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00299,
-    "chaos": 0.0577,
+    "chaos": 0.0547,
     "listed": 2492,
     "change7": -5.38
    },
    "runeforged": {
     "div": 0.9882,
-    "chaos": 19.0723,
+    "chaos": 18.0742,
     "listed": 16,
     "change7": -0.13
    },
@@ -255,21 +255,21 @@
      "id": "exceptional-verisium",
      "name": "Exceptional Verisium",
      "qty": 25,
-     "unitChaos": 0.0764,
-     "chaos": 1.9112
+     "unitChaos": 0.0972,
+     "chaos": 2.4289
     },
     {
      "id": "olroths-crest-of-the-sun",
      "name": "Olroth's Crest of the Sun",
      "qty": 1,
-     "unitChaos": 1.3249,
-     "chaos": 1.3249
+     "unitChaos": 1.2362,
+     "chaos": 1.2362
     }
    ],
-   "matsChaos": 3.2361,
-   "costChaos": 3.2938,
-   "profitChaos": 15.7784,
-   "roi": 4.7903,
+   "matsChaos": 3.6651,
+   "costChaos": 3.7198,
+   "profitChaos": 14.3544,
+   "roi": 3.8589,
    "detailsId": "the-flesh-poppet-runeforged-vicious-talisman",
    "normalDetailsId": "the-flesh-poppet-vicious-talisman",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22The%20Flesh%20Poppet%22%2C%22type%22%3A%22Vicious%20Talisman%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -284,13 +284,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.01194,
-    "chaos": 0.2304,
+    "chaos": 0.2184,
     "listed": 4844,
     "change7": 26.22
    },
    "runeforged": {
     "div": 1.23,
-    "chaos": 23.739,
+    "chaos": 22.4967,
     "listed": 351,
     "change7": -20.77
    },
@@ -300,20 +300,20 @@
      "name": "Verisium",
      "qty": 5000,
      "unitChaos": 0.0016,
-     "chaos": 8.022
+     "chaos": 7.9845
     },
     {
      "id": "uhtreds-crest-of-the-chalice",
      "name": "Uhtred's Crest of the Chalice",
      "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
     }
    ],
-   "matsChaos": 8.1399,
-   "costChaos": 8.3703,
-   "profitChaos": 15.3687,
-   "roi": 1.8361,
+   "matsChaos": 8.1003,
+   "costChaos": 8.3187,
+   "profitChaos": 14.178,
+   "roi": 1.7043,
    "detailsId": "tidebreaker-runeforged-pointed-maul",
    "normalDetailsId": "tidebreaker-pointed-maul",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Tidebreaker%22%2C%22type%22%3A%22Pointed%20Maul%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -328,13 +328,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.2712,
-    "chaos": 5.2342,
+    "chaos": 4.9602,
     "listed": 5774,
     "change7": -34.21
    },
    "runeforged": {
     "div": 1,
-    "chaos": 19.3,
+    "chaos": 18.29,
     "listed": 166,
     "change7": 0
    },
@@ -343,21 +343,21 @@
      "id": "exceptional-verisium",
      "name": "Exceptional Verisium",
      "qty": 3,
-     "unitChaos": 0.0764,
-     "chaos": 0.2293
+     "unitChaos": 0.0972,
+     "chaos": 0.2915
     },
     {
      "id": "uhtreds-crest-of-the-chalice",
      "name": "Uhtred's Crest of the Chalice",
      "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
     }
    ],
-   "matsChaos": 0.3472,
-   "costChaos": 5.5813,
-   "profitChaos": 13.7187,
-   "roi": 2.4579,
+   "matsChaos": 0.4073,
+   "costChaos": 5.3675,
+   "profitChaos": 12.9225,
+   "roi": 2.4075,
    "detailsId": "brutus-lead-sprinkler-runeforged-morning-star",
    "normalDetailsId": "brutus-lead-sprinkler-morning-star",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Brutus'%20Lead%20Sprinkler%22%2C%22type%22%3A%22Morning%20Star%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -372,13 +372,13 @@
    "type": "UniqueArmours",
    "normal": {
     "div": 0.6065,
-    "chaos": 11.7055,
+    "chaos": 11.0929,
     "listed": 823,
     "change7": 0.22
    },
    "runeforged": {
     "div": 1.29,
-    "chaos": 24.897,
+    "chaos": 23.5941,
     "listed": 37,
     "change7": -86.32
    },
@@ -388,20 +388,20 @@
      "name": "Verisium",
      "qty": 759,
      "unitChaos": 0.0016,
-     "chaos": 1.2177
+     "chaos": 1.212
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 1.264,
-   "costChaos": 12.9694,
-   "profitChaos": 11.9276,
-   "roi": 0.9197,
+   "matsChaos": 1.2639,
+   "costChaos": 12.3567,
+   "profitChaos": 11.2374,
+   "roi": 0.9094,
    "detailsId": "kaoms-heart-runeforged-conqueror-plate",
    "normalDetailsId": "kaoms-heart-conqueror-plate",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Kaom's%20Heart%22%2C%22type%22%3A%22Conqueror%20Plate%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -416,13 +416,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.07166,
-    "chaos": 1.383,
+    "chaos": 1.3107,
     "listed": 6064,
     "change7": -13.1
    },
    "runeforged": {
     "div": 1,
-    "chaos": 19.3,
+    "chaos": 18.29,
     "listed": 69,
     "change7": -50
    },
@@ -432,68 +432,24 @@
      "name": "Verisium",
      "qty": 3000,
      "unitChaos": 0.0016,
-     "chaos": 4.8132
+     "chaos": 4.7907
     },
     {
      "id": "olroths-crest-of-the-sun",
      "name": "Olroth's Crest of the Sun",
      "qty": 1,
-     "unitChaos": 1.3249,
-     "chaos": 1.3249
+     "unitChaos": 1.2362,
+     "chaos": 1.2362
     }
    ],
-   "matsChaos": 6.1382,
-   "costChaos": 7.5212,
-   "profitChaos": 11.7788,
-   "roi": 1.5661,
+   "matsChaos": 6.0269,
+   "costChaos": 7.3376,
+   "profitChaos": 10.9524,
+   "roi": 1.4926,
    "detailsId": "winters-bite-runeforged-glass-shank",
    "normalDetailsId": "winters-bite-glass-shank",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Winter's%20Bite%22%2C%22type%22%3A%22Glass%20Shank%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
    "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Winter's%20Bite%22%2C%22type%22%3A%22Runeforged%20Glass%20Shank%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
-  },
-  {
-   "name": "Splinter of Lorrata",
-   "base": "Hardwood Spear",
-   "rfBase": "Runeforged Hardwood Spear",
-   "cls": "Spear",
-   "lvl": 40,
-   "type": "UniqueWeapons",
-   "normal": {
-    "div": 0.0209,
-    "chaos": 0.4034,
-    "listed": 498,
-    "change7": -33.76
-   },
-   "runeforged": {
-    "div": 0.8083,
-    "chaos": 15.6002,
-    "listed": 10,
-    "change7": -9.66
-   },
-   "mats": [
-    {
-     "id": "exceptional-verisium",
-     "name": "Exceptional Verisium",
-     "qty": 35,
-     "unitChaos": 0.0764,
-     "chaos": 2.6757
-    },
-    {
-     "id": "olroths-crest-of-the-sun",
-     "name": "Olroth's Crest of the Sun",
-     "qty": 1,
-     "unitChaos": 1.3249,
-     "chaos": 1.3249
-    }
-   ],
-   "matsChaos": 4.0006,
-   "costChaos": 4.404,
-   "profitChaos": 11.1962,
-   "roi": 2.5423,
-   "detailsId": "splinter-of-lorrata-runeforged-hardwood-spear",
-   "normalDetailsId": "splinter-of-lorrata-hardwood-spear",
-   "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Splinter%20of%20Lorrata%22%2C%22type%22%3A%22Hardwood%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
-   "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Splinter%20of%20Lorrata%22%2C%22type%22%3A%22Runeforged%20Hardwood%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
   },
   {
    "name": "Ancestral Arbalest",
@@ -504,13 +460,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.01194,
-    "chaos": 0.2304,
+    "chaos": 0.2184,
     "listed": 1385,
     "change7": -5.39
    },
    "runeforged": {
     "div": 0.651,
-    "chaos": 12.5643,
+    "chaos": 11.9068,
     "listed": 17,
     "change7": -32.53
    },
@@ -519,25 +475,69 @@
      "id": "exceptional-verisium",
      "name": "Exceptional Verisium",
      "qty": 15,
-     "unitChaos": 0.0764,
-     "chaos": 1.1467
+     "unitChaos": 0.0972,
+     "chaos": 1.4573
     },
     {
      "id": "uhtreds-crest-of-the-chalice",
      "name": "Uhtred's Crest of the Chalice",
      "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
     }
    ],
-   "matsChaos": 1.2646,
-   "costChaos": 1.495,
-   "profitChaos": 11.0693,
-   "roi": 7.4042,
+   "matsChaos": 1.5732,
+   "costChaos": 1.7916,
+   "profitChaos": 10.1152,
+   "roi": 5.646,
    "detailsId": "ancestral-arbalest-runeforged-piercing-crossbow",
    "normalDetailsId": "ancestral-arbalest-piercing-crossbow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Ancestral%20Arbalest%22%2C%22type%22%3A%22Piercing%20Crossbow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
    "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Ancestral%20Arbalest%22%2C%22type%22%3A%22Runeforged%20Piercing%20Crossbow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+   "name": "Splinter of Lorrata",
+   "base": "Hardwood Spear",
+   "rfBase": "Runeforged Hardwood Spear",
+   "cls": "Spear",
+   "lvl": 40,
+   "type": "UniqueWeapons",
+   "normal": {
+    "div": 0.0209,
+    "chaos": 0.3823,
+    "listed": 498,
+    "change7": -33.76
+   },
+   "runeforged": {
+    "div": 0.8083,
+    "chaos": 14.7838,
+    "listed": 10,
+    "change7": -9.66
+   },
+   "mats": [
+    {
+     "id": "exceptional-verisium",
+     "name": "Exceptional Verisium",
+     "qty": 35,
+     "unitChaos": 0.0972,
+     "chaos": 3.4005
+    },
+    {
+     "id": "olroths-crest-of-the-sun",
+     "name": "Olroth's Crest of the Sun",
+     "qty": 1,
+     "unitChaos": 1.2362,
+     "chaos": 1.2362
+    }
+   ],
+   "matsChaos": 4.6367,
+   "costChaos": 5.019,
+   "profitChaos": 9.7648,
+   "roi": 1.9456,
+   "detailsId": "splinter-of-lorrata-runeforged-hardwood-spear",
+   "normalDetailsId": "splinter-of-lorrata-hardwood-spear",
+   "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Splinter%20of%20Lorrata%22%2C%22type%22%3A%22Hardwood%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+   "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Splinter%20of%20Lorrata%22%2C%22type%22%3A%22Runeforged%20Hardwood%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
   },
   {
    "name": "Hrimnor's Hymn",
@@ -548,13 +548,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00896,
-    "chaos": 0.1729,
+    "chaos": 0.1639,
     "listed": 2717,
     "change7": -5.29
    },
    "runeforged": {
     "div": 0.5425,
-    "chaos": 10.4703,
+    "chaos": 9.9223,
     "listed": 71,
     "change7": 31.58
    },
@@ -564,20 +564,20 @@
      "name": "Verisium",
      "qty": 215,
      "unitChaos": 0.0016,
-     "chaos": 0.3449
+     "chaos": 0.3433
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3552,
-   "costChaos": 0.5281,
-   "profitChaos": 9.9421,
-   "roi": 18.825,
+   "matsChaos": 0.3594,
+   "costChaos": 0.5233,
+   "profitChaos": 9.3991,
+   "roi": 17.9628,
    "detailsId": "hrimnors-hymn-runeforged-oak-greathammer",
    "normalDetailsId": "hrimnors-hymn-oak-greathammer",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Hrimnor's%20Hymn%22%2C%22type%22%3A%22Oak%20Greathammer%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -592,13 +592,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00597,
-    "chaos": 0.1152,
+    "chaos": 0.1092,
     "listed": 3017,
     "change7": -36.89
    },
    "runeforged": {
     "div": 0.5425,
-    "chaos": 10.4703,
+    "chaos": 9.9223,
     "listed": 40,
     "change7": -12.28
    },
@@ -608,68 +608,24 @@
      "name": "Verisium",
      "qty": 395,
      "unitChaos": 0.0016,
-     "chaos": 0.6337
+     "chaos": 0.6308
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 0.68,
-   "costChaos": 0.7952,
-   "profitChaos": 9.6751,
-   "roi": 12.167,
+   "matsChaos": 0.6826,
+   "costChaos": 0.7918,
+   "profitChaos": 9.1305,
+   "roi": 11.5316,
    "detailsId": "skysliver-runeforged-winged-spear",
    "normalDetailsId": "skysliver-winged-spear",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Skysliver%22%2C%22type%22%3A%22Winged%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
    "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Skysliver%22%2C%22type%22%3A%22Runeforged%20Winged%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
-  },
-  {
-   "name": "The Brass Dome",
-   "base": "Champion Cuirass",
-   "rfBase": "Runeforged Champion Cuirass",
-   "cls": "Body Armour",
-   "lvl": 58,
-   "type": "UniqueArmours",
-   "normal": {
-    "div": 0.01256,
-    "chaos": 0.2424,
-    "listed": 6190,
-    "change7": -21.11
-   },
-   "runeforged": {
-    "div": 0.649,
-    "chaos": 12.5257,
-    "listed": 73,
-    "change7": -35.1
-   },
-   "mats": [
-    {
-     "id": "exceptional-verisium",
-     "name": "Exceptional Verisium",
-     "qty": 39,
-     "unitChaos": 0.0764,
-     "chaos": 2.9814
-    },
-    {
-     "id": "uhtreds-crest-of-the-chalice",
-     "name": "Uhtred's Crest of the Chalice",
-     "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
-    }
-   ],
-   "matsChaos": 3.0993,
-   "costChaos": 3.3417,
-   "profitChaos": 9.184,
-   "roi": 2.7483,
-   "detailsId": "the-brass-dome-runeforged-champion-cuirass",
-   "normalDetailsId": "the-brass-dome-champion-cuirass",
-   "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22The%20Brass%20Dome%22%2C%22type%22%3A%22Champion%20Cuirass%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
-   "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22The%20Brass%20Dome%22%2C%22type%22%3A%22Runeforged%20Champion%20Cuirass%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
   },
   {
    "name": "Matsya",
@@ -680,13 +636,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00394,
-    "chaos": 0.076,
+    "chaos": 0.0721,
     "listed": 1881,
     "change7": 24.68
    },
    "runeforged": {
     "div": 0.5534,
-    "chaos": 10.6806,
+    "chaos": 10.1217,
     "listed": 22,
     "change7": -61.21
    },
@@ -696,20 +652,20 @@
      "name": "Verisium",
      "qty": 920,
      "unitChaos": 0.0016,
-     "chaos": 1.4761
+     "chaos": 1.4691
     },
     {
      "id": "uhtreds-crest-of-the-chalice",
      "name": "Uhtred's Crest of the Chalice",
      "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
     }
    ],
-   "matsChaos": 1.5939,
-   "costChaos": 1.6699,
-   "profitChaos": 9.0107,
-   "roi": 5.3958,
+   "matsChaos": 1.585,
+   "costChaos": 1.657,
+   "profitChaos": 8.4646,
+   "roi": 5.1083,
    "detailsId": "matsya-runeforged-crescent-quarterstaff",
    "normalDetailsId": "matsya-crescent-quarterstaff",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Matsya%22%2C%22type%22%3A%22Crescent%20Quarterstaff%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -724,13 +680,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00896,
-    "chaos": 0.1729,
+    "chaos": 0.1639,
     "listed": 2889,
     "change7": 183.5
    },
    "runeforged": {
     "div": 0.4882,
-    "chaos": 9.4223,
+    "chaos": 8.9292,
     "listed": 87,
     "change7": 64.47
    },
@@ -740,24 +696,68 @@
      "name": "Verisium",
      "qty": 245,
      "unitChaos": 0.0016,
-     "chaos": 0.3931
+     "chaos": 0.3912
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 0.4393,
-   "costChaos": 0.6122,
-   "profitChaos": 8.81,
-   "roi": 14.39,
+   "matsChaos": 0.4431,
+   "costChaos": 0.6069,
+   "profitChaos": 8.3222,
+   "roi": 13.7119,
    "detailsId": "ironbound-runeforged-warden-bow",
    "normalDetailsId": "ironbound-warden-bow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Ironbound%22%2C%22type%22%3A%22Warden%20Bow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
    "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Ironbound%22%2C%22type%22%3A%22Runeforged%20Warden%20Bow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+   "name": "The Brass Dome",
+   "base": "Champion Cuirass",
+   "rfBase": "Runeforged Champion Cuirass",
+   "cls": "Body Armour",
+   "lvl": 58,
+   "type": "UniqueArmours",
+   "normal": {
+    "div": 0.01256,
+    "chaos": 0.2297,
+    "listed": 6190,
+    "change7": -21.11
+   },
+   "runeforged": {
+    "div": 0.649,
+    "chaos": 11.8702,
+    "listed": 73,
+    "change7": -35.1
+   },
+   "mats": [
+    {
+     "id": "exceptional-verisium",
+     "name": "Exceptional Verisium",
+     "qty": 39,
+     "unitChaos": 0.0972,
+     "chaos": 3.7891
+    },
+    {
+     "id": "uhtreds-crest-of-the-chalice",
+     "name": "Uhtred's Crest of the Chalice",
+     "qty": 1,
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
+    }
+   ],
+   "matsChaos": 3.9049,
+   "costChaos": 4.1347,
+   "profitChaos": 7.7356,
+   "roi": 1.8709,
+   "detailsId": "the-brass-dome-runeforged-champion-cuirass",
+   "normalDetailsId": "the-brass-dome-champion-cuirass",
+   "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22The%20Brass%20Dome%22%2C%22type%22%3A%22Champion%20Cuirass%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+   "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22The%20Brass%20Dome%22%2C%22type%22%3A%22Runeforged%20Champion%20Cuirass%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
   },
   {
    "name": "Trenchtimbre",
@@ -768,13 +768,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.01194,
-    "chaos": 0.2304,
+    "chaos": 0.2184,
     "listed": 2832,
     "change7": -45.92
    },
    "runeforged": {
     "div": 0.4286,
-    "chaos": 8.272,
+    "chaos": 7.8391,
     "listed": 77,
     "change7": 15.5
    },
@@ -784,20 +784,20 @@
      "name": "Verisium",
      "qty": 550,
      "unitChaos": 0.0016,
-     "chaos": 0.8824
+     "chaos": 0.8783
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 0.9286,
-   "costChaos": 1.1591,
-   "profitChaos": 7.1129,
-   "roi": 6.1366,
+   "matsChaos": 0.9301,
+   "costChaos": 1.1485,
+   "profitChaos": 6.6906,
+   "roi": 5.8255,
    "detailsId": "trenchtimbre-runeforged-spiked-club",
    "normalDetailsId": "trenchtimbre-spiked-club",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Trenchtimbre%22%2C%22type%22%3A%22Spiked%20Club%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -812,13 +812,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00299,
-    "chaos": 0.0577,
+    "chaos": 0.0547,
     "listed": 8781,
     "change7": -5.38
    },
    "runeforged": {
     "div": 0.3798,
-    "chaos": 7.3301,
+    "chaos": 6.9465,
     "listed": 297,
     "change7": -7.89
    },
@@ -828,20 +828,20 @@
      "name": "Verisium",
      "qty": 285,
      "unitChaos": 0.0016,
-     "chaos": 0.4573
+     "chaos": 0.4551
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.4675,
-   "costChaos": 0.5252,
-   "profitChaos": 6.8049,
-   "roi": 12.9563,
+   "matsChaos": 0.4712,
+   "costChaos": 0.5258,
+   "profitChaos": 6.4207,
+   "roi": 12.2103,
    "detailsId": "rampart-raptor-runeforged-tense-crossbow",
    "normalDetailsId": "rampart-raptor-tense-crossbow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Rampart%20Raptor%22%2C%22type%22%3A%22Tense%20Crossbow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -856,13 +856,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 19345,
     "change7": -76.41
    },
    "runeforged": {
     "div": 0.4774,
-    "chaos": 9.2138,
+    "chaos": 8.7316,
     "listed": 49,
     "change7": 29.27
    },
@@ -871,21 +871,21 @@
      "id": "exceptional-verisium",
      "name": "Exceptional Verisium",
      "qty": 15,
-     "unitChaos": 0.0764,
-     "chaos": 1.1467
+     "unitChaos": 0.0972,
+     "chaos": 1.4573
     },
     {
      "id": "olroths-crest-of-the-sun",
      "name": "Olroth's Crest of the Sun",
      "qty": 1,
-     "unitChaos": 1.3249,
-     "chaos": 1.3249
+     "unitChaos": 1.2362,
+     "chaos": 1.2362
     }
    ],
-   "matsChaos": 2.4717,
-   "costChaos": 2.4854,
-   "profitChaos": 6.7285,
-   "roi": 2.7072,
+   "matsChaos": 2.6936,
+   "costChaos": 2.7066,
+   "profitChaos": 6.0251,
+   "roi": 2.2261,
    "detailsId": "widowhail-runeforged-crude-bow",
    "normalDetailsId": "widowhail-crude-bow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Widowhail%22%2C%22type%22%3A%22Crude%20Bow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -900,13 +900,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00597,
-    "chaos": 0.1152,
+    "chaos": 0.1092,
     "listed": 9117,
     "change7": 88.92
    },
    "runeforged": {
     "div": 0.434,
-    "chaos": 8.3762,
+    "chaos": 7.9379,
     "listed": 291,
     "change7": -4.31
    },
@@ -916,20 +916,20 @@
      "name": "Verisium",
      "qty": 1200,
      "unitChaos": 0.0016,
-     "chaos": 1.9253
+     "chaos": 1.9163
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 1.9715,
-   "costChaos": 2.0867,
-   "profitChaos": 6.2895,
-   "roi": 3.014,
+   "matsChaos": 1.9681,
+   "costChaos": 2.0773,
+   "profitChaos": 5.8606,
+   "roi": 2.8213,
    "detailsId": "hiltless-runeforged-arced-blade",
    "normalDetailsId": "hiltless-arced-blade",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Hiltless%22%2C%22type%22%3A%22Arced%20Blade%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -944,13 +944,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00299,
-    "chaos": 0.0577,
+    "chaos": 0.0547,
     "listed": 1246,
     "change7": -5.38
    },
    "runeforged": {
     "div": 0.358,
-    "chaos": 6.9094,
+    "chaos": 6.5478,
     "listed": 27,
     "change7": -7.61
    },
@@ -960,20 +960,20 @@
      "name": "Verisium",
      "qty": 435,
      "unitChaos": 0.0016,
-     "chaos": 0.6979
+     "chaos": 0.6947
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.7082,
-   "costChaos": 0.7659,
-   "profitChaos": 6.1435,
-   "roi": 8.0215,
+   "matsChaos": 0.7107,
+   "costChaos": 0.7654,
+   "profitChaos": 5.7824,
+   "roi": 7.555,
    "detailsId": "quecholli-runeforged-crumbling-maul",
    "normalDetailsId": "quecholli-crumbling-maul",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Quecholli%22%2C%22type%22%3A%22Crumbling%20Maul%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -988,13 +988,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.0037,
-    "chaos": 0.0714,
+    "chaos": 0.0677,
     "listed": 6545,
     "change7": 22.92
    },
    "runeforged": {
     "div": 0.3255,
-    "chaos": 6.2822,
+    "chaos": 5.9534,
     "listed": 39,
     "change7": 106.3
    },
@@ -1004,20 +1004,20 @@
      "name": "Verisium",
      "qty": 210,
      "unitChaos": 0.0016,
-     "chaos": 0.3369
+     "chaos": 0.3353
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3472,
-   "costChaos": 0.4186,
-   "profitChaos": 5.8636,
-   "roi": 14.0077,
+   "matsChaos": 0.3514,
+   "costChaos": 0.4191,
+   "profitChaos": 5.5343,
+   "roi": 13.2065,
    "detailsId": "spiteful-floret-runeforged-nettle-talisman",
    "normalDetailsId": "spiteful-floret-nettle-talisman",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Spiteful%20Floret%22%2C%22type%22%3A%22Nettle%20Talisman%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1032,13 +1032,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.0037,
-    "chaos": 0.0714,
+    "chaos": 0.0677,
     "listed": 6136,
     "change7": 22.92
    },
    "runeforged": {
     "div": 0.3255,
-    "chaos": 6.2822,
+    "chaos": 5.9534,
     "listed": 90,
     "change7": -39.27
    },
@@ -1048,20 +1048,20 @@
      "name": "Verisium",
      "qty": 250,
      "unitChaos": 0.0016,
-     "chaos": 0.4011
+     "chaos": 0.3992
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.4114,
-   "costChaos": 0.4828,
-   "profitChaos": 5.7994,
-   "roi": 12.0127,
+   "matsChaos": 0.4153,
+   "costChaos": 0.4829,
+   "profitChaos": 5.4705,
+   "roi": 11.3274,
    "detailsId": "sculpted-suffering-runeforged-warpick",
    "normalDetailsId": "sculpted-suffering-warpick",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Sculpted%20Suffering%22%2C%22type%22%3A%22Warpick%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1076,13 +1076,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00896,
-    "chaos": 0.1729,
+    "chaos": 0.1639,
     "listed": 1917,
     "change7": -52.67
    },
    "runeforged": {
     "div": 0.3201,
-    "chaos": 6.1779,
+    "chaos": 5.8546,
     "listed": 63,
     "change7": -45.5
    },
@@ -1092,68 +1092,24 @@
      "name": "Verisium",
      "qty": 200,
      "unitChaos": 0.0016,
-     "chaos": 0.3209
+     "chaos": 0.3194
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3311,
-   "costChaos": 0.5041,
-   "profitChaos": 5.6739,
-   "roi": 11.2562,
+   "matsChaos": 0.3354,
+   "costChaos": 0.4993,
+   "profitChaos": 5.3553,
+   "roi": 10.7257,
    "detailsId": "quill-rain-runeforged-shortbow",
    "normalDetailsId": "quill-rain-shortbow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Quill%20Rain%22%2C%22type%22%3A%22Shortbow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
    "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Quill%20Rain%22%2C%22type%22%3A%22Runeforged%20Shortbow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
-  },
-  {
-   "name": "Greentusk",
-   "base": "Sanctuary Sword",
-   "rfBase": "Runeforged Sanctuary Sword",
-   "cls": "One Hand Sword",
-   "lvl": 50,
-   "type": "UniqueWeapons",
-   "normal": {
-    "div": 0.05425,
-    "chaos": 1.047,
-    "listed": 25742,
-    "change7": 243.8
-   },
-   "runeforged": {
-    "div": 0.4882,
-    "chaos": 9.4223,
-    "listed": 333,
-    "change7": -15.41
-   },
-   "mats": [
-    {
-     "id": "verisium",
-     "name": "Verisium",
-     "qty": 1720,
-     "unitChaos": 0.0016,
-     "chaos": 2.7596
-    },
-    {
-     "id": "uhtreds-crest-of-the-chalice",
-     "name": "Uhtred's Crest of the Chalice",
-     "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
-    }
-   ],
-   "matsChaos": 2.8774,
-   "costChaos": 3.9245,
-   "profitChaos": 5.4978,
-   "roi": 1.4009,
-   "detailsId": "greentusk-runeforged-sanctuary-sword",
-   "normalDetailsId": "greentusk-sanctuary-sword",
-   "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Greentusk%22%2C%22type%22%3A%22Sanctuary%20Sword%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
-   "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Greentusk%22%2C%22type%22%3A%22Runeforged%20Sanctuary%20Sword%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
   },
   {
    "name": "Pillar of the Caged God",
@@ -1164,13 +1120,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00597,
-    "chaos": 0.1152,
+    "chaos": 0.1092,
     "listed": 3446,
     "change7": -5.39
    },
    "runeforged": {
     "div": 0.3255,
-    "chaos": 6.2822,
+    "chaos": 5.9534,
     "listed": 107,
     "change7": 12.78
    },
@@ -1180,24 +1136,68 @@
      "name": "Verisium",
      "qty": 425,
      "unitChaos": 0.0016,
-     "chaos": 0.6819
+     "chaos": 0.6787
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 0.7281,
-   "costChaos": 0.8433,
-   "profitChaos": 5.4388,
-   "roi": 6.4493,
+   "matsChaos": 0.7305,
+   "costChaos": 0.8397,
+   "profitChaos": 5.1137,
+   "roi": 6.09,
    "detailsId": "pillar-of-the-caged-god-runeforged-long-quarterstaff",
    "normalDetailsId": "pillar-of-the-caged-god-long-quarterstaff",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Pillar%20of%20the%20Caged%20God%22%2C%22type%22%3A%22Long%20Quarterstaff%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
    "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Pillar%20of%20the%20Caged%20God%22%2C%22type%22%3A%22Runeforged%20Long%20Quarterstaff%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+   "name": "Greentusk",
+   "base": "Sanctuary Sword",
+   "rfBase": "Runeforged Sanctuary Sword",
+   "cls": "One Hand Sword",
+   "lvl": 50,
+   "type": "UniqueWeapons",
+   "normal": {
+    "div": 0.05425,
+    "chaos": 0.9922,
+    "listed": 25742,
+    "change7": 243.8
+   },
+   "runeforged": {
+    "div": 0.4882,
+    "chaos": 8.9292,
+    "listed": 333,
+    "change7": -15.41
+   },
+   "mats": [
+    {
+     "id": "verisium",
+     "name": "Verisium",
+     "qty": 1720,
+     "unitChaos": 0.0016,
+     "chaos": 2.7467
+    },
+    {
+     "id": "uhtreds-crest-of-the-chalice",
+     "name": "Uhtred's Crest of the Chalice",
+     "qty": 1,
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
+    }
+   ],
+   "matsChaos": 2.8625,
+   "costChaos": 3.8547,
+   "profitChaos": 5.0744,
+   "roi": 1.3164,
+   "detailsId": "greentusk-runeforged-sanctuary-sword",
+   "normalDetailsId": "greentusk-sanctuary-sword",
+   "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Greentusk%22%2C%22type%22%3A%22Sanctuary%20Sword%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+   "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Greentusk%22%2C%22type%22%3A%22Runeforged%20Sanctuary%20Sword%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
   },
   {
    "name": "Death's Harp",
@@ -1208,13 +1208,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00299,
-    "chaos": 0.0577,
+    "chaos": 0.0547,
     "listed": 1965,
     "change7": -5.38
    },
    "runeforged": {
     "div": 0.3309,
-    "chaos": 6.3864,
+    "chaos": 6.0522,
     "listed": 22,
     "change7": -42.67
    },
@@ -1224,20 +1224,20 @@
      "name": "Verisium",
      "qty": 570,
      "unitChaos": 0.0016,
-     "chaos": 0.9145
+     "chaos": 0.9102
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 0.9607,
-   "costChaos": 1.0184,
-   "profitChaos": 5.3679,
-   "roi": 5.2707,
+   "matsChaos": 0.962,
+   "costChaos": 1.0167,
+   "profitChaos": 5.0354,
+   "roi": 4.9525,
    "detailsId": "deaths-harp-runeforged-dualstring-bow",
    "normalDetailsId": "deaths-harp-dualstring-bow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Death's%20Harp%22%2C%22type%22%3A%22Dualstring%20Bow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1252,13 +1252,13 @@
    "type": "UniqueArmours",
    "normal": {
     "div": 0.0157,
-    "chaos": 0.303,
+    "chaos": 0.2872,
     "listed": 6663,
     "change7": -61.22
    },
    "runeforged": {
     "div": 0.3032,
-    "chaos": 5.8518,
+    "chaos": 5.5455,
     "listed": 124,
     "change7": -25.1
    },
@@ -1268,20 +1268,20 @@
      "name": "Verisium",
      "qty": 400,
      "unitChaos": 0.0016,
-     "chaos": 0.6418
+     "chaos": 0.6388
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 0.688,
-   "costChaos": 0.991,
-   "profitChaos": 4.8608,
-   "roi": 4.9049,
+   "matsChaos": 0.6906,
+   "costChaos": 0.9777,
+   "profitChaos": 4.5678,
+   "roi": 4.6718,
    "detailsId": "blackbraid-runeforged-fur-plate",
    "normalDetailsId": "blackbraid-fur-plate",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Blackbraid%22%2C%22type%22%3A%22Fur%20Plate%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1296,13 +1296,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.0037,
-    "chaos": 0.0714,
+    "chaos": 0.0677,
     "listed": 10345,
     "change7": 22.92
    },
    "runeforged": {
     "div": 0.2712,
-    "chaos": 5.2342,
+    "chaos": 4.9602,
     "listed": 190,
     "change7": 11.51
    },
@@ -1312,20 +1312,20 @@
      "name": "Verisium",
      "qty": 205,
      "unitChaos": 0.0016,
-     "chaos": 0.3289
+     "chaos": 0.3274
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3392,
-   "costChaos": 0.4106,
-   "profitChaos": 4.8236,
-   "roi": 11.7485,
+   "matsChaos": 0.3434,
+   "costChaos": 0.4111,
+   "profitChaos": 4.5492,
+   "roi": 11.0664,
    "detailsId": "splinterheart-runeforged-recurve-bow",
    "normalDetailsId": "splinterheart-recurve-bow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Splinterheart%22%2C%22type%22%3A%22Recurve%20Bow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1340,13 +1340,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.0037,
-    "chaos": 0.0714,
+    "chaos": 0.0677,
     "listed": 10672,
     "change7": 22.92
    },
    "runeforged": {
     "div": 0.2712,
-    "chaos": 5.2342,
+    "chaos": 4.9602,
     "listed": 62,
     "change7": 31.58
    },
@@ -1356,20 +1356,20 @@
      "name": "Verisium",
      "qty": 225,
      "unitChaos": 0.0016,
-     "chaos": 0.361
+     "chaos": 0.3593
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3712,
-   "costChaos": 0.4427,
-   "profitChaos": 4.7915,
-   "roi": 10.8243,
+   "matsChaos": 0.3753,
+   "costChaos": 0.443,
+   "profitChaos": 4.5172,
+   "roi": 10.1965,
    "detailsId": "hyssegs-claw-runeforged-familial-talisman",
    "normalDetailsId": "hyssegs-claw-familial-talisman",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Hysseg's%20Claw%22%2C%22type%22%3A%22Familial%20Talisman%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1384,13 +1384,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00299,
-    "chaos": 0.0577,
+    "chaos": 0.0547,
     "listed": 933,
     "change7": -5.38
    },
    "runeforged": {
     "div": 0.2712,
-    "chaos": 5.2342,
+    "chaos": 4.9602,
     "listed": 23,
     "change7": -40.19
    },
@@ -1400,20 +1400,20 @@
      "name": "Verisium",
      "qty": 245,
      "unitChaos": 0.0016,
-     "chaos": 0.3931
+     "chaos": 0.3912
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.4033,
-   "costChaos": 0.461,
-   "profitChaos": 4.7731,
-   "roi": 10.3528,
+   "matsChaos": 0.4073,
+   "costChaos": 0.462,
+   "profitChaos": 4.4983,
+   "roi": 9.7372,
    "detailsId": "brain-rattler-runeforged-studded-greatclub",
    "normalDetailsId": "brain-rattler-studded-greatclub",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Brain%20Rattler%22%2C%22type%22%3A%22Studded%20Greatclub%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1428,13 +1428,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 10616,
     "change7": -16.47
    },
    "runeforged": {
     "div": 0.2712,
-    "chaos": 5.2342,
+    "chaos": 4.9602,
     "listed": 34,
     "change7": -35.5
    },
@@ -1444,20 +1444,20 @@
      "name": "Verisium",
      "qty": 605,
      "unitChaos": 0.0016,
-     "chaos": 0.9707
+     "chaos": 0.9661
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 1.0169,
-   "costChaos": 1.0306,
-   "profitChaos": 4.2036,
-   "roi": 4.0788,
+   "matsChaos": 1.0179,
+   "costChaos": 1.0309,
+   "profitChaos": 3.9293,
+   "roi": 3.8114,
    "detailsId": "double-vision-runeforged-dyad-crossbow",
    "normalDetailsId": "double-vision-dyad-crossbow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Double%20Vision%22%2C%22type%22%3A%22Dyad%20Crossbow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1472,13 +1472,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 6423,
     "change7": -16.47
    },
    "runeforged": {
     "div": 0.217,
-    "chaos": 4.1881,
+    "chaos": 3.9689,
     "listed": 62,
     "change7": -38.8
    },
@@ -1488,20 +1488,20 @@
      "name": "Verisium",
      "qty": 320,
      "unitChaos": 0.0016,
-     "chaos": 0.5134
+     "chaos": 0.511
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.5237,
-   "costChaos": 0.5374,
-   "profitChaos": 3.6507,
-   "roi": 6.7937,
+   "matsChaos": 0.527,
+   "costChaos": 0.54,
+   "profitChaos": 3.4289,
+   "roi": 6.3494,
    "detailsId": "nazirs-judgement-runeforged-steelpoint-quarterstaff",
    "normalDetailsId": "nazirs-judgement-steelpoint-quarterstaff",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Nazir's%20Judgement%22%2C%22type%22%3A%22Steelpoint%20Quarterstaff%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1516,13 +1516,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00394,
-    "chaos": 0.076,
+    "chaos": 0.0721,
     "listed": 4543,
     "change7": 30.9
    },
    "runeforged": {
     "div": 0.1628,
-    "chaos": 3.142,
+    "chaos": 2.9776,
     "listed": 22,
     "change7": -21.05
    },
@@ -1532,20 +1532,20 @@
      "name": "Verisium",
      "qty": 220,
      "unitChaos": 0.0016,
-     "chaos": 0.353
+     "chaos": 0.3513
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3632,
-   "costChaos": 0.4393,
-   "profitChaos": 2.7028,
-   "roi": 6.1529,
+   "matsChaos": 0.3674,
+   "costChaos": 0.4394,
+   "profitChaos": 2.5382,
+   "roi": 5.7762,
    "detailsId": "chainsting-runeforged-hunting-spear",
    "normalDetailsId": "chainsting-hunting-spear",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Chainsting%22%2C%22type%22%3A%22Hunting%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1560,13 +1560,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00392,
-    "chaos": 0.0757,
+    "chaos": 0.0717,
     "listed": 6366,
     "change7": 361.2
    },
    "runeforged": {
     "div": 0.1628,
-    "chaos": 3.142,
+    "chaos": 2.9776,
     "listed": 57,
     "change7": 3.88
    },
@@ -1576,20 +1576,20 @@
      "name": "Verisium",
      "qty": 295,
      "unitChaos": 0.0016,
-     "chaos": 0.4733
+     "chaos": 0.4711
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.4836,
-   "costChaos": 0.5592,
-   "profitChaos": 2.5828,
-   "roi": 4.6187,
+   "matsChaos": 0.4871,
+   "costChaos": 0.5588,
+   "profitChaos": 2.4188,
+   "roi": 4.3284,
    "detailsId": "daevatas-wind-runeforged-war-spear",
    "normalDetailsId": "daevatas-wind-war-spear",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Daevata's%20Wind%22%2C%22type%22%3A%22War%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1604,13 +1604,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00299,
-    "chaos": 0.0577,
+    "chaos": 0.0547,
     "listed": 11435,
     "change7": -0.66
    },
    "runeforged": {
     "div": 0.1628,
-    "chaos": 3.142,
+    "chaos": 2.9776,
     "listed": 315,
     "change7": -33.1
    },
@@ -1620,20 +1620,20 @@
      "name": "Verisium",
      "qty": 330,
      "unitChaos": 0.0016,
-     "chaos": 0.5295
+     "chaos": 0.527
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.5397,
-   "costChaos": 0.5974,
-   "profitChaos": 2.5446,
-   "roi": 4.2593,
+   "matsChaos": 0.543,
+   "costChaos": 0.5977,
+   "profitChaos": 2.3799,
+   "roi": 3.9817,
    "detailsId": "shiversting-runeforged-bastard-sword",
    "normalDetailsId": "shiversting-bastard-sword",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Shiversting%22%2C%22type%22%3A%22Bastard%20Sword%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1648,13 +1648,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 5530,
     "change7": -76.41
    },
    "runeforged": {
     "div": 0.1628,
-    "chaos": 3.142,
+    "chaos": 2.9776,
     "listed": 47,
     "change7": -43.61
    },
@@ -1664,20 +1664,20 @@
      "name": "Verisium",
      "qty": 430,
      "unitChaos": 0.0016,
-     "chaos": 0.6899
+     "chaos": 0.6867
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 0.7361,
-   "costChaos": 0.7498,
-   "profitChaos": 2.3922,
-   "roi": 3.1904,
+   "matsChaos": 0.7385,
+   "costChaos": 0.7515,
+   "profitChaos": 2.2261,
+   "roi": 2.9624,
    "detailsId": "frostbreath-runeforged-slim-mace",
    "normalDetailsId": "frostbreath-slim-mace",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Frostbreath%22%2C%22type%22%3A%22Slim%20Mace%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1692,13 +1692,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 5072,
     "change7": -16.47
    },
    "runeforged": {
     "div": 0.1628,
-    "chaos": 3.142,
+    "chaos": 2.9776,
     "listed": 45,
     "change7": -1.32
    },
@@ -1708,20 +1708,20 @@
      "name": "Verisium",
      "qty": 475,
      "unitChaos": 0.0016,
-     "chaos": 0.7621
+     "chaos": 0.7585
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.7724,
-   "costChaos": 0.7861,
-   "profitChaos": 2.356,
-   "roi": 2.9972,
+   "matsChaos": 0.7746,
+   "costChaos": 0.7876,
+   "profitChaos": 2.1901,
+   "roi": 2.7808,
    "detailsId": "trephina-runeforged-forge-maul",
    "normalDetailsId": "trephina-forge-maul",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Trephina%22%2C%22type%22%3A%22Forge%20Maul%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1736,13 +1736,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00299,
-    "chaos": 0.0577,
+    "chaos": 0.0547,
     "listed": 3264,
     "change7": -5.38
    },
    "runeforged": {
     "div": 0.1628,
-    "chaos": 3.142,
+    "chaos": 2.9776,
     "listed": 64,
     "change7": -43.61
    },
@@ -1752,20 +1752,20 @@
      "name": "Verisium",
      "qty": 450,
      "unitChaos": 0.0016,
-     "chaos": 0.722
+     "chaos": 0.7186
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 0.7682,
-   "costChaos": 0.8259,
-   "profitChaos": 2.3161,
-   "roi": 2.8043,
+   "matsChaos": 0.7704,
+   "costChaos": 0.8251,
+   "profitChaos": 2.1525,
+   "roi": 2.6088,
    "detailsId": "seskes-spoon-runeforged-crone-knife",
    "normalDetailsId": "seskes-spoon-crone-knife",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Seske's%20Spoon%22%2C%22type%22%3A%22Crone%20Knife%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1780,13 +1780,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00299,
-    "chaos": 0.0577,
+    "chaos": 0.0547,
     "listed": 6684,
     "change7": -0.66
    },
    "runeforged": {
     "div": 0.3201,
-    "chaos": 6.1779,
+    "chaos": 5.8546,
     "listed": 58,
     "change7": -32.49
    },
@@ -1796,20 +1796,20 @@
      "name": "Verisium",
      "qty": 2500,
      "unitChaos": 0.0016,
-     "chaos": 4.011
+     "chaos": 3.9922
     },
     {
      "id": "uhtreds-crest-of-the-chalice",
      "name": "Uhtred's Crest of the Chalice",
      "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
     }
    ],
-   "matsChaos": 4.1289,
-   "costChaos": 4.1866,
-   "profitChaos": 1.9914,
-   "roi": 0.4757,
+   "matsChaos": 4.1081,
+   "costChaos": 4.1628,
+   "profitChaos": 1.6919,
+   "roi": 0.4064,
    "detailsId": "edge-of-confluence-runeforged-arced-blade",
    "normalDetailsId": "edge-of-confluence-arced-blade",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Edge%20of%20Confluence%22%2C%22type%22%3A%22Arced%20Blade%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1824,13 +1824,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 8554,
     "change7": -16.47
    },
    "runeforged": {
     "div": 0.1072,
-    "chaos": 2.069,
+    "chaos": 1.9607,
     "listed": 40,
     "change7": 223.6
    },
@@ -1840,20 +1840,20 @@
      "name": "Verisium",
      "qty": 225,
      "unitChaos": 0.0016,
-     "chaos": 0.361
+     "chaos": 0.3593
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3712,
-   "costChaos": 0.385,
-   "profitChaos": 1.684,
-   "roi": 4.3746,
+   "matsChaos": 0.3753,
+   "costChaos": 0.3883,
+   "profitChaos": 1.5724,
+   "roi": 4.049,
    "detailsId": "the-blood-thorn-runeforged-wrapped-quarterstaff",
    "normalDetailsId": "the-blood-thorn-wrapped-quarterstaff",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22The%20Blood%20Thorn%22%2C%22type%22%3A%22Wrapped%20Quarterstaff%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1868,13 +1868,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 12542,
     "change7": -76.41
    },
    "runeforged": {
     "div": 0.1066,
-    "chaos": 2.0574,
+    "chaos": 1.9497,
     "listed": 262,
     "change7": -35.36
    },
@@ -1884,20 +1884,20 @@
      "name": "Verisium",
      "qty": 225,
      "unitChaos": 0.0016,
-     "chaos": 0.361
+     "chaos": 0.3593
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3712,
-   "costChaos": 0.385,
-   "profitChaos": 1.6724,
-   "roi": 4.3445,
+   "matsChaos": 0.3753,
+   "costChaos": 0.3883,
+   "profitChaos": 1.5614,
+   "roi": 4.0208,
    "detailsId": "tyrannys-grip-runeforged-ironhead-spear",
    "normalDetailsId": "tyrannys-grip-ironhead-spear",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Tyranny's%20Grip%22%2C%22type%22%3A%22Ironhead%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -1912,13 +1912,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 5074,
     "change7": -16.47
    },
    "runeforged": {
     "div": 0.1085,
-    "chaos": 2.0941,
+    "chaos": 1.9845,
     "listed": 51,
     "change7": -34.21
    },
@@ -1928,68 +1928,24 @@
      "name": "Verisium",
      "qty": 295,
      "unitChaos": 0.0016,
-     "chaos": 0.4733
+     "chaos": 0.4711
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.4836,
-   "costChaos": 0.4973,
-   "profitChaos": 1.5968,
-   "roi": 3.2112,
+   "matsChaos": 0.4871,
+   "costChaos": 0.5001,
+   "profitChaos": 1.4844,
+   "roi": 2.968,
    "detailsId": "the-empty-roar-runeforged-cultist-greathammer",
    "normalDetailsId": "the-empty-roar-cultist-greathammer",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22The%20Empty%20Roar%22%2C%22type%22%3A%22Cultist%20Greathammer%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
    "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22The%20Empty%20Roar%22%2C%22type%22%3A%22Runeforged%20Cultist%20Greathammer%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
-  },
-  {
-   "name": "Tangletongue",
-   "base": "Forked Spear",
-   "rfBase": "Runeforged Forked Spear",
-   "cls": "Spear",
-   "lvl": 55,
-   "type": "UniqueWeapons",
-   "normal": {
-    "div": 0.0037,
-    "chaos": 0.0714,
-    "listed": 9368,
-    "change7": 22.92
-   },
-   "runeforged": {
-    "div": 0.2712,
-    "chaos": 5.2342,
-    "listed": 73,
-    "change7": -61.3
-   },
-   "mats": [
-    {
-     "id": "exceptional-verisium",
-     "name": "Exceptional Verisium",
-     "qty": 30,
-     "unitChaos": 0.0764,
-     "chaos": 2.2934
-    },
-    {
-     "id": "olroths-crest-of-the-sun",
-     "name": "Olroth's Crest of the Sun",
-     "qty": 1,
-     "unitChaos": 1.3249,
-     "chaos": 1.3249
-    }
-   ],
-   "matsChaos": 3.6184,
-   "costChaos": 3.6898,
-   "profitChaos": 1.5444,
-   "roi": 0.4186,
-   "detailsId": "tangletongue-runeforged-forked-spear",
-   "normalDetailsId": "tangletongue-forked-spear",
-   "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Tangletongue%22%2C%22type%22%3A%22Forked%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
-   "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Tangletongue%22%2C%22type%22%3A%22Runeforged%20Forked%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
   },
   {
    "name": "Shyaba",
@@ -2000,13 +1956,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.0037,
-    "chaos": 0.0714,
+    "chaos": 0.0677,
     "listed": 8102,
     "change7": 17.09
    },
    "runeforged": {
     "div": 0.217,
-    "chaos": 4.1881,
+    "chaos": 3.9689,
     "listed": 66,
     "change7": -33.38
    },
@@ -2016,20 +1972,20 @@
      "name": "Verisium",
      "qty": 1600,
      "unitChaos": 0.0016,
-     "chaos": 2.5671
+     "chaos": 2.555
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 2.6133,
-   "costChaos": 2.6847,
-   "profitChaos": 1.5034,
-   "roi": 0.56,
+   "matsChaos": 2.6069,
+   "costChaos": 2.6745,
+   "profitChaos": 1.2944,
+   "roi": 0.484,
    "detailsId": "shyaba-runeforged-temple-maul",
    "normalDetailsId": "shyaba-temple-maul",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Shyaba%22%2C%22type%22%3A%22Temple%20Maul%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -2044,13 +2000,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 9060,
     "change7": -76.41
    },
    "runeforged": {
     "div": 0.08391,
-    "chaos": 1.6195,
+    "chaos": 1.5347,
     "listed": 64,
     "change7": 1.76
    },
@@ -2060,20 +2016,20 @@
      "name": "Verisium",
      "qty": 200,
      "unitChaos": 0.0016,
-     "chaos": 0.3209
+     "chaos": 0.3194
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3311,
-   "costChaos": 0.3448,
-   "profitChaos": 1.2746,
-   "roi": 3.6962,
+   "matsChaos": 0.3354,
+   "costChaos": 0.3484,
+   "profitChaos": 1.1863,
+   "roi": 3.405,
    "detailsId": "the-sentry-runeforged-gothic-quarterstaff",
    "normalDetailsId": "the-sentry-gothic-quarterstaff",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22The%20Sentry%22%2C%22type%22%3A%22Gothic%20Quarterstaff%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -2088,13 +2044,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.0037,
-    "chaos": 0.0714,
+    "chaos": 0.0677,
     "listed": 10173,
     "change7": 17.09
    },
    "runeforged": {
     "div": 0.08958,
-    "chaos": 1.7289,
+    "chaos": 1.6384,
     "listed": 82,
     "change7": -56.55
    },
@@ -2104,20 +2060,20 @@
      "name": "Verisium",
      "qty": 240,
      "unitChaos": 0.0016,
-     "chaos": 0.3851
+     "chaos": 0.3833
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3953,
-   "costChaos": 0.4667,
-   "profitChaos": 1.2622,
-   "roi": 2.7043,
+   "matsChaos": 0.3993,
+   "costChaos": 0.467,
+   "profitChaos": 1.1714,
+   "roi": 2.5086,
    "detailsId": "amor-mandragora-runeforged-changeling-talisman",
    "normalDetailsId": "amor-mandragora-changeling-talisman",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Amor%20Mandragora%22%2C%22type%22%3A%22Changeling%20Talisman%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -2132,13 +2088,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00299,
-    "chaos": 0.0577,
+    "chaos": 0.0547,
     "listed": 8396,
     "change7": -5.38
    },
    "runeforged": {
     "div": 0.08928,
-    "chaos": 1.7231,
+    "chaos": 1.6329,
     "listed": 77,
     "change7": -45.86
    },
@@ -2148,20 +2104,20 @@
      "name": "Verisium",
      "qty": 310,
      "unitChaos": 0.0016,
-     "chaos": 0.4974
+     "chaos": 0.495
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.5076,
-   "costChaos": 0.5653,
-   "profitChaos": 1.1578,
-   "roi": 2.048,
+   "matsChaos": 0.5111,
+   "costChaos": 0.5658,
+   "profitChaos": 1.0672,
+   "roi": 1.8862,
    "detailsId": "bluetongue-runeforged-shortsword",
    "normalDetailsId": "bluetongue-shortsword",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Bluetongue%22%2C%22type%22%3A%22Shortsword%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -2176,13 +2132,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00299,
-    "chaos": 0.0577,
+    "chaos": 0.0547,
     "listed": 5146,
     "change7": -52.61
    },
    "runeforged": {
     "div": 0.07734,
-    "chaos": 1.4927,
+    "chaos": 1.4145,
     "listed": 77,
     "change7": -63.22
    },
@@ -2192,20 +2148,20 @@
      "name": "Verisium",
      "qty": 340,
      "unitChaos": 0.0016,
-     "chaos": 0.5455
+     "chaos": 0.5429
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.5558,
-   "costChaos": 0.6135,
-   "profitChaos": 0.8792,
-   "roi": 1.4332,
+   "matsChaos": 0.559,
+   "costChaos": 0.6137,
+   "profitChaos": 0.8009,
+   "roi": 1.3051,
    "detailsId": "redbeak-runeforged-shortsword",
    "normalDetailsId": "redbeak-shortsword",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Redbeak%22%2C%22type%22%3A%22Shortsword%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -2220,13 +2176,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.0037,
-    "chaos": 0.0714,
+    "chaos": 0.0677,
     "listed": 12614,
     "change7": 22.92
    },
    "runeforged": {
     "div": 0.1184,
-    "chaos": 2.2851,
+    "chaos": 2.1655,
     "listed": 96,
     "change7": -41.42
    },
@@ -2236,24 +2192,68 @@
      "name": "Verisium",
      "qty": 775,
      "unitChaos": 0.0016,
-     "chaos": 1.2434
+     "chaos": 1.2376
     },
     {
      "id": "uhtreds-crest-of-the-chalice",
      "name": "Uhtred's Crest of the Chalice",
      "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
     }
    ],
-   "matsChaos": 1.3613,
-   "costChaos": 1.4327,
-   "profitChaos": 0.8524,
-   "roi": 0.595,
+   "matsChaos": 1.3534,
+   "costChaos": 1.4211,
+   "profitChaos": 0.7444,
+   "roi": 0.5238,
    "detailsId": "slivertongue-runeforged-zealot-bow",
    "normalDetailsId": "slivertongue-zealot-bow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Slivertongue%22%2C%22type%22%3A%22Zealot%20Bow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
    "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Slivertongue%22%2C%22type%22%3A%22Runeforged%20Zealot%20Bow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+   "name": "Tangletongue",
+   "base": "Forked Spear",
+   "rfBase": "Runeforged Forked Spear",
+   "cls": "Spear",
+   "lvl": 55,
+   "type": "UniqueWeapons",
+   "normal": {
+    "div": 0.0037,
+    "chaos": 0.0677,
+    "listed": 9368,
+    "change7": 22.92
+   },
+   "runeforged": {
+    "div": 0.2712,
+    "chaos": 4.9602,
+    "listed": 73,
+    "change7": -61.3
+   },
+   "mats": [
+    {
+     "id": "exceptional-verisium",
+     "name": "Exceptional Verisium",
+     "qty": 30,
+     "unitChaos": 0.0972,
+     "chaos": 2.9147
+    },
+    {
+     "id": "olroths-crest-of-the-sun",
+     "name": "Olroth's Crest of the Sun",
+     "qty": 1,
+     "unitChaos": 1.2362,
+     "chaos": 1.2362
+    }
+   ],
+   "matsChaos": 4.1509,
+   "costChaos": 4.2186,
+   "profitChaos": 0.7417,
+   "roi": 0.1758,
+   "detailsId": "tangletongue-runeforged-forked-spear",
+   "normalDetailsId": "tangletongue-forked-spear",
+   "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Tangletongue%22%2C%22type%22%3A%22Forked%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+   "sell": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Tangletongue%22%2C%22type%22%3A%22Runeforged%20Forked%20Spear%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
   },
   {
    "name": "Mist Whisper",
@@ -2264,13 +2264,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 10672,
     "change7": -16.47
    },
    "runeforged": {
     "div": 0.05972,
-    "chaos": 1.1526,
+    "chaos": 1.0923,
     "listed": 38,
     "change7": 25.36
    },
@@ -2280,20 +2280,20 @@
      "name": "Verisium",
      "qty": 210,
      "unitChaos": 0.0016,
-     "chaos": 0.3369
+     "chaos": 0.3353
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3472,
-   "costChaos": 0.3609,
-   "profitChaos": 0.7917,
-   "roi": 2.1938,
+   "matsChaos": 0.3514,
+   "costChaos": 0.3644,
+   "profitChaos": 0.7279,
+   "roi": 1.9977,
    "detailsId": "mist-whisper-runeforged-makeshift-crossbow",
    "normalDetailsId": "mist-whisper-makeshift-crossbow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Mist%20Whisper%22%2C%22type%22%3A%22Makeshift%20Crossbow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -2308,13 +2308,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 9999,
     "change7": -8.97
    },
    "runeforged": {
     "div": 0.05425,
-    "chaos": 1.047,
+    "chaos": 0.9922,
     "listed": 37,
     "change7": -56.14
    },
@@ -2324,20 +2324,20 @@
      "name": "Verisium",
      "qty": 205,
      "unitChaos": 0.0016,
-     "chaos": 0.3289
+     "chaos": 0.3274
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3392,
-   "costChaos": 0.3529,
-   "profitChaos": 0.6942,
-   "roi": 1.9672,
+   "matsChaos": 0.3434,
+   "costChaos": 0.3564,
+   "profitChaos": 0.6358,
+   "roi": 1.7841,
    "detailsId": "brynhands-mark-runeforged-wooden-club",
    "normalDetailsId": "brynhands-mark-wooden-club",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Brynhand's%20Mark%22%2C%22type%22%3A%22Wooden%20Club%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -2352,13 +2352,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 9283,
     "change7": -16.47
    },
    "runeforged": {
     "div": 0.05141,
-    "chaos": 0.9922,
+    "chaos": 0.9403,
     "listed": 48,
     "change7": -18.53
    },
@@ -2368,20 +2368,20 @@
      "name": "Verisium",
      "qty": 210,
      "unitChaos": 0.0016,
-     "chaos": 0.3369
+     "chaos": 0.3353
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.3472,
-   "costChaos": 0.3609,
-   "profitChaos": 0.6313,
-   "roi": 1.7494,
+   "matsChaos": 0.3514,
+   "costChaos": 0.3644,
+   "profitChaos": 0.5759,
+   "roi": 1.5806,
    "detailsId": "hoghunt-runeforged-felled-greatclub",
    "normalDetailsId": "hoghunt-felled-greatclub",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Hoghunt%22%2C%22type%22%3A%22Felled%20Greatclub%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -2396,13 +2396,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00071,
-    "chaos": 0.0137,
+    "chaos": 0.013,
     "listed": 14695,
     "change7": -72.16
    },
    "runeforged": {
     "div": 0.05425,
-    "chaos": 1.047,
+    "chaos": 0.9922,
     "listed": 306,
     "change7": 31.58
    },
@@ -2412,20 +2412,20 @@
      "name": "Verisium",
      "qty": 360,
      "unitChaos": 0.0016,
-     "chaos": 0.5776
+     "chaos": 0.5749
     },
     {
      "id": "voranas-crest-of-the-scythe",
      "name": "Vorana's Crest of the Scythe",
      "qty": 1,
-     "unitChaos": 0.0462,
-     "chaos": 0.0462
+     "unitChaos": 0.0518,
+     "chaos": 0.0518
     }
    ],
-   "matsChaos": 0.6238,
-   "costChaos": 0.6375,
-   "profitChaos": 0.4095,
-   "roi": 0.6424,
+   "matsChaos": 0.6267,
+   "costChaos": 0.6397,
+   "profitChaos": 0.3525,
+   "roi": 0.5511,
    "detailsId": "gatecrasher-runeforged-sturdy-crossbow",
    "normalDetailsId": "gatecrasher-sturdy-crossbow",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Gatecrasher%22%2C%22type%22%3A%22Sturdy%20Crossbow%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -2440,13 +2440,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.0037,
-    "chaos": 0.0714,
+    "chaos": 0.0677,
     "listed": 9672,
     "change7": 24.58
    },
    "runeforged": {
     "div": 0.05425,
-    "chaos": 1.047,
+    "chaos": 0.9922,
     "listed": 178,
     "change7": 31.58
    },
@@ -2456,20 +2456,20 @@
      "name": "Verisium",
      "qty": 485,
      "unitChaos": 0.0016,
-     "chaos": 0.7781
+     "chaos": 0.7745
     },
     {
      "id": "medveds-crest-of-the-circle",
      "name": "Medved's Crest of the Circle",
      "qty": 1,
-     "unitChaos": 0.0103,
-     "chaos": 0.0103
+     "unitChaos": 0.016,
+     "chaos": 0.016
     }
    ],
-   "matsChaos": 0.7884,
-   "costChaos": 0.8598,
-   "profitChaos": 0.1872,
-   "roi": 0.2177,
+   "matsChaos": 0.7905,
+   "costChaos": 0.8582,
+   "profitChaos": 0.134,
+   "roi": 0.1562,
    "detailsId": "chober-chaber-runeforged-leaden-greathammer",
    "normalDetailsId": "chober-chaber-leaden-greathammer",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Chober%20Chaber%22%2C%22type%22%3A%22Leaden%20Greathammer%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -2484,13 +2484,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.00299,
-    "chaos": 0.0577,
+    "chaos": 0.0547,
     "listed": 4891,
     "change7": -5.38
    },
    "runeforged": {
     "div": 0.05425,
-    "chaos": 1.047,
+    "chaos": 0.9922,
     "listed": 236,
     "change7": -41.94
    },
@@ -2500,20 +2500,20 @@
      "name": "Verisium",
      "qty": 1500,
      "unitChaos": 0.0016,
-     "chaos": 2.4066
+     "chaos": 2.3953
     },
     {
      "id": "uhtreds-crest-of-the-chalice",
      "name": "Uhtred's Crest of the Chalice",
      "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
     }
    ],
-   "matsChaos": 2.5245,
-   "costChaos": 2.5822,
-   "profitChaos": -1.5351,
-   "roi": -0.5945,
+   "matsChaos": 2.5112,
+   "costChaos": 2.5659,
+   "profitChaos": -1.5736,
+   "roi": -0.6133,
    "detailsId": "serles-grit-runeforged-kalguuran-forgehammer",
    "normalDetailsId": "serles-grit-kalguuran-forgehammer",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Serle's%20Grit%22%2C%22type%22%3A%22Kalguuran%20Forgehammer%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
@@ -2528,13 +2528,13 @@
    "type": "UniqueWeapons",
    "normal": {
     "div": 0.0037,
-    "chaos": 0.0714,
+    "chaos": 0.0677,
     "listed": 2375,
     "change7": 22.92
    },
    "runeforged": {
     "div": 0.02986,
-    "chaos": 0.5763,
+    "chaos": 0.5461,
     "listed": 17,
     "change7": -47.19
    },
@@ -2544,27 +2544,27 @@
      "name": "Verisium",
      "qty": 1140,
      "unitChaos": 0.0016,
-     "chaos": 1.829
+     "chaos": 1.8205
     },
     {
      "id": "exceptional-verisium",
      "name": "Exceptional Verisium",
      "qty": 5,
-     "unitChaos": 0.0764,
-     "chaos": 0.3822
+     "unitChaos": 0.0972,
+     "chaos": 0.4858
     },
     {
      "id": "uhtreds-crest-of-the-chalice",
      "name": "Uhtred's Crest of the Chalice",
      "qty": 1,
-     "unitChaos": 0.1178,
-     "chaos": 0.1178
+     "unitChaos": 0.1158,
+     "chaos": 0.1158
     }
    ],
-   "matsChaos": 2.3291,
-   "costChaos": 2.4005,
-   "profitChaos": -1.8242,
-   "roi": -0.7599,
+   "matsChaos": 2.4221,
+   "costChaos": 2.4898,
+   "profitChaos": -1.9436,
+   "roi": -0.7806,
    "detailsId": "seeing-stars-runeforged-marching-mace",
    "normalDetailsId": "seeing-stars-marching-mace",
    "buy": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22name%22%3A%22Seeing%20Stars%22%2C%22type%22%3A%22Marching%20Mace%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
